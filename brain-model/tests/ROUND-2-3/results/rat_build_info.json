@@ -1,0 +1,98 @@
+{
+ "sub-01": {
+  "seconds": 21605,
+  "accel_nonconstant_fraction": 0.9999537144179588,
+  "n_sleep_likely": 221,
+  "n_quiet_wake_likely": 61,
+  "n_bouts": 496,
+  "done": true
+ },
+ "sub-02": {
+  "seconds": 21605,
+  "accel_nonconstant_fraction": 0.9996297153436704,
+  "n_sleep_likely": 88,
+  "n_quiet_wake_likely": 64,
+  "n_bouts": 1142,
+  "done": true
+ },
+ "sub-03": {
+  "seconds": 21605,
+  "accel_nonconstant_fraction": 0.999537144179588,
+  "n_sleep_likely": 93,
+  "n_quiet_wake_likely": 71,
+  "n_bouts": 1389,
+  "done": true
+ },
+ "sub-04": {
+  "seconds": 21605,
+  "accel_nonconstant_fraction": 0.9997685720897941,
+  "n_sleep_likely": 66,
+  "n_quiet_wake_likely": 96,
+  "n_bouts": 1094,
+  "done": true
+ },
+ "sub-05": {
+  "seconds": 22019,
+  "accel_nonconstant_fraction": 0.9995004314455698,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3352,
+  "done": true
+ },
+ "sub-06": {
+  "seconds": 22019,
+  "accel_nonconstant_fraction": 0.9991825241836596,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3510,
+  "done": true
+ },
+ "sub-07": {
+  "seconds": 22017,
+  "accel_nonconstant_fraction": 0.9996366444111369,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3479,
+  "done": true
+ },
+ "sub-08": {
+  "seconds": 22060,
+  "accel_nonconstant_fraction": 0.9959202175883953,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3325,
+  "done": true
+ },
+ "sub-09": {
+  "seconds": 22060,
+  "accel_nonconstant_fraction": 0.999274705349048,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3388,
+  "done": true
+ },
+ "sub-10": {
+  "seconds": 22060,
+  "accel_nonconstant_fraction": 0.9996826835902085,
+  "n_sleep_likely": 0,
+  "n_quiet_wake_likely": 0,
+  "n_bouts": 3442,
+  "done": true
+ },
+ "sub-11": {
+  "seconds": 21660,
+  "accel_nonconstant_fraction": 0.9994921514312096,
+  "n_sleep_likely": 109,
+  "n_quiet_wake_likely": 104,
+  "n_bouts": 717,
+  "done": true
+ },
+ "sub-12": {
+  "seconds": 21660,
+  "accel_nonconstant_fraction": 0.9999076638965836,
+  "n_sleep_likely": 90,
+  "n_quiet_wake_likely": 116,
+  "n_bouts": 795,
+  "done": true
+ }
+}

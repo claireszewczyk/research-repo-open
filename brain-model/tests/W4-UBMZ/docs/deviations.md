@@ -1,0 +1,11 @@
+# Deviations log
+
+- **D0 (06:40 UTC, before any result):** the full feature build (`run_build.sh`) started at about 06:29 UTC, about 15 minutes before the pre-registration was hashed. It only computes and caches features. No label-vs-feature analysis was run until the hash was written and the pre-registration uploaded. A speed benchmark (sub-02, 128 windows) and two smoke builds read real EEG; I looked only at shapes, onsets and stage counts.
+- **D1 (06:45 UTC, before any result):** two Surrey nights (sub-019, sub-026) failed to build. Their EDFs name the same montage `F3:M2 … O2:M1`, `E1:M2`, `E2:M1` instead of `F3:A2 …`, `EOG1:A2`, `EOG2:A1`. `build.py` now maps these aliases to the standard names. No other change. Both nights are rebuilt with the patched script.
+- **D2 (07:44 UTC, before any result):** Surrey sub-004's scoring profile gives times without dates (`22:39:30,000; A`). The parser now takes the date from the profile's `Start Time` header and adds a day at midnight rollover. Checked: 1,438 epochs, first kept onset 11 s (the same −19 s offset as the other nights). The build's retry pass rebuilds sub-004. New build.py SHA-256: fb983a09706e4ef66ae5024702c12d334856c17fa75b80824a45ff4783755ad9.
+
+## Logged after the results were seen (none changes a test or a threshold)
+
+- **D3 (cosmetic):** `boot.py` writes the N = 4 whole-night contrast (UBMz-b+HANDz[night] vs HANDz[night]) twice in `extra`, so the row appears twice in `all_contrasts.json` and `tables.md`. Both copies hold the same number. Left as is so the hashed code reproduces the files exactly.
+- **D4 (interpretation of the bonus lab-ID test):** with z-source `eval`, every night's scored windows have mean 0 and SD 1 per feature by construction. A linear probe therefore cannot separate labs by level, and it returns constant scores (AUC exactly 0.500 for HANDz, UBMz-b and PERMz-b). This is a property of the transform, not evidence that the lab fingerprint is gone. The informative row is UBMz-b with first-hour statistics (AUC 0.901 vs 0.991 for raw UBM-b).
+- **D5 (K3 ratio when the primary is negative):** in ds007181 the primary Δ is negative (−0.007), so "less than 50% of the primary" is met by any positive first-hour Δ. K3 is moot there because the primary already failed. The verdict does not depend on it.

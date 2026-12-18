@@ -1,0 +1,8 @@
+primary done 100.4301986694336
+null done 376.9698088169098
+DATA_DIR/ubenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+DATA_DIR/ubenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+kills done 438.9860408306122
+VERDICT NULL total s 439.0211718082428

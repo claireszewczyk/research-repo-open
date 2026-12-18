@@ -1,0 +1,21 @@
+run,test,cell,encoder,readout,effect,p,perm_p,p_holm,n_in_family,passes_holm,perm_also_passes_uncorrected,FLIP
+chaos,H3 chaos orig-IAAFT,b,small,b,0.08284487575292587,0.0010748457862064242,0.02657211758196354,0.019347224151715636,20,True,True,False
+chaos,H3 chaos orig-IAAFT,c,small,c,0.008966000750660896,0.09803921568627451,0.6100950241088867,1.0,20,False,False,False
+chaos,H3 chaos orig-IAAFT,d,small,d,0.10225766332961653,0.004884475022707012,0.9215686274509803,0.0830360753860192,20,False,False,False
+chaos,H3 chaos orig-IAAFT,e-a,base,a,0.1672540307044983,0.0004997501249375312,0.0742005780339241,0.009995002498750623,20,True,False,True
+chaos,H3 chaos orig-IAAFT,e-best,base,b,0.26108190417289734,0.0004997501249375312,0.004975124378109453,0.009995002498750623,20,True,True,False
+orca,H2 UBM > HAND_best,b,small,b,-0.03152102688820546,0.8835,1.0,1.0,20,False,False,False
+orca,H2 UBM > HAND_best,c,small,c,-0.028210986392455784,0.836,1.0,1.0,20,False,False,False
+orca,H2 UBM > HAND_best,d,small,d,-0.04151997982388633,0.947,1.0,1.0,20,False,False,False
+orca,H2 UBM > HAND_best,e-a,base,a,-0.03801214827034194,0.9065,1.0,1.0,20,False,False,False
+orca,H2 UBM > HAND_best,e-best,base,c,-0.009610091745643534,0.6505,1.0,1.0,20,False,False,False
+hypnosis,P1 true>sham,b,small,b,0.006746169618177793,0.23067693230676933,0.0888911108889111,1.0,20,False,False,False
+hypnosis,P1 true>sham,c,small,c,0.0012455769276460413,0.43985601439856015,,1.0,20,False,False,False
+hypnosis,P1 true>sham,d,small,d,-0.0019061630876616845,0.6017398260173983,0.10118988101189881,1.0,20,False,False,False
+hypnosis,P1 true>sham,e-a,base,a,0.003923791212474842,0.35826417358264173,,1.0,20,False,False,False
+hypnosis,P1 true>sham,e-best,base,b,0.0004328592997942587,0.47825217478252174,,1.0,20,False,False,False
+hypnosis,P3 label hyp>control,b,small,b,0.015054988686287655,0.053594640535946404,0.0193980601939806,0.7664233576642335,20,False,True,False
+hypnosis,P3 label hyp>control,c,small,c,0.010490509221964508,0.1034896510348965,,1.0,20,False,False,False
+hypnosis,P3 label hyp>control,d,small,d,0.011672715878012314,0.055394460553944605,0.13808619138086192,0.7664233576642335,20,False,False,False
+hypnosis,P3 label hyp>control,e-a,base,a,0.018645118920622913,0.051094890510948905,,0.7664233576642335,20,False,False,False
+hypnosis,P3 label hyp>control,e-best,base,b,0.018213182468940742,0.0408959104089591,,0.6543345665433457,20,False,False,False

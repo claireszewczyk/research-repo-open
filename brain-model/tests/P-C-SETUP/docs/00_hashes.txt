@@ -1,0 +1,15 @@
+# SHA-256 at preregistration (2026-12-17T20:16:57Z), before any features were built
+cb29aede38c37a4e08c8dbb0da02f3790a9653a986407c9c5f8c3b26684097a5  docs/preregistration.md
+1b9ae8ecdf93931eea5affcb62dc91d1d7b14927d609401c9388a7f7a60642a3  docs/premortem.md
+025516fca12ab1fd026157490b13c6dff115cbdd4a7f9635aa0aa04d2ebc24e6  code/pclib.py
+a1487fe6cd6f9f37abd6ab9721f2112aaf2d65092a58d4bd1669c2856df7b230  code/build.py
+5d0af578fae06410330f15a4d179d01e4c12ccba15ae0daef9c5dd6158dc72af  code/survey.py
+f4869b4249045aa78ebeb2d994f7f1f62fbdbfb33e21e1feb713eb6266a0c608  code/preflight.py
+8562e3585bebd9dbeac2cab7731f18ae2bd068c51d75255c1123e6739fe5626b  code/pilot.py
+
+# analyze.py hashed 2026-12-17T20:30:13Z, after a smoke test on random fake features and BEFORE any real feature was analysed (see deviations D1)
+e63522a80c40acf585feb6b74c78d24d56dc3a822077da699f3f67a772834d23  code/analyze.py
+025516fca12ab1fd026157490b13c6dff115cbdd4a7f9635aa0aa04d2ebc24e6  code/pclib.py
+
+# pclib.py re-hashed 2026-12-17T21:41:14Z after bug fix D2 (before any analysis)
+a49695d57ab877882f893bc0e9da877fa76658a2972d69ba01e8f42fb23e0493  code/pclib.py

@@ -1,0 +1,9 @@
+# SHA-256 written 2026-12-16T20:47:38Z, BEFORE the power gate G1 was run and before any BOLD-vs-label analysis
+dabb52d7d7e4928ef9041f9183afbde129cfb2254200b4dd4acad209589e65ef  docs/preregistration.md
+aebc648d0615ee6760bc3b5c2705a517d4eca8a6e07a2ca4106056b7dde07587  docs/premortem.md
+ffb652662fa1c73a887b57e532bee012ca8d1494ceda0acd9b559f0154c150b7  docs/01_preflight.md
+b45be48d3abd31654bb2e804ed676ab9f86b10f5347def56a394a46908c52930  code/power_sim.py
+0099d18a7409ac00708e9dc66179e700b41501a0360009e9974973c6a0ea38d8  code/label_census.py
+97340f04fd4f82ede33c22c1744b118f6473f5370d023a034d4b5e71062aeb94  code/build_session.py
+6340de2236dba9df104d0be102175e6b069760f2a8bc00e622b26135fdb15d14  code/run_gate.sh
+b627e9948815290870020ee9784edeaba4d9e2ae82038c3979b964f25cca1c32  results/label_census.json

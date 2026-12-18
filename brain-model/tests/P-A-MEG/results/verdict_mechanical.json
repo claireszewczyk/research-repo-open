@@ -1,0 +1,43 @@
+{
+ "ds000117": {
+  "delta": -0.001906799180984596,
+  "p": 0.8720703125,
+  "holm_p": 0.8720703125,
+  "criteria": {
+   "holm_p<0.05": false,
+   "delta>=0.010": false,
+   "p_null<0.05": false,
+   "UBM>PERM (p<0.05)": true,
+   "delta(UBM+H)>delta(PERM+H)": true
+  },
+  "passes": false,
+  "kills_fired": {
+   "K1_perm": false,
+   "K3_eog_ecg": null,
+   "K4_drop_top3": true,
+   "K5_runs": true
+  },
+  "weak_signal": false
+ },
+ "ds006012": {
+  "delta": 0.007957777777777817,
+  "p": 0.07527828216552734,
+  "holm_p": 0.1505565643310547,
+  "criteria": {
+   "holm_p<0.05": false,
+   "delta>=0.010": false,
+   "p_null<0.05": true,
+   "UBM>PERM (p<0.05)": true,
+   "delta(UBM+H)>delta(PERM+H)": true
+  },
+  "passes": false,
+  "kills_fired": {
+   "K1_perm": false,
+   "K3_eog_ecg": false,
+   "K4_drop_top3": false,
+   "K5_runs": false
+  },
+  "weak_signal": false
+ },
+ "VERDICT": "NULL"
+}

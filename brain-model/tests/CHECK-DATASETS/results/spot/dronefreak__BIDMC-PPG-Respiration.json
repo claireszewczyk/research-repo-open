@@ -1,0 +1,55 @@
+{
+ "id": "dronefreak/BIDMC-PPG-Respiration",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:17:13Z",
+ "size_checks": [
+  {
+   "key": "data/train-00000-of-00001.parquet",
+   "listing": 20178632,
+   "downloaded": 20178632,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "n_rows": 53,
+ "sfreq": 125.0,
+ "signal_names": [
+  "RESP",
+  "PLETH",
+  "V",
+  "AVR",
+  "II"
+ ],
+ "numerics_names": [
+  "HR",
+  "PULSE",
+  "RESP",
+  "SpO2"
+ ],
+ "label_column": "breaths_ann1 (breath annotations) -> breaths/min",
+ "labels": {
+  "value_counts": {
+   "records": 53,
+   "breath_rate_min": 6.0,
+   "breath_rate_median": 17.6,
+   "breath_rate_max": 24.6
+  },
+  "note": "continuous label (breathing rate), not classes"
+ },
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   2,
+   1600
+  ],
+  "seconds_given": 120.0
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "continuous target; within-file class test not defined"
+ },
+ "status": "FULL PASS",
+ "seconds": 7.0
+}

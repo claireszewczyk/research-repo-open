@@ -1,0 +1,658 @@
+{
+  "A->B|ubm": [
+    {
+      "subject": "synthB_ad/s1",
+      "score": 9.239624176871075e-09,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s2",
+      "score": 8.306586352091472e-08,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s3",
+      "score": 1.1377167652426579e-07,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s4",
+      "score": 5.846930051234267e-08,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s5",
+      "score": 6.234230909285543e-08,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s6",
+      "score": 1.4961729633000687e-08,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s7",
+      "score": 7.913095600997622e-08,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s8",
+      "score": 1.0245991433066592e-07,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_inf/s1",
+      "score": 0.9989168047904968,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s2",
+      "score": 0.9936245679855347,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s3",
+      "score": 0.9978141188621521,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s4",
+      "score": 0.99798983335495,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s5",
+      "score": 0.9978427886962891,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s6",
+      "score": 0.981829047203064,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s7",
+      "score": 0.9930912852287292,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s8",
+      "score": 0.9932184219360352,
+      "infant": 1
+    }
+  ],
+  "A->B|perm": [
+    {
+      "subject": "synthB_ad/s1",
+      "score": 6.060719417652627e-13,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s2",
+      "score": 2.2751772688067717e-10,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s3",
+      "score": 0.00026884066755883396,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s4",
+      "score": 2.730898245317803e-07,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s5",
+      "score": 4.7070024961071155e-11,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s6",
+      "score": 2.4511547305761106e-12,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s7",
+      "score": 3.405187021243705e-09,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s8",
+      "score": 8.851215871352736e-10,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_inf/s1",
+      "score": 0.7393885254859924,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s2",
+      "score": 0.6246153116226196,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s3",
+      "score": 0.7618924379348755,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s4",
+      "score": 0.7323158383369446,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s5",
+      "score": 0.7150764465332031,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s6",
+      "score": 0.593035876750946,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s7",
+      "score": 0.6887696385383606,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s8",
+      "score": 0.5612815618515015,
+      "infant": 1
+    }
+  ],
+  "A->B|hand": [
+    {
+      "subject": "synthB_ad/s1",
+      "score": 0.0001307438942603767,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s2",
+      "score": 0.00046272098552435637,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s3",
+      "score": 0.00010509790445212275,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s4",
+      "score": 0.00045314987073652446,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s5",
+      "score": 0.0002349643618799746,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s6",
+      "score": 0.00024238279729615897,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s7",
+      "score": 0.00038186059100553393,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s8",
+      "score": 0.00040094839641824365,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_inf/s1",
+      "score": 0.998721718788147,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s2",
+      "score": 0.9975959658622742,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s3",
+      "score": 0.9989703893661499,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s4",
+      "score": 0.9980137944221497,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s5",
+      "score": 0.9987999796867371,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s6",
+      "score": 0.9970510005950928,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s7",
+      "score": 0.998204231262207,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s8",
+      "score": 0.9980939626693726,
+      "infant": 1
+    }
+  ],
+  "A->B|alpha": [
+    {
+      "subject": "synthB_ad/s1",
+      "score": 0.0003741978434845805,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s2",
+      "score": 0.0006747447769157588,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s3",
+      "score": 0.0003754174686037004,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s4",
+      "score": 0.0007053454173728824,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s5",
+      "score": 0.0005087556201033294,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s6",
+      "score": 0.0004382533661555499,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s7",
+      "score": 0.000744413526263088,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_ad/s8",
+      "score": 0.0006758532836101949,
+      "infant": 0
+    },
+    {
+      "subject": "synthB_inf/s1",
+      "score": 0.9899935126304626,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s2",
+      "score": 0.9737918972969055,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s3",
+      "score": 0.9817081689834595,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s4",
+      "score": 0.9800563454627991,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s5",
+      "score": 0.9863170385360718,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s6",
+      "score": 0.9635838270187378,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s7",
+      "score": 0.9740136861801147,
+      "infant": 1
+    },
+    {
+      "subject": "synthB_inf/s8",
+      "score": 0.9783200621604919,
+      "infant": 1
+    }
+  ],
+  "B->A|ubm": [
+    {
+      "subject": "synthA_ad/s1",
+      "score": 0.10380576550960541,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s2",
+      "score": 0.013864457607269287,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s3",
+      "score": 0.024939680472016335,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s4",
+      "score": 0.0909905731678009,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s5",
+      "score": 0.016059821471571922,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s6",
+      "score": 0.0878913477063179,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s7",
+      "score": 0.059590622782707214,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s8",
+      "score": 0.029986387118697166,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_inf/s1",
+      "score": 0.999998927116394,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s2",
+      "score": 0.9999992847442627,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s3",
+      "score": 0.9999989867210388,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s4",
+      "score": 0.9999994039535522,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s5",
+      "score": 0.9999995827674866,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s6",
+      "score": 0.9999982118606567,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s7",
+      "score": 0.9999996423721313,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s8",
+      "score": 0.9999997019767761,
+      "infant": 1
+    }
+  ],
+  "B->A|perm": [
+    {
+      "subject": "synthA_ad/s1",
+      "score": 0.9268119931221008,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s2",
+      "score": 0.5436761975288391,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s3",
+      "score": 0.6365625858306885,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s4",
+      "score": 0.5899242162704468,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s5",
+      "score": 0.42584851384162903,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s6",
+      "score": 0.8643479943275452,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s7",
+      "score": 0.6302217841148376,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s8",
+      "score": 0.4050377607345581,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_inf/s1",
+      "score": 0.99998939037323,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s2",
+      "score": 0.999992311000824,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s3",
+      "score": 0.999990701675415,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s4",
+      "score": 0.9999951720237732,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s5",
+      "score": 0.9999934434890747,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s6",
+      "score": 0.9999905824661255,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s7",
+      "score": 0.9999402165412903,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s8",
+      "score": 0.9999884366989136,
+      "infant": 1
+    }
+  ],
+  "B->A|hand": [
+    {
+      "subject": "synthA_ad/s1",
+      "score": 0.04258791729807854,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s2",
+      "score": 0.01472519338130951,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s3",
+      "score": 0.027822811156511307,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s4",
+      "score": 0.04535675793886185,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s5",
+      "score": 0.010362128727138042,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s6",
+      "score": 0.032787129282951355,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s7",
+      "score": 0.03732414171099663,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s8",
+      "score": 0.014056336134672165,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_inf/s1",
+      "score": 0.9997494220733643,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s2",
+      "score": 0.9997330904006958,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s3",
+      "score": 0.9997003078460693,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s4",
+      "score": 0.9997828006744385,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s5",
+      "score": 0.9997909665107727,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s6",
+      "score": 0.9995896816253662,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s7",
+      "score": 0.9998083114624023,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s8",
+      "score": 0.9997938871383667,
+      "infant": 1
+    }
+  ],
+  "B->A|alpha": [
+    {
+      "subject": "synthA_ad/s1",
+      "score": 0.03886210545897484,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s2",
+      "score": 0.020667819306254387,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s3",
+      "score": 0.026582352817058563,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s4",
+      "score": 0.041577499359846115,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s5",
+      "score": 0.020709432661533356,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s6",
+      "score": 0.03506285324692726,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s7",
+      "score": 0.0299708042293787,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_ad/s8",
+      "score": 0.02087775617837906,
+      "infant": 0
+    },
+    {
+      "subject": "synthA_inf/s1",
+      "score": 0.9989559650421143,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s2",
+      "score": 0.9990584254264832,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s3",
+      "score": 0.9986430406570435,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s4",
+      "score": 0.9992204904556274,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s5",
+      "score": 0.9994165897369385,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s6",
+      "score": 0.9981136322021484,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s7",
+      "score": 0.9993669390678406,
+      "infant": 1
+    },
+    {
+      "subject": "synthA_inf/s8",
+      "score": 0.999325692653656,
+      "infant": 1
+    }
+  ]
+}

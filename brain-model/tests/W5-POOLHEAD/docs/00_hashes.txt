@@ -1,0 +1,30 @@
+# SHA-256 at pre-registration (2026-12-17T11:49:48Z), before any feature cached or head trained
+6f90fc912e616eb8f18bd7cdd08062c621f52b0bf14835d2fe75144402019931  preregistration.md
+92cecf58ced4d19f396feecc9abed03332d9cb61b2ad461d8a8a9723a613ba58  premortem.md
+# build code hashed 2026-12-17T11:52:06Z before the full build (feature caching only; no head trained)
+37cc0102942f847ca413e11f373b1fe54f321f9faed6291811377f1acf3cb92a  code/build.py
+38fd35250c03c385df8a88249253d47c4c83d407cfe502566daf993934231482  code/run_build.py
+039367d15ac9373421bc2d325df1d52e56354fcc67bd14e21f6f8107e2d831cb  code/w3lib.py
+581e510f9f7c82a62b9476433263d84c0e907cab462e112ede44edb872a2b693  code/s3list.py
+# analysis code hashed 2026-12-17T12:00:20Z: dry-run on synthetic data only, before any head saw real data (D1)
+f2df2523ec6f0eefc39f891b5a8136373de6eecae8be688b52d96bad6edd0d07  code/analyze.py
+51a5fec8a694dc5e8891d0e043f266363d8f64c9fd01842d98d77a3463b1776e  docs/deviations.md
+# after D2 addendum: e99b09b2c73e2f5f7d9d8bf2f1637f40650ac5edbdb37b91d036b6c84ed5c865  code/run_build.py
+# after D2 addendum: 0ba16c65cf85986a4a67c224715223e4d301dd96350f3d6b40a0b72a7087b875  docs/deviations.md
+# after D3 (2026-12-17T14:50:30Z):
+8385c1f9f27746b7baef4c5fd0e915b532ae2acf8459597fa3b1d3428244d29c  code/analyze.py
+4dc9cbef8740240dd6d921f0683c15f4f066eb9d5192af548826216773fd3edd  docs/deviations.md
+# after D4/D5 + posthoc (2026-12-17T19:02:06Z):
+53e3537529f31c10e9e9fabe941b16c84556d9ec6319f19320ea1c99606ea71a  docs/deviations.md
+b98206229dbf78d08d41fa373b3917f7302ecb1dd6691c1bea2f00d7f70324d9  code/posthoc.py
+030fa8324d46962dfeb01721bc030123bb987e8a4a8ca403fa98e21b25becccb  results/summary.json
+b8ec7e88bcc8f0942c4a7fae3b5e4da5cfcc5d1d7a1c7e477b7106a4c07d65f6  results/posthoc_stacker.json
+# final docs (2026-12-17T19:03:19Z):
+a03c92f6dc97bfa4d5e64cab809ee239d3d6c424d80f2455525f5044923afba3  docs/results.md
+a23c632f8978c89cb1e930f31ac61c9a865efc93f238dcf4c34e3723defd2efb  verdict.md
+89874a7839a1ffd1ccecfc6488cb9b57276fc222ff4f31bdcac5134c8043ce2b  dinner_version.md
+785108fcf867ef99fac75c9dfadfc151ee346504c9ba0fcfbe773b1a0ab6d105  README.md
+8df13ec06aed9b3974c1bf920fda1b49792ed6f0e983edcbd0cfb5351ef02b21  code/rerun_all.sh
+53e3537529f31c10e9e9fabe941b16c84556d9ec6319f19320ea1c99606ea71a  docs/deviations.md
+# README updated for Drive copy (2026-12-17T19:49:28Z):
+ead98942105e0946dc4213d1e253c7220e062dafff5c3d43c7544234fb49f9d3  README.md

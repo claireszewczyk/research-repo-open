@@ -1,0 +1,10 @@
+{
+ "id": "ds000117",
+ "started": "2026-12-16T16:52:19Z",
+ "n_candidate_data_files": 96,
+ "status": "FAIL",
+ "problems": [
+  "no data file under cap / matching config"
+ ],
+ "seconds": 1.0
+}

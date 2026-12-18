@@ -1,0 +1,8 @@
+# SHA-256 at pre-registration, 2026-12-16T20:57:12Z, before any full download, model fit or UBM-vs-HAND comparison
+5045636ecf0ee5c9c7b995c1e2a3255286e1e8a045d16e51b22ba4338b5fe1fd  docs/preregistration.md
+2884b068eb28799dc7264c5c1fd00a1b9987aaf038207aacd6eb70c64559aa3e  docs/premortem.md
+c6ac5626d6e09481a76efe125d56aeb5d71cca7c7059b19ec915dd807a37805b  docs/01_preflight.md
+550e9ccc8b9206f5d356fc2f169b65a8c64c2c9f669710ce118205bc4f5ff632  code/w3lib.py
+76203f9da72ce38685f23136b0531a432ab1474ffe8a5c2dd64d7ffc85224671  code/build.py
+493a6d1872a630a734aff37dc23e7c7b4d47ba6f084fa0a20646b5b41854012f  code/preflight.py
+581e510f9f7c82a62b9476433263d84c0e907cab462e112ede44edb872a2b693  code/s3list.py

@@ -1,0 +1,366 @@
+SN001 epochs 854 selected 337 transitions 6
+hand (854, 137) 20s
+small (337, 384) 64s
+base (337, 768) 272s
+perm (337, 768) 491s
+noeye (278, 768) 656s
+done SN001 656s
+SN002 epochs 856 selected 239 transitions 6
+hand (856, 137) 33s
+small (239, 384) 133s
+base (239, 768) 262s
+perm (239, 768) 423s
+noeye (183, 768) 510s
+done SN002 510s
+SN003 epochs 954 selected 568 transitions 13
+hand (954, 137) 41s
+small (568, 384) 222s
+base (568, 768) 583s
+perm (568, 768) 955s
+noeye (511, 768) 1174s
+done SN003 1174s
+SN004 epochs 1016 selected 269 transitions 7
+hand (1016, 137) 38s
+small (269, 384) 176s
+base (269, 768) 359s
+perm (269, 768) 541s
+noeye (210, 768) 636s
+done SN004 636s
+SN006 epochs 866 selected 378 transitions 9
+hand (866, 137) 24s
+small (378, 384) 128s
+base (378, 768) 363s
+perm (378, 768) 622s
+noeye (319, 768) 757s
+done SN006 758s
+SN007 epochs 1034 selected 224 transitions 3
+hand (1034, 137) 44s
+small (224, 384) 111s
+base (224, 768) 226s
+perm (224, 768) 347s
+noeye (166, 768) 416s
+done SN007 416s
+SN008 epochs 847 selected 185 transitions 3
+hand (847, 137) 30s
+small (185, 384) 113s
+base (185, 768) 240s
+perm (185, 768) 351s
+noeye (125, 768) 402s
+done SN008 402s
+SN018 epochs 862 selected 301 transitions 9
+hand (862, 137) 31s
+small (301, 384) 159s
+base (301, 768) 313s
+perm (301, 768) 515s
+noeye (243, 768) 638s
+done SN018 638s
+SN019 epochs 840 selected 483 transitions 9
+hand (840, 137) 31s
+small (483, 384) 204s
+base (483, 768) 317s
+perm (483, 768) 433s
+noeye (423, 768) 502s
+done SN019 502s
+SN020 epochs 948 selected 563 transitions 11
+hand (948, 137) 22s
+small (563, 384) 74s
+base (563, 768) 221s
+perm (563, 768) 361s
+noeye (508, 768) 450s
+done SN020 450s
+SN021 epochs 956 selected 348 transitions 4
+hand (956, 137) 24s
+small (348, 384) 64s
+base (348, 768) 153s
+perm (348, 768) 248s
+noeye (291, 768) 311s
+done SN021 311s
+SN022 epochs 1002 selected 367 transitions 4
+hand (1002, 137) 24s
+small (367, 384) 72s
+base (367, 768) 168s
+perm (367, 768) 261s
+noeye (307, 768) 319s
+done SN022 319s
+SN024 epochs 857 selected 444 transitions 17
+hand (857, 137) 22s
+small (444, 384) 72s
+base (444, 768) 179s
+perm (444, 768) 300s
+noeye (389, 768) 376s
+done SN024 376s
+SN042 epochs 1150 selected 327 transitions 4
+hand (1150, 137) 35s
+small (327, 384) 78s
+base (327, 768) 168s
+perm (327, 768) 255s
+noeye (269, 768) 305s
+done SN042 305s
+SN043 epochs 1014 selected 195 transitions 4
+hand (1014, 137) 26s
+small (195, 384) 55s
+base (195, 768) 109s
+perm (195, 768) 156s
+noeye (139, 768) 185s
+done SN043 185s
+SN044 epochs 971 selected 234 transitions 5
+hand (971, 137) 24s
+small (234, 384) 57s
+base (234, 768) 114s
+perm (234, 768) 166s
+noeye (176, 768) 196s
+done SN044 196s
+SN046 epochs 711 selected 225 transitions 3
+hand (711, 137) 15s
+small (225, 384) 44s
+base (225, 768) 97s
+perm (225, 768) 149s
+noeye (165, 768) 176s
+done SN046 176s
+SN048 epochs 1256 selected 743 transitions 14
+hand (1256, 137) 28s
+small (743, 384) 91s
+base (743, 768) 250s
+perm (743, 768) 427s
+noeye (684, 768) 552s
+done SN048 552s
+SN049 epochs 801 selected 178 transitions 2
+hand (801, 137) 18s
+small (178, 384) 47s
+base (178, 768) 91s
+perm (178, 768) 137s
+noeye (119, 768) 161s
+done SN049 161s
+SN051 epochs 929 selected 246 transitions 5
+hand (929, 137) 24s
+small (246, 384) 58s
+base (246, 768) 124s
+perm (246, 768) 186s
+noeye (186, 768) 224s
+done SN051 224s
+SN052 epochs 1011 selected 679 transitions 14
+hand (1011, 137) 24s
+small (679, 384) 91s
+base (679, 768) 263s
+perm (679, 768) 427s
+noeye (621, 768) 541s
+done SN052 541s
+SN053 epochs 940 selected 324 transitions 10
+hand (940, 137) 24s
+small (324, 384) 63s
+base (324, 768) 134s
+perm (324, 768) 205s
+noeye (266, 768) 254s
+done SN053 254s
+SN055 epochs 995 selected 489 transitions 5
+hand (995, 137) 24s
+small (489, 384) 75s
+base (489, 768) 194s
+perm (489, 768) 308s
+noeye (430, 768) 391s
+done SN055 391s
+SN056 epochs 1153 selected 872 transitions 26
+hand (1153, 137) 31s
+small (872, 384) 123s
+base (872, 768) 358s
+perm (872, 768) 597s
+noeye (829, 768) 765s
+done SN056 765s
+SN060 epochs 942 selected 230 transitions 6
+hand (942, 137) 24s
+small (230, 384) 56s
+base (230, 768) 112s
+perm (230, 768) 170s
+noeye (176, 768) 206s
+done SN060 206s
+SN061 epochs 862 selected 302 transitions 6
+hand (862, 137) 20s
+small (302, 384) 62s
+base (302, 768) 143s
+perm (302, 768) 223s
+noeye (242, 768) 271s
+done SN061 271s
+SN063 epochs 1240 selected 554 transitions 11
+hand (1240, 137) 30s
+small (554, 384) 90s
+base (554, 768) 230s
+perm (554, 768) 388s
+noeye (496, 768) 490s
+done SN063 490s
+SN065 epochs 1039 selected 299 transitions 4
+hand (1039, 137) 25s
+small (299, 384) 64s
+base (299, 768) 148s
+perm (299, 768) 229s
+noeye (239, 768) 280s
+done SN065 280s
+SN066 epochs 1010 selected 273 transitions 4
+hand (1010, 137) 25s
+small (273, 384) 69s
+base (273, 768) 151s
+perm (273, 768) 229s
+noeye (217, 768) 276s
+done SN066 276s
+SN084 epochs 876 selected 164 transitions 2
+hand (876, 137) 25s
+small (164, 384) 54s
+base (164, 768) 104s
+perm (164, 768) 156s
+noeye (104, 768) 184s
+done SN084 184s
+SN085 epochs 1006 selected 423 transitions 8
+hand (1006, 137) 27s
+small (423, 384) 79s
+base (423, 768) 194s
+perm (423, 768) 310s
+noeye (365, 768) 382s
+done SN085 382s
+SN086 epochs 697 selected 295 transitions 6
+hand (697, 137) 17s
+small (295, 384) 59s
+base (295, 768) 142s
+perm (295, 768) 226s
+noeye (238, 768) 275s
+done SN086 276s
+SN087 epochs 835 selected 161 transitions 3
+hand (835, 137) 22s
+small (161, 384) 54s
+base (161, 768) 100s
+perm (161, 768) 149s
+noeye (101, 768) 174s
+done SN087 174s
+SN089 epochs 806 selected 315 transitions 4
+hand (806, 137) 22s
+small (315, 384) 64s
+base (315, 768) 152s
+perm (315, 768) 240s
+noeye (255, 768) 293s
+done SN089 293s
+SN115 epochs 857 selected 277 transitions 6
+hand (857, 137) 23s
+small (277, 384) 60s
+base (277, 768) 137s
+perm (277, 768) 220s
+noeye (217, 768) 267s
+done SN115 267s
+SN118 epochs 996 selected 388 transitions 7
+hand (996, 137) 25s
+small (388, 384) 73s
+base (388, 768) 182s
+perm (388, 768) 297s
+noeye (328, 768) 369s
+done SN118 369s
+SN119 epochs 916 selected 198 transitions 4
+hand (916, 137) 22s
+small (198, 384) 50s
+base (198, 768) 107s
+perm (198, 768) 164s
+noeye (138, 768) 198s
+done SN119 198s
+SN121 epochs 1083 selected 177 transitions 3
+hand (1083, 137) 24s
+small (177, 384) 54s
+base (177, 768) 105s
+perm (177, 768) 152s
+noeye (119, 768) 179s
+done SN121 179s
+SN122 epochs 845 selected 230 transitions 4
+hand (845, 137) 19s
+small (230, 384) 50s
+base (230, 768) 112s
+perm (230, 768) 170s
+noeye (173, 768) 208s
+done SN122 208s
+SN131 epochs 961 selected 301 transitions 8
+hand (961, 137) 22s
+small (301, 384) 60s
+base (301, 768) 144s
+perm (301, 768) 225s
+noeye (242, 768) 277s
+done SN131 277s
+SN133 epochs 995 selected 628 transitions 22
+hand (995, 137) 23s
+small (628, 384) 88s
+base (628, 768) 257s
+perm (628, 768) 435s
+noeye (569, 768) 547s
+done SN133 547s
+SN136 epochs 696 selected 204 transitions 2
+hand (696, 137) 17s
+small (204, 384) 43s
+base (204, 768) 85s
+perm (204, 768) 135s
+noeye (144, 768) 162s
+done SN136 162s
+SN137 epochs 1069 selected 529 transitions 10
+hand (1069, 137) 22s
+small (529, 384) 72s
+base (529, 768) 193s
+perm (529, 768) 309s
+noeye (473, 768) 388s
+done SN137 388s
+SN138 epochs 1120 selected 241 transitions 8
+hand (1120, 137) 26s
+small (241, 384) 55s
+base (241, 768) 115s
+perm (241, 768) 178s
+noeye (182, 768) 216s
+done SN138 216s
+SN140 epochs 1311 selected 596 transitions 12
+hand (1311, 137) 31s
+small (596, 384) 87s
+base (596, 768) 227s
+perm (596, 768) 360s
+noeye (538, 768) 442s
+done SN140 442s
+SN141 epochs 1065 selected 314 transitions 5
+hand (1065, 137) 24s
+small (314, 384) 57s
+base (314, 768) 126s
+perm (314, 768) 200s
+noeye (254, 768) 251s
+done SN141 251s
+SN142 epochs 908 selected 388 transitions 13
+hand (908, 137) 21s
+small (388, 384) 68s
+base (388, 768) 170s
+perm (388, 768) 267s
+noeye (330, 768) 329s
+done SN142 329s
+SN143 epochs 942 selected 568 transitions 17
+hand (942, 137) 21s
+small (568, 384) 75s
+base (568, 768) 213s
+perm (568, 768) 346s
+noeye (515, 768) 426s
+done SN143 426s
+SN144 epochs 793 selected 124 transitions 1
+hand (793, 137) 17s
+small (124, 384) 36s
+base (124, 768) 63s
+perm (124, 768) 90s
+noeye (65, 768) 102s
+done SN144 102s
+SN145 epochs 785 selected 353 transitions 3
+hand (785, 137) 17s
+small (353, 384) 53s
+base (353, 768) 137s
+perm (353, 768) 216s
+noeye (293, 768) 264s
+done SN145 264s
+SN146 epochs 1022 selected 719 transitions 14
+hand (1022, 137) 22s
+small (719, 384) 89s
+base (719, 768) 252s
+perm (719, 768) 408s
+noeye (663, 768) 530s
+done SN146 530s
+SN147 epochs 904 selected 269 transitions 7
+hand (904, 137) 20s
+small (269, 384) 50s
+base (269, 768) 108s
+perm (269, 768) 170s
+noeye (210, 768) 203s
+done SN147 203s
+BUILD FINISHED hmc
+BUILD FINISHED hmc

@@ -1,0 +1,13 @@
+# SHA-256 at preregistration, 2026-12-17T02:27:02Z, before any model fit or result
+53171ce6ac16f8dfc806fe7542b7cc7c55dd6f6dbaee4877d8f24867d34c8342  docs/preregistration.md
+fbd9d7aa6d0cc4b7dd0ef363d20111bf7a6ae810369ff3b1492b8da04d774bce  docs/premortem.md
+d99978c20b487de17bdf58f70d2d0134b347512d0639747c108ff3bc1173f122  code/common.py
+7b8b5a68e78d719befddebd7fe11f7c999528dee61c989b47cb921751311b6da  code/build_night.py
+eb91f4d6c17d6f3e7c7d91c9e285e088b7af435e8cdddb8c1b650725be049c9b  code/run_build.sh
+
+# SHA-256 of the same files at upload, 2026-12-17T11:23:02Z. preregistration.md and premortem.md are unchanged. build_night.py changed once (D7 memory fix; same output), run_build.sh unchanged.
+53171ce6ac16f8dfc806fe7542b7cc7c55dd6f6dbaee4877d8f24867d34c8342  docs/preregistration.md
+fbd9d7aa6d0cc4b7dd0ef363d20111bf7a6ae810369ff3b1492b8da04d774bce  docs/premortem.md
+d99978c20b487de17bdf58f70d2d0134b347512d0639747c108ff3bc1173f122  code/common.py
+66ec15a91ea04b014892287b6cfa54f8a7df0bb9a07a6450fd315901eafbce18  code/build_night.py
+eb91f4d6c17d6f3e7c7d91c9e285e088b7af435e8cdddb8c1b650725be049c9b  code/run_build.sh

@@ -1,0 +1,130 @@
+{
+ "id": "ds007221",
+ "started": "2026-12-16T17:12:48Z",
+ "n_candidate_data_files": 170,
+ "picked": [
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_eeg.vhdr",
+   "payload_bytes": 103141200
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_eeg.vhdr",
+   "listing": 1994,
+   "head": 1994,
+   "downloaded": 1994,
+   "match": true
+  },
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_eeg.vmrk",
+   "listing": 1753,
+   "head": 1753,
+   "downloaded": 1753,
+   "match": true
+  },
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_eeg.eeg",
+   "listing": 103141200,
+   "head": 103141200,
+   "downloaded": 103141200,
+   "match": true
+  },
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_events.tsv",
+   "listing": 1166,
+   "head": 1166,
+   "downloaded": 1166,
+   "match": true
+  },
+  {
+   "key": "ds007221/sub-05/ses-01/eeg/sub-05_ses-01_task-graz_run-04_channels.tsv",
+   "listing": 4004,
+   "head": 4004,
+   "downloaded": 4004,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "vhdr_datafile": "sub-05_ses-01_task-graz_run-04_eeg.eeg",
+ "header": [
+  {
+   "kind": "vhdr",
+   "note": "no sample count in header; truncation shows up as events beyond the end",
+   "ok": null
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 69/69 (exact name match: 69)",
+   "n_channels": 69,
+   "n_data_channels": 69,
+   "sfreq": 1000.0,
+   "duration_s": 373.7,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample"
+  ],
+  "n_rows": 40,
+  "label_column": "trial_type",
+  "value_counts": {
+   "rest": 10,
+   "left_hand": 10,
+   "right_hand": 10,
+   "feet": 10
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 20
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "left_hand",
+   "right_hand"
+  ]
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 27.3
+}

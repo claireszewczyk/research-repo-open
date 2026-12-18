@@ -1,0 +1,131 @@
+CODE MAP CHECK: REM-EMG criterion failed; standard map kept (deviation A6)            emg      delta
+code                     
+0    -9.213191  -3.433718
+1    -9.473886  -3.458960
+2    -9.555249  -2.304811
+3    -9.437425  -0.562965
+4    -9.467461  -3.320443
+8    -8.537828 -13.284607
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+   kind  wake_vs_nrem_auc  balanced_acc_5class  n1rem_vs_rest_auc
+0   ubm          0.915916             0.679683           0.877896
+1  hand          0.899039             0.663639           0.854448
+2  perm          0.890530             0.582389           0.826725
+              ubm      hand      perm
+sub                                  
+sub-001 -0.005605 -0.071132  0.047318
+sub-002 -0.023694 -0.041394 -0.042909
+sub-003  0.043178  0.028604  0.021593
+sub-004 -0.032634 -0.035066 -0.015792
+sub-005  0.015875  0.043160  0.063117
+sub-006  0.304089 -0.011738  0.094590
+sub-007  0.061765 -0.026704 -0.017667
+sub-008  0.021200  0.011260  0.050478
+sub-009  0.004148  0.026692  0.006280
+sub-010  0.052917  0.044459  0.151741
+sub-011 -0.017813 -0.000399  0.075640
+sub-012  0.000409  0.000277  0.008285
+sub-013 -0.012289 -0.040500 -0.005003
+DATA_DIR/R3-46/code/analyze.py:191: ConvergenceWarning: The MLE may be on the boundary of the parameter space.
+  vc_formula={"ses": "0 + C(ses)"}).fit(reml=True)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+{
+ "code_map_standard_ok": false,
+ "code_map_override_A6": true,
+ "n_human_recordings": 128,
+ "n_human_pids": 100,
+ "n_train_windows": 45031,
+ "n_test_windows": 9997,
+ "K5_auc_ubm": 0.9159156627471083,
+ "K5_pass": true,
+ "n_mediums": 13,
+ "mean_d": {
+  "ubm": 0.031657256047415455,
+  "hand": -0.005575585996923157,
+  "perm": 0.03366707547721513
+ },
+ "median_d": {
+  "ubm": 0.004147953043381374,
+  "hand": -0.0003994647413492203,
+  "perm": 0.021592953552802413
+ },
+ "P1_wilcoxon_p": 0.1527099609375,
+ "P1_wilcoxon_pass": false,
+ "hand_wilcoxon_p": 0.6822509765625,
+ "perm_wilcoxon_p": 0.02392578125,
+ "boot_ubm_minus_hand_CI": [
+  0.0007657808427333847,
+  0.09038480412695363
+ ],
+ "boot_vs_hand_pass": true,
+ "boot_ubm_minus_perm_CI": [
+  -0.03886045442884202,
+  0.043027528384673955
+ ],
+ "boot_vs_perm_pass": false,
+ "K1_hand_ge_ubm": false,
+ "shuffle_null_sessions_used": 21,
+ "shuffle_null_p": 0.0008,
+ "K4_sign_flip": false,
+ "K2_mean_d80": 0.029107265246029083,
+ "K2_p80": 0.2486572265625,
+ "K2_pass": false,
+ "alpha_n_mediums": 13,
+ "alpha_mean_d": 0.028071194076731514,
+ "alpha_p": 0.2486572265625,
+ "alpha_pass": false,
+ "alpha_windows_kept": {
+  "rest": 2272,
+  "trance": 1874
+ },
+ "alpha_windows_before": {
+  "rest": 2541,
+  "trance": 2003
+ },
+ "K3_coef": 0.034508968982916124,
+ "K3_p": 0.0017556018118395549,
+ "K3_block_index_coef": -0.0035846844883312802,
+ "K3_line_coef": -0.0021117479395967513,
+ "K3_pass": true,
+ "P3_n": 9,
+ "P3_median_d": -0.02173510193824768,
+ "P3_p_two_sided": 0.42578125,
+ "P3_same_sign": false,
+ "P3_median_d_hand": -0.05817037324110667,
+ "P3_median_d_perm": -0.05113861213127772,
+ "K6_opposite": true,
+ "twin4_auc_trance_vs_drowsy": 0.9931720757421861,
+ "twin4_auc_rest_vs_drowsy": 0.9790603383507344,
+ "twin4_pass": true,
+ "twin4_uninformative": true,
+ "twin4_cosine_trance_rest_vs_drowsy_alert": 0.3331061601638794,
+ "P2_EXPLORATORY_n": 13,
+ "P2_EXPLORATORY_mean_rho": -0.016431394640605154,
+ "P2_EXPLORATORY_t_p": 0.9143039007533025,
+ "verdict": "KILLED"
+}
+exit=0

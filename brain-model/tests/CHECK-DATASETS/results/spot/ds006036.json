@@ -1,0 +1,120 @@
+{
+ "id": "ds006036",
+ "started": "2026-12-16T17:22:51Z",
+ "n_candidate_data_files": 176,
+ "picked": [
+  {
+   "key": "ds006036/sub-023/eeg/sub-023_task-photomark_eeg.set",
+   "payload_bytes": 13639542
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds006036/sub-023/eeg/sub-023_task-photomark_eeg.set",
+   "listing": 236942,
+   "head": 236942,
+   "downloaded": 236942,
+   "match": true
+  },
+  {
+   "key": "ds006036/sub-023/eeg/sub-023_task-photomark_eeg.fdt",
+   "listing": 13402600,
+   "head": 13402600,
+   "downloaded": 13402600,
+   "match": true
+  },
+  {
+   "key": "ds006036/sub-023/eeg/sub-023_task-photomark_events.tsv",
+   "listing": 17029,
+   "head": 17029,
+   "downloaded": 17029,
+   "match": true
+  },
+  {
+   "key": "ds006036/sub-023/eeg/sub-023_task-photomark_channels.tsv",
+   "listing": 227,
+   "head": 227,
+   "downloaded": 227,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 13402600,
+   "actual_bytes": 13402600,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 0/19 (exact name match: 19)",
+   "n_channels": 19,
+   "n_data_channels": 19,
+   "sfreq": 500.0,
+   "duration_s": 352.7,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "trial_type"
+  ],
+  "n_rows": 594,
+  "label_column": "trial_type",
+  "value_counts": {
+   "EO": 7,
+   "EC": 7
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 158
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "EC",
+   "EO"
+  ]
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 10.5
+}

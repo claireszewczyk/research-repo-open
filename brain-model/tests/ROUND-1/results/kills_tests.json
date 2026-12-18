@@ -1,0 +1,113 @@
+{
+ "tests": [
+  {
+   "id": "K1",
+   "question": "Timing: rain probe flags the window ending at the first gauge tip (no recorded rain yet) vs humid dry",
+   "auc": 0.8319468961459252,
+   "diff": null,
+   "p_raw": 0.0005,
+   "p_holm": 0.006,
+   "significant": true
+  },
+  {
+   "id": "K2",
+   "question": "Timing: window holding the first 10 min of recorded rain vs humid dry",
+   "auc": 0.8856661272923408,
+   "diff": null,
+   "p_raw": 0.0005,
+   "p_holm": 0.006,
+   "significant": true
+  },
+  {
+   "id": "K3",
+   "question": "Dew: rain probe flags likely dew mornings vs RH-matched humid nights",
+   "auc": 0.4427848805205844,
+   "diff": null,
+   "p_raw": 0.9105,
+   "p_holm": 1.0,
+   "significant": false
+  },
+  {
+   "id": "K4",
+   "question": "Pops: pop count separates rain from dry",
+   "auc": 0.8192029253111773,
+   "diff": null,
+   "p_raw": 0.0005,
+   "p_holm": 0.006,
+   "significant": true
+  },
+  {
+   "id": "K5",
+   "question": "Pops: UBM still beats scrambled weights + pop features",
+   "auc": 0.9403805733700041,
+   "diff": 0.03530995471242426,
+   "p_raw": 0.0005,
+   "p_holm": 0.006,
+   "significant": true
+  },
+  {
+   "id": "K6",
+   "question": "Pops: UBM beats scrambled weights in windows with no pops",
+   "auc": 0.7695401204272089,
+   "diff": 0.06305580380034281,
+   "p_raw": 0.0755,
+   "p_holm": 0.5285,
+   "significant": false
+  },
+  {
+   "id": "K7",
+   "question": "Pops: human-EEG pop probe (synthetic pops), UBM beats scrambled, zero-shot on ivy",
+   "auc": 0.8052915901476467,
+   "diff": 0.013209519612862763,
+   "p_raw": 0.251,
+   "p_holm": 1.0,
+   "significant": false
+  },
+  {
+   "id": "K8",
+   "question": "Maintenance (Dev. 7): UBM beats scrambled after dropping gap / scale-jump days",
+   "auc": 0.9177346117877706,
+   "diff": 0.1227919056257254,
+   "p_raw": 0.0005,
+   "p_holm": 0.006,
+   "significant": true
+  },
+  {
+   "id": "K9",
+   "question": "Maintenance (Dev. 7): UBM beats handcrafted after dropping those days",
+   "auc": 0.9177346117877706,
+   "diff": 0.004068594864399033,
+   "p_raw": 0.3295,
+   "p_holm": 1.0,
+   "significant": false
+  },
+  {
+   "id": "K10",
+   "question": "Second site (vineyard): ivy probe, unchanged, AUC > 0.5",
+   "auc": 0.490193009553752,
+   "diff": null,
+   "p_raw": 0.713,
+   "p_holm": 1.0,
+   "significant": false
+  },
+  {
+   "id": "K11",
+   "question": "Second site: UBM beats scrambled",
+   "auc": 0.490193009553752,
+   "diff": -0.02699428576107099,
+   "p_raw": 0.9065,
+   "p_holm": 1.0,
+   "significant": false
+  },
+  {
+   "id": "K12",
+   "question": "Second site: UBM beats handcrafted",
+   "auc": 0.490193009553752,
+   "diff": -0.031110576073578478,
+   "p_raw": 0.8285,
+   "p_holm": 1.0,
+   "significant": false
+  }
+ ],
+ "verdict": "WEAKER"
+}

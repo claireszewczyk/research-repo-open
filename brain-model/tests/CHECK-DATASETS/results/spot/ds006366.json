@@ -1,0 +1,114 @@
+{
+ "id": "ds006366",
+ "started": "2026-12-16T16:59:48Z",
+ "n_candidate_data_files": 148,
+ "picked": [
+  {
+   "key": "ds006366/sub-070/eeg/sub-070_task-sleep_run-1_eeg.edf",
+   "payload_bytes": 30112192
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds006366/sub-070/eeg/sub-070_task-sleep_run-1_eeg.edf",
+   "listing": 30112192,
+   "head": 30112192,
+   "downloaded": 30112192,
+   "match": true
+  },
+  {
+   "key": "ds006366/sub-070/eeg/sub-070_task-sleep_run-1_events.tsv",
+   "listing": 51243,
+   "head": 51243,
+   "downloaded": 51243,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 21600,
+   "expected_bytes": 30112192,
+   "actual_bytes": 30112192,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 5,
+   "n_data_channels": 5,
+   "sfreq": 128.0,
+   "duration_s": 21600.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "EEG1",
+    "EEG2",
+    "EEG3",
+    "EEG4",
+    "EMG"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "stage"
+  ],
+  "n_rows": 5400,
+  "label_column": "stage",
+  "value_counts": {
+   "2": 3698,
+   "1": 1430,
+   "3": 272
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 5400
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   5,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 5,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "2",
+   "1"
+  ],
+  "n": [
+   3698,
+   1430
+  ],
+  "bal_acc": 0.888,
+  "ci95": [
+   0.877,
+   0.897
+  ],
+  "null_mean": 0.5,
+  "null_95": 0.5,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 367.5
+}

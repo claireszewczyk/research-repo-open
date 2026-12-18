@@ -1,0 +1,36 @@
+{
+ "UBM": {
+  "domain_auc": 1.0,
+  "aalborg_median_abs_z": 4.071242332458496,
+  "aalborg_frac_dims_beyond_4sd": 0.5075860507246377
+ },
+ "PERM0": {
+  "domain_auc": 1.0,
+  "aalborg_median_abs_z": 6.430078506469727,
+  "aalborg_frac_dims_beyond_4sd": 0.6641433747412008
+ },
+ "PERM1": {
+  "domain_auc": 1.0,
+  "aalborg_median_abs_z": 6.20125675201416,
+  "aalborg_frac_dims_beyond_4sd": 0.6611510093167702
+ },
+ "PERM2": {
+  "domain_auc": 1.0,
+  "aalborg_median_abs_z": 6.33907413482666,
+  "aalborg_frac_dims_beyond_4sd": 0.6686723602484472
+ },
+ "HAND": {
+  "domain_auc": 1.0,
+  "aalborg_median_abs_z": 2.6959519874676943,
+  "aalborg_frac_dims_beyond_4sd": 0.432712215320911
+ },
+ "RAW": {
+  "domain_auc": 0.991416149068323,
+  "aalborg_median_abs_z": 6.333841902040031,
+  "aalborg_frac_dims_beyond_4sd": 0.8769409937888198
+ },
+ "window_std_before_scaling": {
+  "hust_median": 1.1037633419036865,
+  "aalborg_median": 1.6196026802062988
+ }
+}

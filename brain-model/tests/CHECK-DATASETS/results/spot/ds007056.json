@@ -1,0 +1,124 @@
+{
+ "id": "ds007056",
+ "started": "2026-12-16T16:58:10Z",
+ "n_candidate_data_files": 286,
+ "picked": [
+  {
+   "key": "ds007056/sub-3020/eeg/sub-3020_task-VisualOddball_eeg.set",
+   "payload_bytes": 28816528
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds007056/sub-3020/eeg/sub-3020_task-VisualOddball_eeg.set",
+   "listing": 28816528,
+   "head": 28816528,
+   "downloaded": 28816528,
+   "match": true
+  },
+  {
+   "key": "ds007056/sub-3020/eeg/sub-3020_task-VisualOddball_events.tsv",
+   "listing": 10338,
+   "head": 10338,
+   "downloaded": 10338,
+   "match": true
+  },
+  {
+   "key": "ds007056/sub-3020/eeg/sub-3020_task-VisualOddball_channels.tsv",
+   "listing": 392,
+   "head": 392,
+   "downloaded": 392,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set (data inside)",
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 32,
+   "n_data_channels": 32,
+   "sfreq": 500.0,
+   "duration_s": 429.8,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "FP1",
+    "Fz",
+    "F3",
+    "F7",
+    "FC3",
+    "C3",
+    "C5",
+    "TP9"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "value"
+  ],
+  "n_rows": 433,
+  "label_column": "value",
+  "value_counts": {
+   "n/a": 223,
+   "standard": 168,
+   "target": 42
+  },
+  "other_markers": {
+   "n/a": 223
+  },
+  "onset_outside_recording": 0,
+  "n_epochs": 210
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "standard",
+   "target"
+  ],
+  "n": [
+   168,
+   42
+  ],
+  "bal_acc": 0.58,
+  "ci95": [
+   0.517,
+   0.645
+  ],
+  "null_mean": 0.499,
+  "null_95": 0.533,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 95.2
+}

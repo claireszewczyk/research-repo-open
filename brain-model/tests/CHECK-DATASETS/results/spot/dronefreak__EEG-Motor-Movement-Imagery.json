@@ -1,0 +1,76 @@
+{
+ "id": "dronefreak/EEG-Motor-Movement-Imagery",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:18:09Z",
+ "size_checks": [
+  {
+   "key": "data/train-00015-of-00016.parquet",
+   "listing": 81192364,
+   "downloaded": 81192364,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "n_rows": 1459,
+ "label_column": "label",
+ "subjects": [
+  106,
+  107,
+  108,
+  109
+ ],
+ "labels": {
+  "value_counts": {
+   "rest": 710,
+   "left_fist": 182,
+   "right_fist": 178,
+   "both_fists": 175,
+   "both_feet": 174,
+   "eyes_open": 4,
+   "eyes_closed": 4
+  }
+ },
+ "run_types": {
+  "task": 1443,
+  "baseline": 16
+ },
+ "sfreq": 160.0,
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "seconds_given": 60.2
+ },
+ "condition_values": {
+  "imagined": 732,
+  "executed": 711,
+  "eyes_open": 8,
+  "eyes_closed": 8
+ },
+ "sanity_subset": "subject 106, left_fist vs right_fist segments (imagery and execution runs pooled; see condition_values)",
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "left_fist",
+   "right_fist"
+  ],
+  "n": [
+   46,
+   44
+  ],
+  "bal_acc": 0.542,
+  "ci95": [
+   0.448,
+   0.644
+  ],
+  "null_mean": 0.488,
+  "null_95": 0.599,
+  "p_perm": 0.2836
+ },
+ "status": "FULL PASS",
+ "seconds": 11.7
+}

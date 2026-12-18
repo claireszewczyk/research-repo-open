@@ -1,0 +1,2858 @@
+{
+  "A->B|ubm": [
+    {
+      "subject": "ds004148/sub-01",
+      "score": 0.8946563005447388,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-02",
+      "score": 0.10478047281503677,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-03",
+      "score": 0.7993513941764832,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-04",
+      "score": 0.39315709471702576,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-05",
+      "score": 0.4862985610961914,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-06",
+      "score": 0.5117072463035583,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-07",
+      "score": 0.8782890439033508,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-08",
+      "score": 0.5608606934547424,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-09",
+      "score": 0.7573941946029663,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-10",
+      "score": 0.8048771619796753,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-11",
+      "score": 0.3981396555900574,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-12",
+      "score": 0.6901204586029053,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-13",
+      "score": 0.43800270557403564,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-14",
+      "score": 0.6915118098258972,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-15",
+      "score": 0.5143356323242188,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-16",
+      "score": 0.20685286819934845,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-17",
+      "score": 0.11305660754442215,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-18",
+      "score": 0.556643545627594,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-19",
+      "score": 0.24117301404476166,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-20",
+      "score": 0.9483656287193298,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-21",
+      "score": 0.1947237104177475,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-22",
+      "score": 0.9693032503128052,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-23",
+      "score": 0.30925124883651733,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-24",
+      "score": 0.789944052696228,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-25",
+      "score": 0.30352193117141724,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-26",
+      "score": 0.7490858435630798,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-27",
+      "score": 0.12250395864248276,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-28",
+      "score": 0.33378535509109497,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-29",
+      "score": 0.845068097114563,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-30",
+      "score": 0.16710808873176575,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-31",
+      "score": 0.07807281613349915,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-32",
+      "score": 0.3013232946395874,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-33",
+      "score": 0.17513905465602875,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-34",
+      "score": 0.15718592703342438,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-35",
+      "score": 0.9874938726425171,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-36",
+      "score": 0.13706262409687042,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-37",
+      "score": 0.6626762747764587,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-38",
+      "score": 0.42162781953811646,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-39",
+      "score": 0.8637774586677551,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-40",
+      "score": 0.5552486181259155,
+      "infant": 0
+    },
+    {
+      "subject": "ds004635/sub-S1",
+      "score": 0.991402268409729,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S10",
+      "score": 0.9997158646583557,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S11",
+      "score": 0.9990904331207275,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S12",
+      "score": 0.9998040795326233,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S13",
+      "score": 0.9994872808456421,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S14",
+      "score": 0.9999686479568481,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S15",
+      "score": 0.9981234073638916,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S16",
+      "score": 0.9993250370025635,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S17",
+      "score": 0.9945266842842102,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S18",
+      "score": 0.9934245347976685,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S19",
+      "score": 0.998779833316803,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S2",
+      "score": 0.9980400204658508,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S20",
+      "score": 0.999884307384491,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S21",
+      "score": 0.9985952973365784,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S22",
+      "score": 0.9991641640663147,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S23",
+      "score": 0.9702986478805542,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S24",
+      "score": 0.9998846054077148,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S25",
+      "score": 0.9999415874481201,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S26",
+      "score": 0.9992374777793884,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S27",
+      "score": 0.9984442591667175,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S28",
+      "score": 0.9999656081199646,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S29",
+      "score": 0.9963147044181824,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S3",
+      "score": 0.999841570854187,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S30",
+      "score": 0.9999849796295166,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S31",
+      "score": 0.9990565776824951,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S32",
+      "score": 0.9996325969696045,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S33",
+      "score": 0.9998359680175781,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S34",
+      "score": 0.9974967837333679,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S4",
+      "score": 0.9999086260795593,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S5",
+      "score": 0.9998977780342102,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S6",
+      "score": 0.9999924302101135,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S7",
+      "score": 0.9984124898910522,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S8",
+      "score": 0.9992630481719971,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S9",
+      "score": 0.9996890425682068,
+      "infant": 1
+    }
+  ],
+  "A->B|perm": [
+    {
+      "subject": "ds004148/sub-01",
+      "score": 9.955847781384364e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-02",
+      "score": 1.2539646654374792e-08,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-03",
+      "score": 0.0035518475342541933,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-04",
+      "score": 0.02214069478213787,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-05",
+      "score": 4.036438667753828e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-06",
+      "score": 0.03666401654481888,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-07",
+      "score": 0.00035403898800723255,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-08",
+      "score": 6.688183202641085e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-09",
+      "score": 0.00653835479170084,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-10",
+      "score": 0.059165146201848984,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-11",
+      "score": 3.2241616736428114e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-12",
+      "score": 0.026787571609020233,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-13",
+      "score": 0.00984147097915411,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-14",
+      "score": 0.0048059942200779915,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-15",
+      "score": 0.00800951849669218,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-16",
+      "score": 4.04624552174937e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-17",
+      "score": 2.9090108455420705e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-18",
+      "score": 0.0006030742079019547,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-19",
+      "score": 6.905705959070474e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-20",
+      "score": 0.03263441100716591,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-21",
+      "score": 4.3318241438328187e-08,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-22",
+      "score": 0.0029402500949800014,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-23",
+      "score": 3.669024550845279e-08,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-24",
+      "score": 0.0010008214740082622,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-25",
+      "score": 5.576483772529173e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-26",
+      "score": 2.4584956918261014e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-27",
+      "score": 0.031705696135759354,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-28",
+      "score": 0.0009290798916481435,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-29",
+      "score": 0.03125330060720444,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-30",
+      "score": 6.239648087102978e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-31",
+      "score": 9.630906788515858e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-32",
+      "score": 5.637759272758558e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-33",
+      "score": 0.00030800385866314173,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-34",
+      "score": 9.956449957826408e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-35",
+      "score": 0.056545548141002655,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-36",
+      "score": 0.004528929945081472,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-37",
+      "score": 4.9769547331379727e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-38",
+      "score": 6.69533183099702e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-39",
+      "score": 6.020011642249301e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-40",
+      "score": 1.009723109746119e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004635/sub-S1",
+      "score": 0.42332977056503296,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S10",
+      "score": 0.8736757040023804,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S11",
+      "score": 0.8717479705810547,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S12",
+      "score": 0.9097000360488892,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S13",
+      "score": 0.9450802206993103,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S14",
+      "score": 0.9711737036705017,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S15",
+      "score": 0.6249423623085022,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S16",
+      "score": 0.9707983136177063,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S17",
+      "score": 0.7896276712417603,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S18",
+      "score": 0.4615556597709656,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S19",
+      "score": 0.9299229383468628,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S2",
+      "score": 0.9489163160324097,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S20",
+      "score": 0.9149397015571594,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S21",
+      "score": 0.7687950134277344,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S22",
+      "score": 0.8083366751670837,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S23",
+      "score": 0.6406634449958801,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S24",
+      "score": 0.862392783164978,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S25",
+      "score": 0.8196614384651184,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S26",
+      "score": 0.7635241746902466,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S27",
+      "score": 0.8882085084915161,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S28",
+      "score": 0.9307094812393188,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S29",
+      "score": 0.5874344706535339,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S3",
+      "score": 0.9647064805030823,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S30",
+      "score": 0.9290642142295837,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S31",
+      "score": 0.9085085391998291,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S32",
+      "score": 0.86080402135849,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S33",
+      "score": 0.8712279200553894,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S34",
+      "score": 0.5769912004470825,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S4",
+      "score": 0.9415827393531799,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S5",
+      "score": 0.9218210577964783,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S6",
+      "score": 0.9844533801078796,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S7",
+      "score": 0.8364061117172241,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S8",
+      "score": 0.8229671120643616,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S9",
+      "score": 0.9835202097892761,
+      "infant": 1
+    }
+  ],
+  "A->B|hand": [
+    {
+      "subject": "ds004148/sub-01",
+      "score": 0.0016167581779882312,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-02",
+      "score": 1.7444590412196703e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-03",
+      "score": 0.03532066196203232,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-04",
+      "score": 0.026807866990566254,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-05",
+      "score": 5.854067057953216e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-06",
+      "score": 0.016610154882073402,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-07",
+      "score": 0.0011593960225582123,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-08",
+      "score": 0.000798102468252182,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-09",
+      "score": 0.016537843272089958,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-10",
+      "score": 0.005735201295465231,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-11",
+      "score": 0.0005077670211903751,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-12",
+      "score": 0.0227933581918478,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-13",
+      "score": 0.001307589584030211,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-14",
+      "score": 0.019218197092413902,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-15",
+      "score": 0.004323671106249094,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-16",
+      "score": 0.023036235943436623,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-17",
+      "score": 0.00010247888712910935,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-18",
+      "score": 0.0008869335288181901,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-19",
+      "score": 0.0004085286636836827,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-20",
+      "score": 0.0033700698986649513,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-21",
+      "score": 7.60260127208312e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-22",
+      "score": 0.022567344829440117,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-23",
+      "score": 0.00012812999193556607,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-24",
+      "score": 0.0005216822610236704,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-25",
+      "score": 9.305321145802736e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-26",
+      "score": 2.2273750801105052e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-27",
+      "score": 0.020623210817575455,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-28",
+      "score": 0.009376614354550838,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-29",
+      "score": 0.003931988961994648,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-30",
+      "score": 4.5648794184671715e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-31",
+      "score": 5.165953189134598e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-32",
+      "score": 0.00011833242024295032,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-33",
+      "score": 0.0006361827836371958,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-34",
+      "score": 2.4265860702143982e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-35",
+      "score": 0.034289613366127014,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-36",
+      "score": 0.04442242532968521,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-37",
+      "score": 0.0013227780582383275,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-38",
+      "score": 0.006374836433678865,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-39",
+      "score": 0.012721800245344639,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-40",
+      "score": 0.0027706404216587543,
+      "infant": 0
+    },
+    {
+      "subject": "ds004635/sub-S1",
+      "score": 0.7494146227836609,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S10",
+      "score": 0.9219388961791992,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S11",
+      "score": 0.9186772704124451,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S12",
+      "score": 0.9725794196128845,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S13",
+      "score": 0.952114462852478,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S14",
+      "score": 0.9980987906455994,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S15",
+      "score": 0.8812185525894165,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S16",
+      "score": 0.9629504680633545,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S17",
+      "score": 0.9412077069282532,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S18",
+      "score": 0.5644056797027588,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S19",
+      "score": 0.9002212285995483,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S2",
+      "score": 0.8893184065818787,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S20",
+      "score": 0.9457005262374878,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S21",
+      "score": 0.8321895599365234,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S22",
+      "score": 0.8416785001754761,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S23",
+      "score": 0.2641173005104065,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S24",
+      "score": 0.8722935318946838,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S25",
+      "score": 0.7236900329589844,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S26",
+      "score": 0.8747282028198242,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S27",
+      "score": 0.7285460233688354,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S28",
+      "score": 0.9733175039291382,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S29",
+      "score": 0.7429278492927551,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S3",
+      "score": 0.9330838322639465,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S30",
+      "score": 0.999345600605011,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S31",
+      "score": 0.9759517908096313,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S32",
+      "score": 0.8092237114906311,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S33",
+      "score": 0.9712052941322327,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S34",
+      "score": 0.5913549065589905,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S4",
+      "score": 0.9531532526016235,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S5",
+      "score": 0.9360417723655701,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S6",
+      "score": 0.8985424041748047,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S7",
+      "score": 0.8800046443939209,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S8",
+      "score": 0.8810083270072937,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S9",
+      "score": 0.9526585936546326,
+      "infant": 1
+    }
+  ],
+  "A->B|alpha": [
+    {
+      "subject": "ds004148/sub-01",
+      "score": 0.05721183121204376,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-02",
+      "score": 0.004887523595243692,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-03",
+      "score": 0.07057099789381027,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-04",
+      "score": 0.11100903898477554,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-05",
+      "score": 0.010736069642007351,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-06",
+      "score": 0.2507227659225464,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-07",
+      "score": 0.10601580888032913,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-08",
+      "score": 0.03667253255844116,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-09",
+      "score": 0.1310330629348755,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-10",
+      "score": 0.17023499310016632,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-11",
+      "score": 0.016824878752231598,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-12",
+      "score": 0.11290490627288818,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-13",
+      "score": 0.020151980221271515,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-14",
+      "score": 0.019783489406108856,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-15",
+      "score": 0.022679898887872696,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-16",
+      "score": 0.01734871231019497,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-17",
+      "score": 0.04451044276356697,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-18",
+      "score": 0.05563902482390404,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-19",
+      "score": 0.005497897043824196,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-20",
+      "score": 0.010473836213350296,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-21",
+      "score": 0.010663029737770557,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-22",
+      "score": 0.11202780902385712,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-23",
+      "score": 0.00452383141964674,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-24",
+      "score": 0.06829047203063965,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-25",
+      "score": 0.00815520342439413,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-26",
+      "score": 0.07288356870412827,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-27",
+      "score": 0.24220214784145355,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-28",
+      "score": 0.08576785773038864,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-29",
+      "score": 0.041456833481788635,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-30",
+      "score": 0.04803939536213875,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-31",
+      "score": 0.03432130813598633,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-32",
+      "score": 0.01197075191885233,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-33",
+      "score": 0.07633659243583679,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-34",
+      "score": 0.007646569050848484,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-35",
+      "score": 0.11628200113773346,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-36",
+      "score": 0.42687729001045227,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-37",
+      "score": 0.036681462079286575,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-38",
+      "score": 0.12013988196849823,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-39",
+      "score": 0.030994052067399025,
+      "infant": 0
+    },
+    {
+      "subject": "ds004148/sub-40",
+      "score": 0.025453703477978706,
+      "infant": 0
+    },
+    {
+      "subject": "ds004635/sub-S1",
+      "score": 0.5568544268608093,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S10",
+      "score": 0.6820126175880432,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S11",
+      "score": 0.8002094626426697,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S12",
+      "score": 0.82568359375,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S13",
+      "score": 0.8488250374794006,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S14",
+      "score": 0.9000275731086731,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S15",
+      "score": 0.7302693128585815,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S16",
+      "score": 0.8940209150314331,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S17",
+      "score": 0.8889793753623962,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S18",
+      "score": 0.5208596587181091,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S19",
+      "score": 0.8058651089668274,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S2",
+      "score": 0.8254312872886658,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S20",
+      "score": 0.8855134844779968,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S21",
+      "score": 0.7527529001235962,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S22",
+      "score": 0.7610434889793396,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S23",
+      "score": 0.617581307888031,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S24",
+      "score": 0.7762632369995117,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S25",
+      "score": 0.8488684892654419,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S26",
+      "score": 0.5516725182533264,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S27",
+      "score": 0.8076427578926086,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S28",
+      "score": 0.8420684933662415,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S29",
+      "score": 0.7431585192680359,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S3",
+      "score": 0.7477558851242065,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S30",
+      "score": 0.9677932262420654,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S31",
+      "score": 0.8539581894874573,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S32",
+      "score": 0.7319757342338562,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S33",
+      "score": 0.7738620042800903,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S34",
+      "score": 0.5245342254638672,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S4",
+      "score": 0.7680677771568298,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S5",
+      "score": 0.8522904515266418,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S6",
+      "score": 0.8458896279335022,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S7",
+      "score": 0.7172121405601501,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S8",
+      "score": 0.6880818009376526,
+      "infant": 1
+    },
+    {
+      "subject": "ds004635/sub-S9",
+      "score": 0.8744716644287109,
+      "infant": 1
+    }
+  ],
+  "B->A|ubm": [
+    {
+      "subject": "ds003825/sub-02",
+      "score": 0.004332596901804209,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-03",
+      "score": 0.2577137053012848,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-04",
+      "score": 0.014224180020391941,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-05",
+      "score": 0.04178185015916824,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-07",
+      "score": 0.2877304255962372,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-08",
+      "score": 0.0089260870590806,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-09",
+      "score": 0.08034520596265793,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-10",
+      "score": 0.08959595113992691,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-11",
+      "score": 0.5435167551040649,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-12",
+      "score": 0.2150837630033493,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-13",
+      "score": 0.22059926390647888,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-14",
+      "score": 0.733551025390625,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-15",
+      "score": 0.9996083378791809,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-16",
+      "score": 0.21848218142986298,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-17",
+      "score": 0.054197389632463455,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-19",
+      "score": 0.9768181443214417,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-20",
+      "score": 0.8695787787437439,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-21",
+      "score": 0.008715017698705196,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-22",
+      "score": 0.0938996896147728,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-24",
+      "score": 0.2695710361003876,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-25",
+      "score": 0.42426589131355286,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-26",
+      "score": 0.12548814713954926,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-27",
+      "score": 0.944611668586731,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-28",
+      "score": 0.16737014055252075,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-29",
+      "score": 0.20146392285823822,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-30",
+      "score": 0.9715712070465088,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-31",
+      "score": 0.43832409381866455,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-32",
+      "score": 0.9879856705665588,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-33",
+      "score": 0.8849109411239624,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-34",
+      "score": 0.1099041998386383,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-35",
+      "score": 0.31182560324668884,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-36",
+      "score": 0.8750271201133728,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-37",
+      "score": 0.0321965254843235,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-38",
+      "score": 0.10247409343719482,
+      "infant": 0
+    },
+    {
+      "subject": "ds005106/sub-001",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-002",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-005",
+      "score": 0.9999989867210388,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-007",
+      "score": 0.9999523758888245,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-008",
+      "score": 0.9981161952018738,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-009",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-011",
+      "score": 0.9999993443489075,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-013",
+      "score": 0.9999765753746033,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-014",
+      "score": 0.9999998807907104,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-015",
+      "score": 0.9999971985816956,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-017",
+      "score": 0.9496661424636841,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-018",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-020",
+      "score": 0.9999988079071045,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-021",
+      "score": 0.9991968870162964,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-022",
+      "score": 0.9999997019767761,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-023",
+      "score": 0.9999996423721313,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-024",
+      "score": 0.9999999403953552,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-025",
+      "score": 0.9999866485595703,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-026",
+      "score": 0.9999995231628418,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-027",
+      "score": 0.9998812079429626,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-028",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-030",
+      "score": 0.999987781047821,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-035",
+      "score": 0.999999463558197,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-036",
+      "score": 0.9994580745697021,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-037",
+      "score": 0.9999275207519531,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-039",
+      "score": 0.9947312474250793,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-040",
+      "score": 0.9999439716339111,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-042",
+      "score": 0.9997206926345825,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-043",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-044",
+      "score": 0.9898959994316101,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-045",
+      "score": 0.9999906420707703,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-046",
+      "score": 0.9997921586036682,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-048",
+      "score": 0.9999989867210388,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-049",
+      "score": 0.9999960660934448,
+      "infant": 1
+    }
+  ],
+  "B->A|perm": [
+    {
+      "subject": "ds003825/sub-02",
+      "score": 4.355367309472058e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-03",
+      "score": 0.00021963594190310687,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-04",
+      "score": 5.455367357853902e-08,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-05",
+      "score": 0.008237460628151894,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-07",
+      "score": 0.0002038714155787602,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-08",
+      "score": 1.7825301767970814e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-09",
+      "score": 3.2250642334474833e-07,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-10",
+      "score": 0.00023630147916264832,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-11",
+      "score": 0.0003552596317604184,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-12",
+      "score": 0.010117166675627232,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-13",
+      "score": 0.20648536086082458,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-14",
+      "score": 0.06890874356031418,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-15",
+      "score": 0.9999973177909851,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-16",
+      "score": 0.004334349650889635,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-17",
+      "score": 0.06329069286584854,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-19",
+      "score": 0.9686248898506165,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-20",
+      "score": 0.5171709656715393,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-21",
+      "score": 4.3144648742554637e-08,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-22",
+      "score": 2.3526033601228846e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-24",
+      "score": 0.06356389820575714,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-25",
+      "score": 0.0018424714216962457,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-26",
+      "score": 5.965510307959221e-09,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-27",
+      "score": 0.9957965612411499,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-28",
+      "score": 0.020005609840154648,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-29",
+      "score": 0.030555598437786102,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-30",
+      "score": 0.9939851760864258,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-31",
+      "score": 0.00034064153442159295,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-32",
+      "score": 0.9994474649429321,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-33",
+      "score": 0.938673198223114,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-34",
+      "score": 0.0007999499212019145,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-35",
+      "score": 0.3298461139202118,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-36",
+      "score": 0.900543749332428,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-37",
+      "score": 0.00029296468710526824,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-38",
+      "score": 6.936734280316159e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds005106/sub-001",
+      "score": 0.9999199509620667,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-002",
+      "score": 0.9999997019767761,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-005",
+      "score": 0.9999995827674866,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-007",
+      "score": 0.9554314613342285,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-008",
+      "score": 0.6956584453582764,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-009",
+      "score": 0.999999463558197,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-011",
+      "score": 0.9505009055137634,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-013",
+      "score": 0.9999915361404419,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-014",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-015",
+      "score": 0.999916136264801,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-017",
+      "score": 0.995115339756012,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-018",
+      "score": 0.9999781250953674,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-020",
+      "score": 0.9999985098838806,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-021",
+      "score": 0.964243471622467,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-022",
+      "score": 0.999801516532898,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-023",
+      "score": 0.9999960064888,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-024",
+      "score": 0.9999983310699463,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-025",
+      "score": 0.9996492266654968,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-026",
+      "score": 0.9999954700469971,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-027",
+      "score": 0.9993178248405457,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-028",
+      "score": 0.9999770522117615,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-030",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-035",
+      "score": 1.0,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-036",
+      "score": 0.9003630876541138,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-037",
+      "score": 0.9999994039535522,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-039",
+      "score": 0.9664266109466553,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-040",
+      "score": 0.9829330444335938,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-042",
+      "score": 0.9803909063339233,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-043",
+      "score": 0.9999938607215881,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-044",
+      "score": 0.9870907664299011,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-045",
+      "score": 0.9999830722808838,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-046",
+      "score": 0.9969756007194519,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-048",
+      "score": 0.9999343752861023,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-049",
+      "score": 0.9999973773956299,
+      "infant": 1
+    }
+  ],
+  "B->A|hand": [
+    {
+      "subject": "ds003825/sub-02",
+      "score": 0.0016130447620525956,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-03",
+      "score": 0.011729652993381023,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-04",
+      "score": 6.158166070235893e-05,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-05",
+      "score": 0.7878968119621277,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-07",
+      "score": 0.008903278969228268,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-08",
+      "score": 0.0007941715884953737,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-09",
+      "score": 3.11482222059567e-06,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-10",
+      "score": 0.04063325747847557,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-11",
+      "score": 0.036058444529771805,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-12",
+      "score": 0.023780066519975662,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-13",
+      "score": 0.3721769154071808,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-14",
+      "score": 0.0756528303027153,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-15",
+      "score": 0.2246614396572113,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-16",
+      "score": 0.1331370323896408,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-17",
+      "score": 0.10034075379371643,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-19",
+      "score": 0.6743178963661194,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-20",
+      "score": 0.1605875939130783,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-21",
+      "score": 0.0037970426492393017,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-22",
+      "score": 0.028911136090755463,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-24",
+      "score": 0.05210695043206215,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-25",
+      "score": 0.05764558166265488,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-26",
+      "score": 0.007618121337145567,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-27",
+      "score": 0.17819830775260925,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-28",
+      "score": 0.5688713192939758,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-29",
+      "score": 0.2808447480201721,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-30",
+      "score": 0.37219154834747314,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-31",
+      "score": 0.034472230821847916,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-32",
+      "score": 0.5575100779533386,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-33",
+      "score": 0.48886996507644653,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-34",
+      "score": 0.01331277098506689,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-35",
+      "score": 0.28918981552124023,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-36",
+      "score": 0.41133925318717957,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-37",
+      "score": 0.009975980967283249,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-38",
+      "score": 0.0601370707154274,
+      "infant": 0
+    },
+    {
+      "subject": "ds005106/sub-001",
+      "score": 0.9521055221557617,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-002",
+      "score": 0.9876686334609985,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-005",
+      "score": 0.8286751508712769,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-007",
+      "score": 0.8471871018409729,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-008",
+      "score": 0.6455422043800354,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-009",
+      "score": 0.947445273399353,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-011",
+      "score": 0.8547182679176331,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-013",
+      "score": 0.9611960649490356,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-014",
+      "score": 0.963561475276947,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-015",
+      "score": 0.830721914768219,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-017",
+      "score": 0.9998522400856018,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-018",
+      "score": 0.9815685153007507,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-020",
+      "score": 0.8594418168067932,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-021",
+      "score": 0.9965927004814148,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-022",
+      "score": 0.9629539251327515,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-023",
+      "score": 0.9483119249343872,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-024",
+      "score": 0.9853090643882751,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-025",
+      "score": 0.9159857034683228,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-026",
+      "score": 0.9750276207923889,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-027",
+      "score": 0.8838279247283936,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-028",
+      "score": 0.9876288175582886,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-030",
+      "score": 0.8830223083496094,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-035",
+      "score": 0.9016513228416443,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-036",
+      "score": 0.8791233897209167,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-037",
+      "score": 0.9943422079086304,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-039",
+      "score": 0.9593698382377625,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-040",
+      "score": 0.9577855467796326,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-042",
+      "score": 0.9967536330223083,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-043",
+      "score": 0.9993615746498108,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-044",
+      "score": 0.8286707997322083,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-045",
+      "score": 0.9953006505966187,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-046",
+      "score": 0.9557017683982849,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-048",
+      "score": 0.8127962350845337,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-049",
+      "score": 0.9796805381774902,
+      "infant": 1
+    }
+  ],
+  "B->A|alpha": [
+    {
+      "subject": "ds003825/sub-02",
+      "score": 0.01496154349297285,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-03",
+      "score": 0.08116123825311661,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-04",
+      "score": 0.002192817395552993,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-05",
+      "score": 0.5995913743972778,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-07",
+      "score": 0.05232703685760498,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-08",
+      "score": 0.004907233640551567,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-09",
+      "score": 0.009220567531883717,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-10",
+      "score": 0.08260078728199005,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-11",
+      "score": 0.019157491624355316,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-12",
+      "score": 0.15091826021671295,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-13",
+      "score": 0.556013822555542,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-14",
+      "score": 0.22216421365737915,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-15",
+      "score": 0.7773497700691223,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-16",
+      "score": 0.23121489584445953,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-17",
+      "score": 0.05791743844747543,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-19",
+      "score": 0.9354085326194763,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-20",
+      "score": 0.20197148621082306,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-21",
+      "score": 0.013125509023666382,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-22",
+      "score": 0.03280625864863396,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-24",
+      "score": 0.14663758873939514,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-25",
+      "score": 0.11264476925134659,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-26",
+      "score": 0.013209039345383644,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-27",
+      "score": 0.5969379544258118,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-28",
+      "score": 0.658149778842926,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-29",
+      "score": 0.3239057660102844,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-30",
+      "score": 0.7132188081741333,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-31",
+      "score": 0.04768866300582886,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-32",
+      "score": 0.8693158626556396,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-33",
+      "score": 0.7847573757171631,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-34",
+      "score": 0.028546364977955818,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-35",
+      "score": 0.5412570834159851,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-36",
+      "score": 0.7046566009521484,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-37",
+      "score": 0.05875634029507637,
+      "infant": 0
+    },
+    {
+      "subject": "ds003825/sub-38",
+      "score": 0.05386475846171379,
+      "infant": 0
+    },
+    {
+      "subject": "ds005106/sub-001",
+      "score": 0.9351711273193359,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-002",
+      "score": 0.983315646648407,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-005",
+      "score": 0.8338496088981628,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-007",
+      "score": 0.7689659595489502,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-008",
+      "score": 0.42430436611175537,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-009",
+      "score": 0.9553787708282471,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-011",
+      "score": 0.9091254472732544,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-013",
+      "score": 0.9654071927070618,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-014",
+      "score": 0.998745858669281,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-015",
+      "score": 0.7780440449714661,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-017",
+      "score": 0.9898503422737122,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-018",
+      "score": 0.9926758408546448,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-020",
+      "score": 0.9071635007858276,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-021",
+      "score": 0.9888278841972351,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-022",
+      "score": 0.9809693098068237,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-023",
+      "score": 0.9814309477806091,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-024",
+      "score": 0.9992409348487854,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-025",
+      "score": 0.9724706411361694,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-026",
+      "score": 0.9808379411697388,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-027",
+      "score": 0.9923766851425171,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-028",
+      "score": 0.999727189540863,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-030",
+      "score": 0.9990500807762146,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-035",
+      "score": 0.939096987247467,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-036",
+      "score": 0.832707405090332,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-037",
+      "score": 0.9963192343711853,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-039",
+      "score": 0.8333075642585754,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-040",
+      "score": 0.9744981527328491,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-042",
+      "score": 0.9937300086021423,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-043",
+      "score": 0.9990522265434265,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-044",
+      "score": 0.8393675684928894,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-045",
+      "score": 0.9792243242263794,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-046",
+      "score": 0.964961588382721,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-048",
+      "score": 0.9053822159767151,
+      "infant": 1
+    },
+    {
+      "subject": "ds005106/sub-049",
+      "score": 0.9821118116378784,
+      "infant": 1
+    }
+  ]
+}

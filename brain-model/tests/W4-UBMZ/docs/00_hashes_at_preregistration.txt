@@ -1,0 +1,7 @@
+a383569bee860becc999948707151c219aa762c3ed9cf2a521837c1a42999c98  docs/preregistration.md
+818a2204a0f131eed29ad5e2f924301e4d7c75da4bde017824f113a21e00462e  docs/01_premortem.md
+93fd4fe41e6bd0821b81f004307f2389448a350b0598a456789fa37a8ab2a214  code/analyze.py
+7dad799e855c93badefaa051b1a9bee19bc4b0ce9ec843731de99c1d1b3b2df8  code/boot.py
+e254f7e2863de16a9ab438e62e0ec536308774d6922e97910b7a184b65909c5f  code/build.py
+032ce682ad53cd3baaf580317f6db70d859fd726c25debb75bb07348caec4381  code/lib.py
+# hashed 2026-12-17T06:43:04Z, before any analysis of real features; build.py includes the D1 alias patch

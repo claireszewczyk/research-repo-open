@@ -1,0 +1,132 @@
+{
+ "id": "ds007558",
+ "started": "2026-12-16T17:22:51Z",
+ "n_candidate_data_files": 121,
+ "picked": [
+  {
+   "key": "ds007558/sub-029/ses-post/eeg/sub-029_ses-post_task-rest_eeg.edf",
+   "payload_bytes": 5659520
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds007558/sub-029/ses-post/eeg/sub-029_ses-post_task-rest_eeg.edf",
+   "listing": 5659520,
+   "head": 5659520,
+   "downloaded": 5659520,
+   "match": true
+  },
+  {
+   "key": "ds007558/sub-029/ses-post/eeg/sub-029_ses-post_task-rest_events.tsv",
+   "listing": 46150,
+   "head": 46150,
+   "downloaded": 46150,
+   "match": true
+  },
+  {
+   "key": "ds007558/sub-029/ses-post/eeg/sub-029_ses-post_task-rest_channels.tsv",
+   "listing": 826,
+   "head": 826,
+   "downloaded": 826,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 93,
+   "expected_bytes": 5659520,
+   "actual_bytes": 5659520,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 19/19 (exact name match: 19)",
+   "n_channels": 19,
+   "n_data_channels": 19,
+   "sfreq": 200.0,
+   "duration_s": 744.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample"
+  ],
+  "n_rows": 1240,
+  "label_column": "trial_type",
+  "value_counts": {
+   "photic_stimulation": 1228,
+   "Ojos cerrados": 5,
+   "Ojos abiertos": 4,
+   "discontinuity": 1,
+   "Fotoestimulacion": 1,
+   "Recuperacion": 1
+  },
+  "other_markers": {
+   "discontinuity": 1
+  },
+  "onset_outside_recording": 0,
+  "n_epochs": 216
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "Ojos cerrados",
+   "Ojos abiertos"
+  ],
+  "n": [
+   179,
+   37
+  ],
+  "bal_acc": 0.889,
+  "ci95": [
+   0.817,
+   0.95
+  ],
+  "null_mean": 0.5,
+  "null_95": 0.528,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 115.1
+}

@@ -1,0 +1,9 @@
+# F3 hashes (SHA-256), written 2026-12-18T02:47Z BEFORE any retrieval metric on real data
+# At this moment: extraction/embedding running; no similarity/rank/accuracy computed on real data.
+c37c9ad3c3ec2db8d019d2ca6a657e876e0082a92a21a27811225d0aa90dc7b3  docs/preregistration.md
+02bce8e0a8c0c17dcc15a50514be0f964bd01d96b9886355633524af2a0d35bc  docs/premortem.md
+4b128fcbb55a2428afd511b448d1953da919b8973d217090c8974528d4f46035  code/analysis.py
+bd9e90efb993d5a8575eedb404aa31be0cbf5facd0de61bd538ea79af5135a41  code/embed.py
+d82be8c77f0472c04479341cbd70c64a67fba4211da357511d6ebb8363b926d2  code/extract.py
+e251d4f7e4d9cfcec742168c826d9f206ecdfa3bbebe5cba740fe732986d7b4a  code/proj.py
+8e48e8fe3e86ce9a6af1c152413232b33030cce7fafab0b4b57688b67abf0304  code/static.py

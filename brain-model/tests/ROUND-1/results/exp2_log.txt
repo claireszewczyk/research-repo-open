@@ -1,0 +1,67 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 22:11:46.232 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:46.233 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:46.233 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:46.234 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:47.888 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:47.888 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:47.889 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:11:47.889 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.258 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.259 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.259 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.260 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.358 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.358 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.358 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:12:02.358 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+UBM-small {"2009->1995": 0.974, "1995->2009": 0.932, "mean_auc": 0.9531271726684605, "pooled_auc": 0.9177827315583954}
+PERM0 {"2009->1995": 0.946, "1995->2009": 0.909, "mean_auc": 0.9276995581532204, "pooled_auc": 0.8877056761751261}
+PERM1 {"2009->1995": 0.944, "1995->2009": 0.868, "mean_auc": 0.9061400697697748, "pooled_auc": 0.8865746081034231}
+PERM2 {"2009->1995": 0.901, "1995->2009": 0.887, "mean_auc": 0.8941080211518971, "pooled_auc": 0.8296000189156638}
+HAND {"2009->1995": 0.977, "1995->2009": 0.954, "mean_auc": 0.9654931000850335, "pooled_auc": 0.917026157944394}
+UBM-tiny {"2009->1995": 0.961, "1995->2009": 0.936, "mean_auc": 0.9484851202733249, "pooled_auc": 0.921284705328406}
+{
+ "time_scale": 1.0,
+ "n": {
+  "1995": [
+   58,
+   41,
+   189
+  ],
+  "2009": [
+   204,
+   36,
+   467
+  ]
+ },
+ "shuf": {
+  "2009->1995": {
+   "null_mean": 0.467402160033758,
+   "null_95": 0.6837758224464418,
+   "p": 0.004975124378109453
+  },
+  "1995->2009": {
+   "null_mean": 0.4682784140094687,
+   "null_95": 0.6846138773641915,
+   "p": 0.004975124378109453
+  }
+ },
+ "UBM-small_vs_PERM0": {
+  "diff": 0.030077055383269324,
+  "ci95": [
+   0.00564267356789911,
+   0.05455880236019782
+  ],
+  "p_one_sided": 0.0085
+ },
+ "UBM-small_vs_HAND": {
+  "diff": 0.0007565736140013879,
+  "ci95": [
+   -0.026919741509604495,
+   0.02789522131327217
+  ],
+  "p_one_sided": 0.47
+ },
+ "best_perm": "PERM0"
+}

@@ -1,0 +1,8 @@
+# X1 hashes (SHA-256). Written 2026-12-18T04:14:58Z, before any real EEG->BOLD model fit.
+# Feature extraction (no model fitting) was already running on the hashed extract.py/clean_eeg.py.
+03c9894a3f0f493b6f9d7cd5f8512f930f96c9581eaf3a97822197f549a9ad60  docs/preregistration.md
+15479b635599dfa989775a8ca06bb2d68fc6475c79c057c7a1f2bbc9da9b7917  docs/premortem.md
+e61efede8d6a563279479b145ce1b183dfae370ad0ccf5ee05bde4553a26f300  code/analysis.py
+01f3cca2feee011d53bb3f007320fb2618387febc5438ddcaa2b73d381161021  code/extract.py
+b537b50f593e7773d3b322b67fc4e541c868289cd66a2f04216402b070f10759  code/clean_eeg.py
+bd9914aeb8ee6a3998eb73bfdf33636b3735773444c3cb3a6f1d9d18b5113f20  code/inventory.py

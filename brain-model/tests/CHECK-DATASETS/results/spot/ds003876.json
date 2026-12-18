@@ -1,0 +1,171 @@
+{
+ "id": "ds003876",
+ "started": "2026-12-16T17:17:57Z",
+ "n_candidate_data_files": 25,
+ "picked": [
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalasleep_run-01_ieeg.edf",
+   "payload_bytes": 34463536
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalawake_run-01_ieeg.edf",
+   "payload_bytes": 38262400
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalasleep_run-01_ieeg.edf",
+   "listing": 34463536,
+   "head": 34463536,
+   "downloaded": 34463536,
+   "match": true
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalasleep_run-01_events.tsv",
+   "listing": 297,
+   "head": 297,
+   "downloaded": 297,
+   "match": true
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalasleep_run-01_channels.tsv",
+   "listing": 10486,
+   "head": 10486,
+   "downloaded": 10486,
+   "match": true
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalawake_run-01_ieeg.edf",
+   "listing": 38262400,
+   "head": 38262400,
+   "downloaded": 38262400,
+   "match": true
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalawake_run-01_events.tsv",
+   "listing": 297,
+   "head": 297,
+   "downloaded": 297,
+   "match": true
+  },
+  {
+   "key": "ds003876/sub-jh103/ses-extraoperative/ieeg/sub-jh103_ses-extraoperative_task-interictalawake_run-01_channels.tsv",
+   "listing": 10486,
+   "head": 10486,
+   "downloaded": 10486,
+   "match": true
+  }
+ ],
+ "modality": "ieeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 562,
+   "expected_bytes": 34463536,
+   "actual_bytes": 34463536,
+   "ok": true
+  },
+  {
+   "kind": "edf",
+   "header_records": 624,
+   "expected_bytes": 38262400,
+   "actual_bytes": 38262400,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 106/110 (exact name match: 0)",
+   "n_channels": 110,
+   "n_data_channels": 110,
+   "sfreq": 999.9999999999999,
+   "duration_s": 155.1,
+   "ch_types": [
+    "ecog",
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "POL ABT1",
+    "POL ABT2",
+    "POL ABT3",
+    "POL ABT4",
+    "POL REF2",
+    "POL REF3",
+    "POL MBT1",
+    "POL MBT2"
+   ],
+   "nan_in_mid60s": false
+  },
+  {
+   "description": " channels.tsv types applied to 106/110 (exact name match: 0)",
+   "n_channels": 110,
+   "n_data_channels": 110,
+   "sfreq": 999.9999999999999,
+   "duration_s": 172.2,
+   "ch_types": [
+    "ecog",
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "POL ABT1",
+    "POL ABT2",
+    "POL ABT3",
+    "POL ABT4",
+    "POL REF2",
+    "POL REF3",
+    "POL MBT1",
+    "POL MBT2"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "source": "file-level condition",
+  "value_counts": {
+   "task-interictalasleep": 73,
+   "task-interictalawake": 82
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "device": "ieeg",
+  "x_shape": [
+   1,
+   8,
+   4000
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "task-interictalawake",
+   "task-interictalasleep"
+  ],
+  "n": [
+   82,
+   73
+  ],
+  "bal_acc": 0.895,
+  "ci95": [
+   0.845,
+   0.941
+  ],
+  "null_mean": 0.495,
+  "null_95": 0.588,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 188.9
+}

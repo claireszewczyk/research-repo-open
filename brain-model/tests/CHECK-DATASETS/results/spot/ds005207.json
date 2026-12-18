@@ -1,0 +1,140 @@
+{
+ "id": "ds005207",
+ "started": "2026-12-16T17:18:13Z",
+ "n_candidate_data_files": 20,
+ "picked": [
+  {
+   "key": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSG_eeg.set",
+   "payload_bytes": 662291632
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSG_eeg.set",
+   "listing": 88318128,
+   "head": 88318128,
+   "downloaded": 88318128,
+   "match": true
+  },
+  {
+   "key": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSG_eeg.fdt",
+   "listing": 573973504,
+   "head": 573973504,
+   "downloaded": 573973504,
+   "match": true
+  },
+  {
+   "key": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSG_events.tsv",
+   "listing": 42,
+   "head": 42,
+   "downloaded": 42,
+   "match": true
+  },
+  {
+   "key": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSG_channels.tsv",
+   "listing": 347,
+   "head": 347,
+   "downloaded": 347,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 573973504,
+   "actual_bytes": 573973504,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 13/13 (exact name match: 13)",
+   "n_channels": 13,
+   "n_data_channels": 10,
+   "sfreq": 256.0,
+   "duration_s": 43117.0,
+   "ch_types": [
+    "ecg",
+    "eeg",
+    "emg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "F4:M1",
+    "C4:M1",
+    "O1:M2",
+    "E1:M2",
+    "E2:M1",
+    "F3:M2",
+    "C3:M2",
+    "O2:M1"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "events_file": "ds005207/sub-025/ses-001/eeg/sub-025_ses-001_task-sleep_acq-PSGScoring_events.tsv",
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "staging"
+  ],
+  "n_rows": 1437,
+  "label_columns_present": [
+   "staging"
+  ],
+  "label_column": "staging",
+  "value_counts": {
+   "1": 765,
+   "4": 307,
+   "5": 174,
+   "2": 97,
+   "3": 93,
+   "6": 1
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 1437
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "1",
+   "4"
+  ],
+  "n": [
+   765,
+   307
+  ],
+  "bal_acc": 0.949,
+  "ci95": [
+   0.934,
+   0.965
+  ],
+  "null_mean": 0.5,
+  "null_95": 0.506,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 268.4
+}

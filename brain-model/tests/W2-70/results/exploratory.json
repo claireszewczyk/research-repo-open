@@ -1,0 +1,132 @@
+{
+ "ds003029": {
+  "E1_ubm": {
+   "chaos_delta": 0.001439645638068517,
+   "noise_delta": 0.04767370720704397,
+   "diff_in_diff": -0.04623406156897545,
+   "mannwhitney_p_greater": 0.007132507476620373
+  },
+  "E1_perm0": {
+   "chaos_delta": 0.07053940061790248,
+   "noise_delta": -0.034937251328180235,
+   "diff_in_diff": 0.10547665194608272,
+   "mannwhitney_p_greater": 0.29619259674087417
+  },
+  "E1_perm1": {
+   "chaos_delta": 0.39734860279907785,
+   "noise_delta": 0.02712981392008563,
+   "diff_in_diff": 0.37021878887899223,
+   "mannwhitney_p_greater": 1.3279536525883205e-05
+  },
+  "E1_perm2": {
+   "chaos_delta": 0.17802823989186436,
+   "noise_delta": 0.008423748333007098,
+   "diff_in_diff": 0.16960449155885726,
+   "mannwhitney_p_greater": 0.00046315395995484153
+  },
+  "E1_hand": {
+   "chaos_delta": 2.9055777777607243,
+   "noise_delta": 0.6203301784892877,
+   "diff_in_diff": 2.2852475992714365,
+   "mannwhitney_p_greater": 9.26250587076265e-35
+  },
+  "E2_median_percentile_of_real_logits": {
+   "orig": {
+    "logistic": 88.11376523102908,
+    "lorenz": 60.95729279768368,
+    "periodic": 68.61503197008084,
+    "pi": 74.71347569067439,
+    "pink": 68.61201592471951,
+    "prng": 75.18699481240199,
+    "rossler": 66.48268789962601
+   },
+   "iaaft": {
+    "logistic": 87.03402099167572,
+    "lorenz": 58.91543008806853,
+    "periodic": 67.87610085655689,
+    "pi": 74.29424538545061,
+    "pink": 69.16395222584148,
+    "prng": 74.36663047412233,
+    "rossler": 66.01218482325976
+   }
+  },
+  "E2_real_logit_quantiles": {
+   "p1": -3.9386535453796387,
+   "p50": -0.8169543743133545,
+   "p99": 16.48844221115111
+  },
+  "E2_real_seizure_logit_median": 4.398476600646973,
+  "E3_r2_all": 0.9534685886664979,
+  "E3_r2_spectral_only": 0.8936587316366967,
+  "E3_r2_nonlinear_only": 0.4349269281643603,
+  "E4_spearman_logit_vs_slope": 0.7649185962506796,
+  "E4_spearman_logit_vs_spec_entropy": 0.6319605413154908,
+  "E4_spearman_logit_vs_perm_entropy4": 0.5951759435437858,
+  "E3_real_r2_spectral_only": 0.74044676427622
+ },
+ "ds004100": {
+  "E1_ubm": {
+   "chaos_delta": -0.046872174150000015,
+   "noise_delta": 0.18549008599172037,
+   "diff_in_diff": -0.2323622601417204,
+   "mannwhitney_p_greater": 0.9997669929678737
+  },
+  "E1_perm0": {
+   "chaos_delta": -0.01678988433753451,
+   "noise_delta": -0.0789006868377328,
+   "diff_in_diff": 0.06211080250019829,
+   "mannwhitney_p_greater": 0.11685173257722814
+  },
+  "E1_perm1": {
+   "chaos_delta": 0.15381270681197445,
+   "noise_delta": 0.059370604204013945,
+   "diff_in_diff": 0.09444210260796052,
+   "mannwhitney_p_greater": 0.00218144139816438
+  },
+  "E1_perm2": {
+   "chaos_delta": -0.02928601608922084,
+   "noise_delta": -0.03152057264621059,
+   "diff_in_diff": 0.002234556556989748,
+   "mannwhitney_p_greater": 0.1556443359975465
+  },
+  "E1_hand": {
+   "chaos_delta": 3.268475664096574,
+   "noise_delta": 0.37990659922361375,
+   "diff_in_diff": 2.8885690648729603,
+   "mannwhitney_p_greater": 1.5001809020968275e-40
+  },
+  "E2_median_percentile_of_real_logits": {
+   "orig": {
+    "logistic": 64.36108910177916,
+    "lorenz": 61.85982856731253,
+    "periodic": 58.05841676870993,
+    "pi": 58.02600302528272,
+    "pink": 8.494201541453576,
+    "prng": 58.50320535907225,
+    "rossler": 63.134769142116255
+   },
+   "iaaft": {
+    "logistic": 63.43549665057984,
+    "lorenz": 57.3327090686451,
+    "periodic": 53.64654613556148,
+    "pi": 52.53907656846503,
+    "pink": 10.327378808614853,
+    "prng": 52.42202693942231,
+    "rossler": 60.63170784412591
+   }
+  },
+  "E2_real_logit_quantiles": {
+   "p1": -3.507112216949463,
+   "p50": -0.6810537576675415,
+   "p99": 11.938691663742057
+  },
+  "E2_real_seizure_logit_median": 3.786311149597168,
+  "E3_r2_all": 0.9042006560652711,
+  "E3_r2_spectral_only": 0.8525251654193365,
+  "E3_r2_nonlinear_only": 0.5691131551487356,
+  "E4_spearman_logit_vs_slope": 0.10258895093374298,
+  "E4_spearman_logit_vs_spec_entropy": 0.08694011219389487,
+  "E4_spearman_logit_vs_perm_entropy4": 0.07719350459973366,
+  "E3_real_r2_spectral_only": 0.6269671394163316
+ }
+}

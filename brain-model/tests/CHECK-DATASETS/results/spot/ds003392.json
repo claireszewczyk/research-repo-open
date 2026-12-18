@@ -1,0 +1,128 @@
+{
+ "id": "ds003392",
+ "started": "2026-12-16T17:17:57Z",
+ "n_candidate_data_files": 11,
+ "picked": [
+  {
+   "key": "ds003392/sub-08/meg/sub-08_task-localizer_meg.fif",
+   "payload_bytes": 706362824
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds003392/sub-08/meg/sub-08_task-localizer_meg.fif",
+   "listing": 706362824,
+   "head": 706362824,
+   "downloaded": 706362824,
+   "match": true
+  },
+  {
+   "key": "ds003392/sub-08/meg/sub-08_task-localizer_events.tsv",
+   "listing": 4243,
+   "head": 4243,
+   "downloaded": 4243,
+   "match": true
+  },
+  {
+   "key": "ds003392/sub-08/meg/sub-08_task-localizer_channels.tsv",
+   "listing": 26445,
+   "head": 26445,
+   "downloaded": 26445,
+   "match": true
+  }
+ ],
+ "modality": "meg",
+ "header": [
+  {
+   "kind": ".fif",
+   "ok": null
+  }
+ ],
+ "raw": [
+  {
+   "description": "NOTE: raw IAS/MaxShield data, opened with allow_maxshield=True (needs MaxFilter for clean use)",
+   "n_channels": 320,
+   "n_data_channels": 306,
+   "sfreq": 2000.0,
+   "duration_s": 273.0,
+   "ch_types": [
+    "ecg",
+    "eog",
+    "grad",
+    "mag",
+    "misc",
+    "stim"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "MEG0113",
+    "MEG0112",
+    "MEG0111",
+    "MEG0122",
+    "MEG0123",
+    "MEG0121",
+    "MEG0132",
+    "MEG0133"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample"
+  ],
+  "n_rows": 120,
+  "label_column": "trial_type",
+  "value_counts": {
+   "incoherent": 60,
+   "coherent": 60
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 120
+ },
+ "ubm": {
+  "ok": true,
+  "device": "meg",
+  "x_shape": [
+   1,
+   306,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 306,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "coherent",
+   "incoherent"
+  ],
+  "n": [
+   60,
+   60
+  ],
+  "bal_acc": 0.458,
+  "ci95": [
+   0.368,
+   0.549
+  ],
+  "null_mean": 0.491,
+  "null_95": 0.583,
+  "p_perm": 0.7264
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 289.5
+}

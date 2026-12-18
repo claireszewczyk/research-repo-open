@@ -1,0 +1,20 @@
+{
+  "sub": "sub-1017",
+  "files": [
+    {
+      "tag": "awake_acq-EC",
+      "duration": 300.0002,
+      "sfreq": 5000.0
+    },
+    {
+      "tag": "sed_acq-rest_run-1",
+      "duration": 300.0002,
+      "sfreq": 5000.0
+    },
+    {
+      "tag": "sed_acq-rest_run-2",
+      "duration": 300.0002,
+      "sfreq": 5000.0
+    }
+  ]
+}

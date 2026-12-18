@@ -1,0 +1,6 @@
+# By-hand checklist (things I did not and should not do from here)
+
+1. **ds008427 access.** Every raw file returns HTTP 403 on `s3.amazonaws.com/openneuro.org/ds008427/...`; only dataset_description.json, CHANGES and some derivative figures are public. The dataset page on openneuro.org (blocked from this container) may show whether it's embargoed. If it opens, check whether any events mark improvised vs composed sections (the task names `rehearsal`, `performance` and `calibration` suggest not).
+2. **Sasaki, Iversen & Callan 2019 guitar data** (Front Hum Neurosci 13:435): this is the only study found with improvisation vs prepared playing within performer. The data are "available on request" from the authors. Asking would need an email from you; I didn't send one.
+3. **IEEE DataPort, "Mobile EEG recordings of musical (jazz) improvisation"**: needs an IEEE account (registration), so I didn't use it. It has no composed condition anyway.
+4. **ds003570 truncated uploads**: sub-003, 004, 005, 013, 019 and 022 have unreadable .set files, and 007, 010, 025 and 026 have .fdt files cut to under 200 s; sub-001 and 030 are about 8% short. You could report this to OpenNeuro, which needs an account.

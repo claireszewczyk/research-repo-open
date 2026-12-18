@@ -1,0 +1,21 @@
+# SHA-256 hashes, written 2026-12-17T22:54:52Z before any model fit on real data
+d2ef8585bd4441286171dd2f8affe5088464a94a28f208df968617d34c89be29  docs/preregistration.md
+0bd205f29ad1c9ce88c848c16edbd69958a312062e517e3f7109f76908851d37  docs/premortem.md
+4cff8ed33526078a506f9104b2c683f9d25b4a5beb5cfe3b684b973825cd8073  code/build.py
+855a328c074834d552b47d9b9b0fc8257ad783a5a3538165ec615cf20ed24602  code/analyze.py
+8979988561aaaf29b7cc00a050c972def48f02e21057523a62fce77fc092ef0c  code/summarize.py
+d2bfca269b53331a7d455cc4c9063b808f88aee4b36a5b760c00dacca4f3612c  code/preflight.py
+2026-12-18T00:13:06Z selection frozen (odd ds004362 only): b0b27824f51097a27cab348b1cc040c0a0ac5ace5b8b34d55842b3b6e0b3351a  results/selection.json
+
+# Final code hashes at write-up (2026-12-18T04:40:49Z); analyze.py and summarize.py differ from the pre-fit hashes as logged in D1-D3, D5, D6
+2f4a9ead55f8c2e8d08f1790325bbe4ae6d2338028feb3bbd612acf95075051a  code/analyze.py
+8e4443f0e6368283facec21329b9503bd3277e9483162c5ace5317373a141489  code/bench.py
+4cff8ed33526078a506f9104b2c683f9d25b4a5beb5cfe3b684b973825cd8073  code/build.py
+d2bfca269b53331a7d455cc4c9063b808f88aee4b36a5b760c00dacca4f3612c  code/preflight.py
+96ea36a0c05d9b68d2fcbf20901ee1f4517a871d5869ab8b4ef76d2c79a5365f  code/s3ls.py
+6f2f4678c7cc5ed879e7165894318610347908f8054ab4631cbd1f4fea9dd711  code/summarize.py
+ee0fee0dea8238e5717f215c4529791920352379de9e8cc1b0735d61667017d7  code/rerun_all.sh
+6004b554c70d9243a656b192578428ee8b3a84db38b4a02c6e5a520be9d72c89  code/run_build.sh
+a4ee0bc8eb41b7bb365927b848c7e3f7cc9594d2a6a01dc5a758ca8e9e71c59a  code/run_main_loop.sh
+a15c1f0985259f7afdb3683f92db51f79e9ea12e942e40529c59dadd94a26fd4  code/run_post.sh
+b0b27824f51097a27cab348b1cc040c0a0ac5ace5b8b34d55842b3b6e0b3351a  results/selection.json

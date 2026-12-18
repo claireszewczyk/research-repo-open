@@ -1,0 +1,58 @@
+{
+ "n_null": 1000,
+ "UBM_wc": 0.6949152542372882,
+ "UBM_p": 0.08891108891108891,
+ "null_99": 0.8135593220338984,
+ "P0_pass": false,
+ "P1": {
+  "A": "UBM",
+  "B": "HAND_MAX",
+  "delta": -0.2033898305084746,
+  "ci_lo": -0.423728813559322,
+  "ci_hi": -0.016525423728815828,
+  "p_one_sided": 0.9845,
+  "n_sites": 31,
+  "p_holm": 1.0,
+  "test": "P1",
+  "threshold": 0.05,
+  "pass": false
+ },
+ "P1b": {
+  "A": "UBM+HAND_MAX",
+  "B": "HAND_MAX",
+  "delta": -0.11864406779661019,
+  "ci_lo": -0.30508474576271183,
+  "ci_hi": 0.05084745762711862,
+  "p_one_sided": 0.9495,
+  "n_sites": 31,
+  "p_holm": 1.0,
+  "test": "P1b",
+  "threshold": 0.03,
+  "pass": false
+ },
+ "P1c": {
+  "A": "UBM",
+  "B": "PERM",
+  "delta": 0.0,
+  "ci_lo": -0.13559322033898302,
+  "ci_hi": 0.1694915254237288,
+  "p_one_sided": 0.564,
+  "n_sites": 31,
+  "p_holm": 1.0,
+  "test": "P1c",
+  "threshold": 0.05,
+  "pass": false
+ },
+ "P2_pass": true,
+ "P3_pass": false,
+ "K0_UBM": NaN,
+ "K1_fires": true,
+ "K2_fires": false,
+ "K3_ratio": 0.8922896151738977,
+ "K5_signs": [
+  0.6949152542372882,
+  0.7627118644067796
+ ],
+ "K6_ubm_minus_pr": 0.3050847457627119,
+ "T1_level_ge_ubm": true
+}

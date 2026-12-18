@@ -1,0 +1,29 @@
+{
+ "arm": "small",
+ "readout": "d",
+ "n_boas_windows": 17912,
+ "n_people": 48,
+ "S1": {
+  "macro_auc": 0.9121044683578983,
+  "n1_vs_rest_auc": 0.7974494539332412,
+  "fold_C": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ "final_C": null,
+ "n_subjects": 51,
+ "P1_true_vs_sham": {
+  "b": -0.0019061630876616845,
+  "p_perm_one_sided": 0.6017398260173983,
+  "dz_adj": -0.035466974298644545
+ },
+ "P3_label_hyp_vs_control": {
+  "b": 0.011672715878012314,
+  "p_perm_one_sided": 0.055394460553944605,
+  "dz_adj": 0.23770127529363366
+ }
+}

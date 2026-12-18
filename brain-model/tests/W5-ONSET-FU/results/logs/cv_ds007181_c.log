@@ -1,0 +1,7 @@
+ds007181 handz+periph 260s
+ds007181 base+handz+periph 1078s
+ds007181 handz+alpha 138s
+ds007181 base+handz+alpha 1075s
+ds007181 time 2s
+ds007181 handz+time 90s
+ds007181 base+handz+time 627s

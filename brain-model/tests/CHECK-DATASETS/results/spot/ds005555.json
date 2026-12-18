@@ -1,0 +1,133 @@
+{
+ "id": "ds005555",
+ "started": "2026-12-16T17:03:58Z",
+ "n_candidate_data_files": 128,
+ "picked": [
+  {
+   "key": "ds005555/sub-84/eeg/sub-84_task-Sleep_acq-psg_eeg.edf",
+   "payload_bytes": 171964928
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds005555/sub-84/eeg/sub-84_task-Sleep_acq-psg_eeg.edf",
+   "listing": 171964928,
+   "head": 171964928,
+   "downloaded": 171964928,
+   "match": true
+  },
+  {
+   "key": "ds005555/sub-84/eeg/sub-84_task-Sleep_acq-psg_events.tsv",
+   "listing": 31939,
+   "head": 31939,
+   "downloaded": 31939,
+   "match": true
+  },
+  {
+   "key": "ds005555/sub-84/eeg/sub-84_task-Sleep_acq-psg_channels.tsv",
+   "listing": 265,
+   "head": 265,
+   "downloaded": 265,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 30533,
+   "expected_bytes": 171964928,
+   "actual_bytes": 171964928,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 11,
+   "n_data_channels": 11,
+   "sfreq": 256.0,
+   "duration_s": 30533.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "PSG_F3",
+    "PSG_F4",
+    "PSG_C3",
+    "PSG_C4",
+    "PSG_O1",
+    "PSG_O2",
+    "PSG_EOG",
+    "PSG_EMG"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "begsample",
+   "endsample",
+   "offset",
+   "stage_hum",
+   "stage_ai"
+  ],
+  "n_rows": 1017,
+  "label_columns_present": [
+   "stage_hum",
+   "stage_ai"
+  ],
+  "label_column": "stage_hum",
+  "value_counts": {
+   "2": 600,
+   "0": 235,
+   "4": 152,
+   "1": 30
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 1017
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "2",
+   "0"
+  ],
+  "n": [
+   600,
+   235
+  ],
+  "bal_acc": 0.978,
+  "ci95": [
+   0.966,
+   0.99
+  ],
+  "null_mean": 0.499,
+  "null_95": 0.509,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 356.8
+}

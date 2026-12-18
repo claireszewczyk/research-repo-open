@@ -1,0 +1,94 @@
+{
+ "K1": {
+  "test": "P1, UBM > DELTA",
+  "delta_auc": 0.6961116167112928,
+  "diff": -0.27467546213546157,
+  "ci": [
+   -0.3228601078056096,
+   -0.22479393586015536
+  ],
+  "p": 1.0,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K2a": {
+  "test": "NREM vs quiet (low-EMG) wake, UBM > 0.5",
+  "auc": 0.4010647350843981,
+  "diff": -0.0989352649156019,
+  "ci": [
+   -0.14229047911577325,
+   -0.05399527923364832
+  ],
+  "p": 1.0,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K2b": {
+  "test": "K2 task, UBM > HAND",
+  "hand_auc": 0.7782817345249902,
+  "diff": -0.37721699944059184,
+  "ci": [
+   -0.44041582689193076,
+   -0.3116275037134957
+  ],
+  "p": 1.0,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K3a": {
+  "test": "P1, UBM real > UBM phase-randomised",
+  "surrogate_auc": 0.4886062454195489,
+  "diff": -0.06717009084371764,
+  "ci": [
+   -0.08217610342827111,
+   -0.05197451874433098
+  ],
+  "p": 1.0,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K3b": {
+  "test": "P4, UBM real > UBM phase-randomised",
+  "surrogate_auc": 0.920057744567292,
+  "diff": -0.05595367457941947,
+  "ci": [
+   -0.06705511979782418,
+   -0.04555195543615844
+  ],
+  "p": 1.0,
+  "n_animals": 92,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K8": {
+  "test": "rat P6 task, UBM > HAND",
+  "hand_auc": 0.5659768427148598,
+  "diff": -0.004486591167224284,
+  "ci": [
+   -0.10857029278631768,
+   0.11451094626994411
+  ],
+  "p": 0.556,
+  "n_animals": 6,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "K9": {
+  "test": "mouse REM scored more wake-like than NREM, UBM AUC > 0.5",
+  "auc": 0.6152910101109883,
+  "hand_auc": 0.4723957766080223,
+  "diff": 0.11529101011098827,
+  "ci": [
+   0.07941371060540768,
+   0.1510884085073852
+  ],
+  "p": 0.0005,
+  "n_animals": 92,
+  "p_holm": 0.0035,
+  "significant": true
+ }
+}

@@ -1,0 +1,21 @@
+# SHA-256 at pre-registration (2026-12-17T10:47:26Z), before any score was computed
+4a77bd61c9088d462b6d0504b6e5a5a257b8d3f576c1c3bc4492429eb9687517  docs/preregistration.md
+2f5deec0484d56b50a3ab75d687a936367ea3c77db0d6f35f25183bd572cb8a4  docs/premortem.md
+c93f682083a483160b2a4539efdaa3f6c40acf7a3d07a19a76c25649e826d7a2  code/make_lists.py
+e28c59bd5b1ace1f3a5594d385d51ec0fdbd42d3852f00b55975983c90575958  code/build.py
+08c769036019e0d05352620203d58429477ba7df14ab2b3d53eedeb5be584a1a  code/lib.py
+ee566a0800630208d1f37e3572ffce9ef9a95c273a8ba87d1beae5fbbfb315e5  code/meta.py
+ecf5521070ef623e78557996c9fb9be2371e845b39ad74b39ecb736406bb0109  code/power.py
+48ad95015568f0683f103916c7e03ea72a3dd04371295bde34df41b1d9814206  code/run_build.sh
+67525ad86822ae58b6208263e0917adab2b8688b4fefd6dd58d991b3e01d1aa6  meta/order_BOAS.txt
+efe88773008add1665b13c3748af4dea85f71419f3624328c62bc7e1e5f76aa1  meta/order_EESM19.txt
+943441ffe39fb6c42dfc7b906150d3d3d6e763885b41d6e8dfb1a9f675121430  meta/order_HMC.txt
+5df7acacc9159666557d6e97d88ea873e48e24d7a28b597a07c39c5290bf8276  meta/order_SURREY.txt
+f69ee337f3279a93bf563d7409a91bcc142132140117d90f1571c263de87ca65  meta/order_ZAN.txt
+
+# Appended 2026-12-17T11:16:56Z: analysis code after the synthetic --dry check, before it read any real feature (D1)
+87e351c3bb4d62fd8b6b73d1ccfc5106e9121b6215b61afb2a6f737b22c05609  code/analyze.py
+66b521cbc69eb4e7bfd004c370fffc104c15cb94fb947f52c9d33c21d26fb296  code/stats.py
+5ef0ab303b99135bf477489aa482d2757c60ebcbe7bc8fc15fcfd0985aa51513  code/meta.py
+82b74aac5a10d76a5125dc33025f29a022e5f7cfe60e9f416268f8289e3d1f36  code/null_fast.py  # appended with D9 14:03Z
+91235f515d698b6547707549df11eba7869890bfa06e9e7377bde4a17e6dea9e  code/stats.py 697e46321e3336ca6fba7dac5ceaa5fefad98728d4524da5fa898ce5021ae2a1  code/make_tables.py   # appended with D9 (null section reads the reduced-pipeline files) 14:04Z

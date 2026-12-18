@@ -1,0 +1,32 @@
+{
+ "L8_BEO+LEO+REO|delta=0.0": {
+  "n_pigeons": 9,
+  "powerA": 0.05,
+  "powerB": 0.095,
+  "mean_sd_delta_hat": 0.01386078867053783
+ },
+ "L8_BEO+LEO+REO|delta=0.02": {
+  "n_pigeons": 9,
+  "powerA": 0.5,
+  "powerB": 0.695,
+  "mean_sd_delta_hat": 0.014109429550076762
+ },
+ "L8_BEO+LEO+REO|delta=0.04": {
+  "n_pigeons": 9,
+  "powerA": 0.865,
+  "powerB": 0.97,
+  "mean_sd_delta_hat": 0.013008466616290203
+ },
+ "L8_BEO+LEO+REO|delta=0.08": {
+  "n_pigeons": 9,
+  "powerA": 1.0,
+  "powerB": 1.0,
+  "mean_sd_delta_hat": 0.012807763384509225
+ },
+ "L8_BEO+LEO+REO|delta=0.02|optimistic_icc0_tau0": {
+  "n_pigeons": 9,
+  "powerA": 0.685,
+  "powerB": 0.87,
+  "mean_sd_delta_hat": 0.008439919990398259
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "holm": {
+  "rennes:primary_UBM+HAND_vs_HAND*": 0.00039996000399960006,
+  "rennes:primary_UBM_vs_HAND*": 0.00039996000399960006,
+  "pennstate:primary_UBM+HAND_vs_HAND*": 0.00039996000399960006,
+  "pennstate:primary_UBM_vs_HAND*": 0.00039996000399960006
+ },
+ "datasets": {
+  "rennes": {
+   "passed": true,
+   "delta": 0.03129802328931379,
+   "ci": [
+    0.023753732614964974,
+    0.03956879197062068
+   ],
+   "holm_p": 0.00039996000399960006,
+   "delta_ubm_alone": 0.034697631201476266,
+   "holm_p_ubm_alone": 0.00039996000399960006,
+   "shift": {
+    "obs_r": 0.15210108709122608,
+    "null_r_mean": -0.0003686293512329379,
+    "null_r_95": 0.01105360258453955,
+    "p_r": 0.000999000999000999,
+    "obs_delta": 0.03129802328931376,
+    "null_delta_95": 0.0061221484980989345,
+    "p_delta": 0.000999000999000999
+   },
+   "kills_if_passed": [
+    "K2a cardiac/gradient artifact"
+   ],
+   "downgrades_if_passed": [],
+   "hand_star": "HANDz",
+   "n_people": 27,
+   "n_runs": 117,
+   "n_volumes": 30771
+  },
+  "pennstate": {
+   "passed": true,
+   "delta": 0.040629055250270364,
+   "ci": [
+    0.03257092752767833,
+    0.04932228069983322
+   ],
+   "holm_p": 0.00039996000399960006,
+   "delta_ubm_alone": 0.0489114828877567,
+   "holm_p_ubm_alone": 0.00039996000399960006,
+   "shift": {
+    "obs_r": 0.2749993051381616,
+    "null_r_mean": 0.000580626262569253,
+    "null_r_95": 0.011839438236160946,
+    "p_r": 0.000999000999000999,
+    "obs_delta": 0.040629055250270385,
+    "null_delta_95": 0.00595808263195427,
+    "p_delta": 0.000999000999000999
+   },
+   "kills_if_passed": [],
+   "downgrades_if_passed": [],
+   "hand_star": "HANDz",
+   "n_people": 31,
+   "n_runs": 110,
+   "n_volumes": 38302
+  }
+ },
+ "verdict_rule_output": "KILLED"
+}

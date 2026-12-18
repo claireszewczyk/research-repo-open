@@ -1,0 +1,52 @@
+{
+ "K1_retention_readout_d": {
+  "small": {
+   "auc_orig": 0.8855384567079945,
+   "auc_iaaft_ictal_vs_nonseizure": 0.8754076838845651,
+   "retention": 0.9885597596053698,
+   "K1_fires": true,
+   "H2_orig_minus_iaaft_patient_mean": 0.138929133307894
+  },
+  "small_perm0": {
+   "auc_orig": 0.8643114214283751,
+   "auc_iaaft_ictal_vs_nonseizure": 0.8632792109673342,
+   "retention": 0.9988057424263408,
+   "K1_fires": true,
+   "H2_orig_minus_iaaft_patient_mean": -0.06955026027902086
+  }
+ },
+ "hgb_seed_robustness_small_d": {
+  "0": {
+   "mean_delta": 0.10225766332961653,
+   "wilcoxon_p": 0.004884475022707012
+  },
+  "1": {
+   "mean_delta": 0.11016461991850424,
+   "wilcoxon_p": 0.0016528985806221015
+  },
+  "2": {
+   "mean_delta": 0.10663805531331176,
+   "wilcoxon_p": 0.0015801275512305666
+  },
+  "3": {
+   "mean_delta": 0.08948952110517701,
+   "wilcoxon_p": 0.02139789318010327
+  },
+  "4": {
+   "mean_delta": 0.09987417042648002,
+   "wilcoxon_p": 0.00043903177578896914
+  }
+ },
+ "H3b_style_small_d_minus_perm0_d": {
+  "mean": 0.11678157852206585,
+  "wilcoxon_p": 0.007307184210876621
+ },
+ "HAND_d_H3": {
+  "mean_delta": -0.24081723081956813,
+  "wilcoxon_p": 0.999399623609981
+ },
+ "HAND_linear_H3_C100": {
+  "mean_delta": 3.055964231491089,
+  "wilcoxon_p": 1.6444449074919841e-38
+ }
+}

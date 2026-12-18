@@ -1,0 +1,92 @@
+{
+ "id": "Twu31/ssvep-jfpm-12target",
+ "started": "2026-12-16T17:23:06Z",
+ "source": "huggingface",
+ "size_checks": [
+  {
+   "key": "data/ssvep_20260725_171821.npz",
+   "listing": 934196,
+   "downloaded": 934196,
+   "match": true
+  },
+  {
+   "key": "data/ssvep_20260725_171821.json",
+   "listing": 952,
+   "downloaded": 952,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "npz_keys": {
+  "X": [
+   60,
+   10,
+   500
+  ],
+  "y": [
+   60
+  ],
+  "filled": [
+   60
+  ],
+  "fs": [],
+  "freqs": [
+   4
+  ],
+  "phases": [
+   4
+  ],
+  "names": [
+   4
+  ],
+  "ch_names": [
+   10
+  ],
+  "meta_json": []
+ },
+ "json_meta_keys": [
+  "created",
+  "n_trials",
+  "n_targets",
+  "blocks",
+  "trial_s",
+  "cue_s",
+  "rest_s",
+  "latency_s",
+  "fs",
+  "targets",
+  "freqs",
+  "phases",
+  "channels",
+  "channels_full",
+  "bad_trials",
+  "link",
+  "stimulus_fps",
+  "stimulus_jitter_ms",
+  "link_received",
+  "link_lost",
+  "link_filled",
+  "link_loss_pct"
+ ],
+ "labels": {
+  "value_counts": {
+   "0": 15,
+   "1": 15,
+   "2": 15,
+   "3": 15
+  }
+ },
+ "signal_key": "X",
+ "sfreq": 250.0,
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "note": "trials concatenated to reach >=33 s"
+ },
+ "status": "FULL PASS",
+ "seconds": 13.0
+}

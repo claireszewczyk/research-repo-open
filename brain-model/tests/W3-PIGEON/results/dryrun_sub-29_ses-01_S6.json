@@ -1,0 +1,16 @@
+{
+ "x_shape": [
+  332,
+  8,
+  400
+ ],
+ "emb_shape": [
+  332,
+  384
+ ],
+ "finite": true,
+ "between_window_sd_ubm": 0.13808344304561615,
+ "between_window_sd_perm": 0.11136943846940994,
+ "pca8_var": 0.16921202838420868,
+ "labels_used": false
+}

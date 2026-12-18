@@ -1,0 +1,3 @@
+# SHA-256, computed 2026-12-16T13:27:45Z, before any iEEG signal file was downloaded
+c9b1706c70b3ba4c89f0bb1fac0242260466efa23562a3ee1acce6336883e2de  docs/preregistration.md
+96187b8cd18837050a17a9dee82681fe6e8a267f6ed33eb15ce7e1de84d361e0  docs/premortem.md

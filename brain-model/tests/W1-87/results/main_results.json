@@ -1,0 +1,336 @@
+{
+  "n_windows_total": 9018,
+  "n_windows_rejected_clamp": 135,
+  "counts": {
+    "A_infant": {
+      "subjects": 34,
+      "windows": 938,
+      "rejected": 71
+    },
+    "A_adult": {
+      "subjects": 34,
+      "windows": 1004,
+      "rejected": 16
+    },
+    "B_infant": {
+      "subjects": 34,
+      "windows": 993,
+      "rejected": 27
+    },
+    "B_adult": {
+      "subjects": 40,
+      "windows": 1200,
+      "rejected": 0
+    }
+  },
+  "H1_within_pair_subject_auc": {
+    "A": {
+      "ubm": 1.0,
+      "perm": 0.9852941176470589,
+      "hand": 1.0,
+      "alpha": 0.9775086505190311
+    },
+    "B": {
+      "ubm": 1.0,
+      "perm": 1.0,
+      "hand": 1.0,
+      "alpha": 0.9992647058823529
+    }
+  },
+  "H2_cross_pair_subject_auc": {
+    "A->B": {
+      "ubm": 0.9992647058823529,
+      "perm": 1.0,
+      "hand": 1.0,
+      "alpha": 1.0
+    },
+    "B->A": {
+      "ubm": 0.9922145328719723,
+      "perm": 0.9437716262975779,
+      "hand": 0.9982698961937716,
+      "alpha": 0.9740484429065744
+    }
+  },
+  "H2_mean_of_directions": {
+    "ubm": 0.9957396193771626,
+    "perm": 0.971885813148789,
+    "hand": 0.9991349480968859,
+    "alpha": 0.9870242214532872
+  },
+  "UBM_vs_controls_bootstrap": {
+    "perm": {
+      "delta_point": 0.02385380622837363,
+      "p_one_sided": 0.001999000499750125,
+      "ci95": [
+        0.005622837370242216,
+        0.047715181660899636
+      ]
+    },
+    "hand": {
+      "delta_point": -0.0033953287197232562,
+      "p_one_sided": 0.88055972013993,
+      "ci95": [
+        -0.012110726643598635,
+        0.0017301038062284002
+      ]
+    },
+    "alpha": {
+      "delta_point": 0.008715397923875434,
+      "p_one_sided": 0.10294852573713144,
+      "ci95": [
+        -0.003460207612456635,
+        0.027249134948096887
+      ]
+    }
+  },
+  "shuffled_label_null": {
+    "A->B": {
+      "observed": 0.9992647058823529,
+      "null_mean": 0.4498676470588235,
+      "null_95": 0.9647794117647058,
+      "p": 0.004975124378109453,
+      "n": 200
+    },
+    "B->A": {
+      "observed": 0.9922145328719723,
+      "null_mean": 0.499798875432526,
+      "null_95": 0.9871539792387543,
+      "p": 0.04975124378109453,
+      "n": 200
+    }
+  },
+  "K2_alpha_matched_subject_auc": {
+    "A->B": {
+      "ubm": 0.9338842975206612,
+      "perm": 1.0,
+      "hand": 0.9917355371900827,
+      "alpha": 0.7107438016528926,
+      "n_subjects": {
+        "infant": 11,
+        "adult": 11
+      },
+      "n_windows": 213,
+      "null_p": 0.14925373134328357
+    },
+    "B->A": {
+      "ubm": 0.9858064516129033,
+      "perm": 0.9109677419354839,
+      "hand": 0.9522580645161289,
+      "alpha": 0.7870967741935484,
+      "n_subjects": {
+        "infant": 31,
+        "adult": 25
+      },
+      "n_windows": 608,
+      "null_p": 0.024875621890547265
+    }
+  },
+  "K3_synthetic_alpha_removal": {
+    "A->B": {
+      "ubm": {
+        "F": 0.7147554755210876,
+        "adult_before": 0.5028368830680847,
+        "adult_after": 0.8566403388977051,
+        "infant": 0.997836172580719,
+        "n_paired": 40,
+        "wilcoxon_p": 1.8189894035458565e-12
+      },
+      "perm": {
+        "F": 0.03012786991894245,
+        "adult_before": 0.008520293049514294,
+        "adult_after": 0.033346988260746,
+        "infant": 0.8325644135475159,
+        "n_paired": 40,
+        "wilcoxon_p": 1.8189894035458565e-12
+      },
+      "hand": {
+        "F": 0.09428618103265762,
+        "adult_before": 0.008515644818544388,
+        "adult_after": 0.08877918869256973,
+        "infant": 0.8597913980484009,
+        "n_paired": 40,
+        "wilcoxon_p": 1.2732925824820995e-11
+      },
+      "alpha": {
+        "F": 0.716221034526825,
+        "adult_before": 0.07139058411121368,
+        "adult_after": 0.5724127888679504,
+        "infant": 0.770926296710968,
+        "n_paired": 40,
+        "wilcoxon_p": 1.8189894035458565e-12
+      }
+    },
+    "B->A": {
+      "ubm": {
+        "F": 0.19378481805324554,
+        "adult_before": 0.36957913637161255,
+        "adult_after": 0.49134737253189087,
+        "infant": 0.9979474544525146,
+        "n_paired": 34,
+        "wilcoxon_p": 1.1641532182693481e-10
+      },
+      "perm": {
+        "F": 0.12936653196811676,
+        "adult_before": 0.23893976211547852,
+        "adult_after": 0.3350119888782501,
+        "infant": 0.9815756678581238,
+        "n_paired": 34,
+        "wilcoxon_p": 1.1641532182693481e-10
+      },
+      "hand": {
+        "F": 1.0242115259170532,
+        "adult_before": 0.17845118045806885,
+        "adult_after": 0.9433425664901733,
+        "infant": 0.9252611994743347,
+        "n_paired": 34,
+        "wilcoxon_p": 1.1641532182693481e-10
+      },
+      "alpha": {
+        "F": 1.0223385095596313,
+        "adult_before": 0.2852516770362854,
+        "adult_after": 0.9431003332138062,
+        "infant": 0.928726077079773,
+        "n_paired": 34,
+        "wilcoxon_p": 1.1641532182693481e-10
+      }
+    }
+  },
+  "K3_F_syn_ubm_mean": 0.4542701467871666,
+  "K4_natural_eyes_closed_to_open": {
+    "ubm": {
+      "F": -0.04635561257600784,
+      "adult_before": 0.5247663259506226,
+      "adult_after": 0.5028368830680847,
+      "infant": 0.997836172580719,
+      "n_paired": 40,
+      "wilcoxon_p": 0.6085058450698853
+    },
+    "perm": {
+      "F": 0.004019340965896845,
+      "adult_before": 0.005194812547415495,
+      "adult_after": 0.008520293049514294,
+      "infant": 0.8325644135475159,
+      "n_paired": 40,
+      "wilcoxon_p": 0.12139879912137985
+    },
+    "hand": {
+      "F": 0.002556749153882265,
+      "adult_before": 0.006333567202091217,
+      "adult_after": 0.008515644818544388,
+      "infant": 0.8597913980484009,
+      "n_paired": 40,
+      "wilcoxon_p": 0.1315581500530243
+    },
+    "alpha": {
+      "F": 0.08094754815101624,
+      "adult_before": 0.009777449071407318,
+      "adult_after": 0.07139058411121368,
+      "infant": 0.770926296710968,
+      "n_paired": 40,
+      "wilcoxon_p": 3.1632225727662444e-09
+    }
+  },
+  "K5_age_gradient_ds005106": {
+    "ubm": {
+      "rho": -0.3778744049931056,
+      "p_one_sided": 0.013784304090887567,
+      "n": 34
+    },
+    "perm": {
+      "rho": -0.057933354391287294,
+      "p_one_sided": 0.3724222744717588,
+      "n": 34
+    },
+    "hand": {
+      "rho": -0.19407090691139306,
+      "p_one_sided": 0.13571223960296533,
+      "n": 34
+    },
+    "alpha": {
+      "rho": -0.46668704701369634,
+      "p_one_sided": 0.002698794310284296,
+      "n": 34
+    }
+  },
+  "EXPL_ds004577_eyes_closed_vs_open": {
+    "ubm": {
+      "eyes_open_mean": 0.997836172580719,
+      "eyes_closed_mean": 0.9997175335884094,
+      "n_eo": 34,
+      "n_ec": 79
+    },
+    "perm": {
+      "eyes_open_mean": 0.8325644135475159,
+      "eyes_closed_mean": 0.8235040307044983,
+      "n_eo": 34,
+      "n_ec": 79
+    },
+    "hand": {
+      "eyes_open_mean": 0.8597913980484009,
+      "eyes_closed_mean": 0.5695252418518066,
+      "n_eo": 34,
+      "n_ec": 79
+    },
+    "alpha": {
+      "eyes_open_mean": 0.770926296710968,
+      "eyes_closed_mean": 0.8842829465866089,
+      "n_eo": 34,
+      "n_ec": 79
+    }
+  },
+  "EXPL_ds004577_note": "eyes_open_mean = awake pair-B infants (ds004635); eyes_closed_mean = ds004577 eyes-closed (likely sleep); both scored by the pair-A probe",
+  "EXPL_K5b_age_gradient_ds004635_probeA": {
+    "ubm": {
+      "rho": -0.22154274794871637,
+      "p_one_sided": 0.10397847058050116,
+      "n": 34
+    },
+    "perm": {
+      "rho": -0.4585277440291238,
+      "p_one_sided": 0.0031923565947798425,
+      "n": 34
+    },
+    "hand": {
+      "rho": -0.09158323396913809,
+      "p_one_sided": 0.30323190900057445,
+      "n": 34
+    },
+    "alpha": {
+      "rho": -0.2547206473999734,
+      "p_one_sided": 0.07299897610834546,
+      "n": 34
+    }
+  },
+  "holm": {
+    "raw": {
+      "null_A->B": 0.004975124378109453,
+      "null_B->A": 0.04975124378109453,
+      "UBM>PERM": 0.001999000499750125,
+      "UBM>HAND": 0.88055972013993,
+      "UBM>ALPHA": 0.10294852573713144,
+      "alpha_matched": 0.08706467661691542,
+      "K5_age": 0.013784304090887567
+    },
+    "adjusted": {
+      "UBM>PERM": 0.013993003498250875,
+      "null_A->B": 0.029850746268656716,
+      "K5_age": 0.06892152045443783,
+      "null_B->A": 0.19900497512437812,
+      "alpha_matched": 0.26119402985074625,
+      "UBM>ALPHA": 0.26119402985074625,
+      "UBM>HAND": 0.88055972013993
+    }
+  },
+  "decisions": {
+    "H1": true,
+    "H2": false,
+    "H2_PERM": false,
+    "H2_HAND": false,
+    "K1_not_alpha_only": false,
+    "K2_alpha_matched": false,
+    "K3_F_syn_below_0.5": true,
+    "K5_age_gradient": false
+  },
+  "readiness_grade": "BROKEN",
+  "H4_drug_transfer": "BLOCKED: no reachable psychedelic EEG/MEG (see docs/preregistration.md section 0)"
+}

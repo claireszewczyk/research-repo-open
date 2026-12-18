@@ -1,0 +1,75 @@
+--- relaunch after container restart Thu Dec 17 21:21:36 UTC 2026
+ds002790 sub-0002 cached 0s
+ds002790 sub-0003 cached 0s
+ds002790 sub-0004 cached 0s
+ds002790 sub-0005 cached 0s
+ds002790 sub-0006 cached 0s
+ds002790 sub-0007 cached 0s
+ds002790 sub-0008 cached 0s
+ds002790 sub-0009 cached 0s
+ds002790 sub-0011 cached 0s
+ds002790 sub-0012 cached 0s
+ds002790 sub-0013 cached 0s
+ds002790 sub-0014 cached 0s
+ds002790 sub-0015 cached 0s
+ds002790 sub-0016 cached 0s
+ds002790 sub-0017 cached 0s
+ds002790 sub-0018 cached 0s
+ds002790 sub-0019 cached 0s
+ds002790 sub-0020 cached 0s
+ds002790 sub-0021 cached 0s
+ds002790 sub-0022 cached 0s
+ds002790 sub-0023 cached 0s
+ds002790 sub-0024 cached 0s
+ds002790 sub-0025 cached 0s
+ds002790 sub-0026 cached 0s
+ds002790 sub-0027 cached 0s
+ds002790 sub-0028 cached 0s
+ds002790 sub-0029 cached 0s
+ds002790 sub-0030 cached 0s
+ds002790 sub-0031 cached 0s
+ds002790 sub-0032 cached 0s
+ds002790 sub-0033 40 windows 170s
+ds002790 sub-0034 40 windows 122s
+ds002790 sub-0035 40 windows 121s
+ds002790 sub-0036 40 windows 123s
+ds002790 sub-0037 40 windows 117s
+ds002790 sub-0039 40 windows 117s
+--- relaunch after 2h limit Thu Dec 17 23:22:23 UTC 2026
+ds002785 sub-0001 cached 0s
+ds002785 sub-0002 cached 0s
+ds002785 sub-0003 cached 0s
+ds002785 sub-0004 cached 0s
+ds002785 sub-0005 cached 0s
+ds002785 sub-0006 cached 0s
+ds002785 sub-0007 cached 0s
+ds002785 sub-0008 cached 0s
+ds002785 sub-0009 cached 0s
+ds002785 sub-0010 cached 0s
+ds002785 sub-0011 cached 0s
+ds002785 sub-0012 cached 0s
+ds002785 sub-0013 cached 0s
+ds002785 sub-0015 cached 0s
+ds002785 sub-0016 cached 0s
+ds002785 sub-0017 cached 0s
+ds002785 sub-0019 cached 0s
+ds002785 sub-0020 cached 0s
+ds002785 sub-0021 cached 0s
+ds002785 sub-0022 cached 0s
+ds002785 sub-0025 cached 0s
+ds002785 sub-0026 cached 0s
+ds002785 sub-0027 cached 0s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ds002785 sub-0028 40 windows 179s
+ds002785 sub-0029 40 windows 120s
+ds002785 sub-0030 40 windows 120s
+ds002785 sub-0031 40 windows 126s
+ds002785 sub-0033 40 windows 115s
+ds002785 sub-0034 40 windows 119s
+ds002785 sub-0035 40 windows 116s
+ds002785 sub-0036 40 windows 114s
+ds002785 sub-0037 40 windows 113s
+ds002785 sub-0038 40 windows 185s
+ds002785 sub-0039 40 windows 151s
+ds002785 sub-0040 40 windows 115s
+ds002785 sub-0041 40 windows 121s

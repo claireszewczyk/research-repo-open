@@ -1,0 +1,4 @@
+153d03d0936de202c9b5d42521e50479cbb64d5076f55f1793582516ce5052e3  docs/04_preregistration.md
+hashed 2026-12-16T03:33:41Z
+441114da237275ae781bb1404af67cb51a6d0d5f8b2406ae6f010f46fd273bec  docs/05_deviations.md
+deviations hashed 2026-12-16T03:42:49Z (before any model fit)

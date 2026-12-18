@@ -1,0 +1,133 @@
+{
+ "id": "ds005305",
+ "started": "2026-12-16T16:55:37Z",
+ "n_candidate_data_files": 165,
+ "picked": [
+  {
+   "key": "ds005305/sub-051/eeg/sub-051_task-restingstate_eeg.set",
+   "payload_bytes": 40540795
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds005305/sub-051/eeg/sub-051_task-restingstate_eeg.set",
+   "listing": 401787,
+   "head": 401787,
+   "downloaded": 401787,
+   "match": true
+  },
+  {
+   "key": "ds005305/sub-051/eeg/sub-051_task-restingstate_eeg.fdt",
+   "listing": 40139008,
+   "head": 40139008,
+   "downloaded": 40139008,
+   "match": true
+  },
+  {
+   "key": "ds005305/sub-051/eeg/sub-051_task-restingstate_events.tsv",
+   "listing": 428,
+   "head": 428,
+   "downloaded": 428,
+   "match": true
+  },
+  {
+   "key": "ds005305/sub-051/eeg/sub-051_task-restingstate_channels.tsv",
+   "listing": 702,
+   "head": 702,
+   "downloaded": 702,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 40139008,
+   "actual_bytes": 40139008,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 64,
+   "n_data_channels": 64,
+   "sfreq": 512.0,
+   "duration_s": 306.2,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "value"
+  ],
+  "n_rows": 10,
+  "label_column": "value",
+  "value_counts": {
+   "RS_EC": 5,
+   "RS_EO": 4,
+   "boundary": 1
+  },
+  "other_markers": {
+   "boundary": 1
+  },
+  "onset_outside_recording": 0,
+  "n_epochs": 146
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 2,
+   "biosemi_ABCD_names": true,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "RS_EC",
+   "RS_EO"
+  ],
+  "n": [
+   86,
+   60
+  ],
+  "bal_acc": 0.874,
+  "ci95": [
+   0.821,
+   0.925
+  ],
+  "null_mean": 0.492,
+  "null_95": 0.559,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 149.1
+}

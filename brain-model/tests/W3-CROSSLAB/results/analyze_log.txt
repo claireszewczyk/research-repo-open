@@ -1,0 +1,89 @@
+rows 102979 nights 329 {'BOAS': 100, 'HMC': 151, 'ZAN': 58, 'SURREY': 20} class counts [18001, 9130, 46547, 13545, 15756]
+05:19:54 fit HAND BOAS ('hgb', 31)
+05:19:54 fit HAND HMC ('hgb', 15)
+05:19:54 fit HAND ZAN ('hgb', 31)
+05:19:54 fit HAND SURREY ('hgb', 31)
+05:19:54 fit UBM BOAS ('hgb', 31)
+05:19:54 fit UBM HMC ('lin', 0.1)
+05:19:54 fit UBM ZAN ('hgb', 31)
+05:19:54 fit UBM SURREY ('lin', 0.01)
+05:19:54 fit PERM BOAS ('lin', 0.01)
+05:19:54 fit PERM HMC ('hgb', 31)
+05:19:54 fit PERM ZAN ('lin', 0.01)
+05:19:54 fit PERM SURREY ('lin', 0.01)
+05:19:54 fit UBM+HAND BOAS ('hgb', 31)
+05:19:54 fit UBM+HAND HMC ('hgb', 31)
+05:19:54 fit UBM+HAND ZAN ('hgb', 15)
+05:19:54 fit UBM+HAND SURREY ('hgb', 31)
+05:19:54 fit PERM+HAND BOAS ('hgb', 31)
+05:19:54 fit PERM+HAND HMC ('hgb', 31)
+05:19:54 fit PERM+HAND ZAN ('hgb', 15)
+05:19:54 fit PERM+HAND SURREY ('hgb', 15)
+05:20:04 fit HAND+T BOAS ('hgb', 31)
+05:20:04 fit HAND+T HMC ('hgb', 15)
+05:20:04 fit HAND+T ZAN ('hgb', 31)
+05:20:04 fit HAND+T SURREY ('hgb', 31)
+05:20:04 fit UBM+HAND+T BOAS ('hgb', 31)
+05:20:04 fit UBM+HAND+T HMC ('hgb', 31)
+05:20:04 fit UBM+HAND+T ZAN ('hgb', 15)
+05:20:04 fit UBM+HAND+T SURREY ('hgb', 31)
+05:20:04 fit HAND_u BOAS ('hgb', 31)
+05:20:04 fit HAND_u HMC ('hgb', 15)
+05:20:04 fit HAND_u ZAN ('hgb', 31)
+05:20:04 fit HAND_u SURREY ('hgb', 31)
+05:20:04 fit UBM_u+HAND_u BOAS ('hgb', 31)
+05:20:04 fit UBM_u+HAND_u HMC ('hgb', 31)
+05:20:04 fit UBM_u+HAND_u ZAN ('hgb', 15)
+05:20:04 fit UBM_u+HAND_u SURREY ('hgb', 31)
+05:20:04 fit UBMpc+HAND BOAS ('hgb', 31)
+05:20:04 fit UBMpc+HAND HMC ('hgb', 31)
+05:31:26 fit UBMpc+HAND ZAN ('hgb', 15)
+05:44:09 fit UBMpc+HAND SURREY ('hgb', 31)
+fits done 1476 s
+K1 done
+{
+ "verdict": {
+  "verdict": "NULL",
+  "reasons": [
+   "H1 not significant after Holm / CI includes 0"
+  ],
+  "labs_with_positive_delta": [
+   "HMC"
+  ]
+ },
+ "H": {
+  "H1_UBM+HAND_vs_HAND": {
+   "kA": 0.6278463462163545,
+   "kB": 0.6347548614543272,
+   "diff": -0.006908515237972757,
+   "ci95": [
+    -0.013013841851656868,
+    -0.0006634582696102015
+   ],
+   "p_one_sided": 0.9835082458770614,
+   "p_holm": 1.0
+  },
+  "H2_UBM_vs_HAND": {
+   "kA": 0.49162279646390367,
+   "kB": 0.6347548614543272,
+   "diff": -0.14313206499042358,
+   "ci95": [
+    -0.15485428028603018,
+    -0.13187905951849727
+   ],
+   "p_one_sided": 1.0,
+   "p_holm": 1.0
+  },
+  "H3_UBM_vs_PERM": {
+   "kA": 0.49162279646390367,
+   "kB": 0.3992000961491362,
+   "diff": 0.09242270031476746,
+   "ci95": [
+    0.08299019589040763,
+    0.10220736432233046
+   ],
+   "p_one_sided": 0.0004997501249375312,
+   "p_holm": 0.0014992503748125937
+  }
+ }
+}

@@ -1,0 +1,12 @@
+OLD-Z n_epochs 3451 persons 22 recs 22
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:  2.9min
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed: 15.3min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 36.1min
+[Parallel(n_jobs=2)]: Done 200 out of 200 | elapsed: 45.4min finished
+[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.
+[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:  2.0min
+[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:  8.9min
+[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed: 20.5min
+[Parallel(n_jobs=2)]: Done 200 out of 200 | elapsed: 25.9min finished
+OLD-Z nulls -0.03250575760839554 0.006037703564196477 -0.0012632758238664765 0.009743279364692652

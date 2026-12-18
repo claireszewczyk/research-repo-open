@@ -1,0 +1,9 @@
+# W6 hashes (SHA-256), written 2026-12-17T23:08:07Z BEFORE the first real build or fit
+9aa63cbccec621ac7b595b8956f96aec32e09e08309348c785879c3b62a8b0b1  docs/preregistration.md
+5702c5715cc777f5e01fef3b20122c98ee0cbd6ee7ff8c2b4731cfa55192d90d  docs/premortem.md
+6709263d050ff3e5f05b1b71ae3f4910a03a2e35534b10a7343e4e14ee59ff41  code/corrupt.py
+1f5adfe1862f0c370ca8931b4de44858af8d33ac5beb14530e15068cb522d3e1  code/lib.py
+4ca388b728a72fe4b98a136cfd6fbbcf28b59087a9b25bb6d5a2ace226fcda0c  code/prep.py
+2f69c2e65eb494cf7ff219b1e7f3f70b323b781e34f5620f698804ed1b963915  code/build.py
+cdd865851a759276e84eb134082575736a133db511ebab2945585a962809efe5  code/analyze.py
+cadeb4ad05aeea4a003083d2687b7f11442ff16ecb87c37d1b20f82a2cb220f9  code/rerun_all.sh

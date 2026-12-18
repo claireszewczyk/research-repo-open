@@ -1,0 +1,94 @@
+{
+ "id": "dronefreak/Siena-Scalp-EEG",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:17:57Z",
+ "size_checks": [
+  {
+   "key": "samples/train-00000-of-00001.parquet",
+   "listing": 48409439,
+   "downloaded": 48409439,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "n_rows": 88,
+ "label_column": "seizure",
+ "sfreq": 512.0,
+ "labels": {
+  "value_counts": {
+   "True": 46,
+   "False": 41
+  },
+  "kinds": {
+   "seizure onset": 47,
+   "background": 41
+  }
+ },
+ "channels": [
+  "Fp1",
+  "F3",
+  "C3",
+  "P3",
+  "O1",
+  "F7",
+  "T3",
+  "T5",
+  "Fc1",
+  "Fc5",
+  "Cp1",
+  "Cp5",
+  "F9",
+  "Fz",
+  "Cz",
+  "Pz",
+  "Fp2",
+  "F4",
+  "C4",
+  "P4",
+  "O2",
+  "F8",
+  "T4",
+  "T6",
+  "Fc2",
+  "Fc6",
+  "Cp2",
+  "Cp6",
+  "F10",
+  "EKG 1",
+  "EKG 2"
+ ],
+ "patients": 14,
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "seconds_given": 50.0,
+  "note": "5 non-contiguous 10-s sample windows joined (format test only; full recordings are in data/PN*/ shards)"
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "True",
+   "False"
+  ],
+  "n": [
+   46,
+   41
+  ],
+  "bal_acc": 0.619,
+  "ci95": [
+   0.524,
+   0.72
+  ],
+  "null_mean": 0.49,
+  "null_95": 0.601,
+  "p_perm": 0.0348,
+  "note": "sample windows across patients; seizure windows were sampled by the uploader"
+ },
+ "status": "FULL PASS",
+ "seconds": 9.7
+}

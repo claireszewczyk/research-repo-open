@@ -1,0 +1,23 @@
+# Deviations log
+
+(Entries are added before results are seen.)
+
+All entries below were written before any label was joined to any feature (no analysis had run).
+
+1. **HAND count.** The preregistration says "40 features in all", but its own list has 4 regions, not 5, so it gives 5 bands x 4 regions = 20 relative powers, + 3 frontal features + 4 slopes + 4 Hjorth/line-length/variance = **31**. The arithmetic was wrong; the features are as listed. Implemented as listed (31).
+2. **Unreadable files.** Some ds003570 subjects have truncated uploads: sub-005's .set and .fdt are both 19.7 MB and the .set fails to load with "could not read bytes". The screening rule says a subject is included only if it loads with ≥ 600 s etc. Unreadable files count as screening failures and are logged in results/screening.csv. The S3 sizes suggest about 11 of 40 are affected (003, 004, 005, 007, 010, 013, 019, 022, 025, 026, plus any others that fail).
+3. **Bad channels.** Within an included subject, flat or railed montage channels are set to zero rather than dropped, so the montage stays fixed across people. The rule still requires ≥ 10 good channels.
+4. **Inner CV.** As stated in the preregistration, inner CV folds are grouped by person (GroupKFold-style), not round 1's StratifiedKFold.
+5. **Parallelism.** 2 subjects are built in parallel, each in its own fresh process.
+6. **Loader.** MNE's EEGLAB reader refuses sub-001 because the .fdt holds fewer samples than the header's `pnts` (the upload is truncated: 1,137,500,524 bytes against 64 x 4,820,992 x 4). I now read the header with scipy and memory-map the samples that exist (float32, channel-interleaved). Data are converted from µV to V. Each subject's truncated fraction is recorded in meta. A subject is still included only if the readable part is ≥ 600 s. Unreadable headers (the ~20 MB uploads) remain screening failures. sub-003, 004 and 005 had already been marked excluded under the old loader because their .set files are unreadable, which is unchanged by this fix.
+7. **Null cost.** The 200-rep shuffled null re-runs the whole window-level pipeline, but with one outer split (seed 0) instead of 10 repeats, to fit the time budget. It is compared with the observed AUC on the *same* single split (reported as `obs_seed0`), never with the 10-repeat AUC. PERM gets the same null.
+8. **Kill-test repeats.** K3, K4, K5 and K1c use 3 outer repeats (seeds 0-2), not 10, again for time. The main AUCs and H1/H2/H4 use 10.
+9. **EMG gate definition.** The montage has no temporal channels, so the preregistration's "frontal+temporal-proxy" EMG-band power is the mean of the frontal and central 30-75 Hz relative power.
+10. **"+nuisance" models.** UBM/PERM/HAND + nuisance are person-level logistic models on [nuisance features, out-of-fold window-probe person score]. These are stacked models, so they're secondary and descriptive.
+11. **Re-screening.** sub-003, 004 and 005 were screened with the old MNE loader. They will be re-run with the new loader for consistency. Their ~20 MB uploads can't reach 600 s at 64 ch x 2048 Hz either way.
+12. **Dry run.** analysis.py ran end to end on synthetic labels (`--synthetic --quick --nnull 2`). Outputs are in results/analysis_synthetic/ and are not results.
+
+## Post-hoc (added AFTER seeing the main results; exploratory, not part of the confirmatory test)
+13. Several person-level CV AUCs came out well *below* 0.5 (behaviour 0.15, nuisance 0.30, HAND within-women 0.22). With n = 30 and class-balanced refits per fold, scores pooled across folds can anti-correlate with labels even with no signal (each fold's intercept shifts with its held-out class mix). To check whether this artefact is hiding a real signal, I added `code/posthoc.py`. It computes (a) **fit-free** univariate person AUCs (sex, age, behaviour, each nuisance feature, each HAND feature's person mean) and (b) **mean within-fold AUC** for the UBM/PERM/HAND window probes, with one new 5x10 run that also saves per-fold AUCs. None of this changes the pre-registered verdict rules.
+14. The first posthoc.py run was stopped at the 30-min background limit while competing with the null for CPU. It was re-run after the null finished, with 3 outer repeats (15 folds) for the within-fold AUCs instead of 10.
+15. The posthoc.py re-run finished the UBM within-fold AUC (0.486, 15 folds). The PERM step ran for more than 40 min with no output (serial inner CV), so I stopped it, and HAND never started. The fit-free univariate checks were split into `code/posthoc_univariate.py` and run separately (1,000 max-T permutations instead of the 2,000 planned in posthoc.py). posthoc.json was assembled from posthoc_univariate.json plus the UBM line in posthoc_log.txt.

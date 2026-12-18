@@ -1,0 +1,26 @@
+exists sub-01
+exists sub-02
+exists sub-03
+exists sub-04
+exists sub-05
+exists sub-06
+exists sub-07
+exists sub-08
+exists sub-09
+exists sub-10
+exists sub-11
+exists sub-12
+rat {'sub': 'sub-13', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9992613111726685, 'n_sleep_likely': 73, 'n_quiet_wake_likely': 121, 'n_bouts': 718, 'usable': True}
+rat {'sub': 'sub-14', 'seconds': 20669, 'accel_nonconstant_fraction': 0.9955488896414921, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3174, 'usable': False}
+rat {'sub': 'sub-15', 'seconds': 20669, 'accel_nonconstant_fraction': 0.9996129469253472, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3193, 'usable': False}
+rat {'sub': 'sub-16', 'seconds': 21608, 'accel_nonconstant_fraction': 0.9999537208441318, 'n_sleep_likely': 127, 'n_quiet_wake_likely': 111, 'n_bouts': 723, 'usable': True}
+rat {'sub': 'sub-17', 'seconds': 21608, 'accel_nonconstant_fraction': 0.9995834875971862, 'n_sleep_likely': 181, 'n_quiet_wake_likely': 67, 'n_bouts': 776, 'usable': True}
+rat {'sub': 'sub-18', 'seconds': 21610, 'accel_nonconstant_fraction': 0.9999537251272559, 'n_sleep_likely': 73, 'n_quiet_wake_likely': 97, 'n_bouts': 957, 'usable': True}
+rat {'sub': 'sub-19', 'seconds': 21608, 'accel_nonconstant_fraction': 1.0, 'n_sleep_likely': 55, 'n_quiet_wake_likely': 86, 'n_bouts': 1170, 'usable': True}
+rat {'sub': 'sub-20', 'seconds': 21610, 'accel_nonconstant_fraction': 0.9997686256362796, 'n_sleep_likely': 29, 'n_quiet_wake_likely': 122, 'n_bouts': 1062, 'usable': True}
+rat {'sub': 'sub-21', 'seconds': 21610, 'accel_nonconstant_fraction': 0.9993984266543267, 'n_sleep_likely': 86, 'n_quiet_wake_likely': 133, 'n_bouts': 684, 'usable': True}
+rat {'sub': 'sub-22', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9998153277931672, 'n_sleep_likely': 93, 'n_quiet_wake_likely': 88, 'n_bouts': 788, 'usable': True}
+rat {'sub': 'sub-23', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9996768236380424, 'n_sleep_likely': 63, 'n_quiet_wake_likely': 107, 'n_bouts': 951, 'usable': True}
+rat {'sub': 'sub-24', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9999076638965836, 'n_sleep_likely': 62, 'n_quiet_wake_likely': 100, 'n_bouts': 1080, 'usable': True}
+rat merged 16
+RATS_DONE

@@ -1,0 +1,5 @@
+# SHA-256 of pre-registration documents, computed 2026-12-17T20:04:22Z, before any task BOLD/events download or decoding
+61ea4aa762adad0959d7d6b5aa942035ee2a60bd9bc4dbe09b23c0403a28ba1d  01_api_notes.md
+3d04c408ed0259eecd129a791cd7a923e1da781be7dac914c6c093a924377537  02_skeptic_twins_premortem.md
+857b21ea4cc9da9e70a109815362187270a7c3de57c36a8243d41dd2c6fc55ea  03_preregistration.md
+e2bd10a60a197cdc84128af115882310a301209af4001b128796768347ffabea  docs/04_deviations.md

@@ -1,0 +1,2 @@
+# SHA-256 of pre-registration, recorded 2026-12-16T03:28:55Z before any data download/read in this session
+140af7d96d7abe47619e482cd4ee552c6a20ad0979dfc5c613831d070c0a4c51  docs/04_preregistration.md

@@ -1,0 +1,77 @@
+{
+ "id": "braindecode/bcic2a",
+ "started": "2026-12-16T17:25:07Z",
+ "source": "huggingface",
+ "size_checks": [
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/c/0/0/0",
+   "listing": 3137125,
+   "downloaded": 3137125,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/zarr.json",
+   "listing": 634,
+   "downloaded": 634,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/metadata.tsv",
+   "listing": 948,
+   "downloaded": 948,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/zarr.json",
+   "listing": 37803,
+   "downloaded": 37803,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "metadata_columns": [
+  "Unnamed: 0",
+  "i_window_in_trial",
+  "i_start_in_trial",
+  "i_stop_in_trial",
+  "target"
+ ],
+ "array_shape": [
+  48,
+  22,
+  800
+ ],
+ "attr_keys": [
+  "description",
+  "info"
+ ],
+ "sfreq": 200.0,
+ "label_column": "target",
+ "labels": {
+  "value_counts": {
+   "3": 12,
+   "0": 12,
+   "2": 12,
+   "1": 12
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "note": "channel names unknown in zarr chunk; positions from generic names"
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "0",
+   "1"
+  ]
+ },
+ "status": "FULL PASS",
+ "seconds": 18.9
+}

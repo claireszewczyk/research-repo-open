@@ -1,0 +1,8 @@
+2026-12-10T01:12:49Z
+14cea047cd7d41ca21d36ff0fb24fce6e6390b6d2d9e42365c4c8b979d70e6bf  PREREG_A_outages_crashes.md
+8fb1a813850602ee959f1900f494f300f90e3ad8313927342c725b6de182434e  PREREG_B_geomagnetic_birdstrikes.md
+373afb32fce11bd06be5ebea5044c21962a69ace65617ae72ad6b9db61a8f4a7  PREREG_C_outages_home_devices.md
+
+2026-12-10T03:18:01Z (Studies D and E, written after A to C finished)
+251b95b16218615ad800cc62aaff71f0864daa8f399b4c3b631fc460bbe32e6b  PREREG_D_attention_supplement_reports.md
+c221c9145605c011c5ee9da5d54520b040ad26ba2d39d02e62de5baae0e7fd77  PREREG_E_smoke_birdstrikes.md

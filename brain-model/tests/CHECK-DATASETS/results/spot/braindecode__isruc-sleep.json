@@ -1,0 +1,91 @@
+{
+ "id": "braindecode/isruc-sleep",
+ "started": "2026-12-16T17:10:00Z",
+ "source": "huggingface",
+ "size_checks": [
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/c/0/0/0",
+   "listing": 18357576,
+   "downloaded": 18357576,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/zarr.json",
+   "listing": 636,
+   "downloaded": 636,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/metadata.tsv",
+   "listing": 39989,
+   "downloaded": 39989,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/zarr.json",
+   "listing": 8625,
+   "downloaded": 8625,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "metadata_columns": [
+  "Unnamed: 0",
+  "i_window_in_trial",
+  "i_start_in_trial",
+  "i_stop_in_trial",
+  "target",
+  "scorer2_label",
+  "scorer2_label_value"
+ ],
+ "array_shape": [
+  997,
+  6,
+  6000
+ ],
+ "attr_keys": [
+  "description",
+  "info"
+ ],
+ "sfreq": 200.0,
+ "label_column": "target",
+ "labels": {
+  "value_counts": {
+   "0": 331,
+   "2": 274,
+   "3": 209,
+   "1": 96,
+   "4": 87
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   6,
+   1600
+  ],
+  "note": "channel names unknown in zarr chunk; positions from generic names"
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "0",
+   "2"
+  ],
+  "n": [
+   331,
+   274
+  ],
+  "bal_acc": 0.346,
+  "ci95": [
+   0.315,
+   0.377
+  ],
+  "null_mean": 0.5,
+  "null_95": 0.5,
+  "p_perm": 1.0
+ },
+ "status": "FULL PASS",
+ "seconds": 162.8
+}

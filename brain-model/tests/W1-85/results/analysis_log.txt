@@ -1,0 +1,45 @@
+S1 {
+ "ubm_base": {
+  "rem_vs_rest_auc_loso": 0.8786766825097182,
+  "balanced_acc_5class_loso": 0.6516840544424908,
+  "n_windows": 37310,
+  "n_subjects": 20
+ },
+ "perm_base": {
+  "rem_vs_rest_auc_loso": 0.8226751041266123,
+  "balanced_acc_5class_loso": 0.5833541834594322,
+  "n_windows": 37310,
+  "n_subjects": 20
+ },
+ "hand_base": {
+  "rem_vs_rest_auc_loso": 0.8797189352753008,
+  "balanced_acc_5class_loso": 0.6436416147686509,
+  "n_windows": 37310,
+  "n_subjects": 20
+ },
+ "ubm_post": {
+  "rem_vs_rest_auc_loso": 0.8755006401681219,
+  "balanced_acc_5class_loso": 0.6556854930915756,
+  "n_windows": 37310,
+  "n_subjects": 20
+ },
+ "perm_post": {
+  "rem_vs_rest_auc_loso": 0.8224955767280202,
+  "balanced_acc_5class_loso": 0.5801033858423569,
+  "n_windows": 37310,
+  "n_subjects": 20
+ },
+ "hand_post": {
+  "rem_vs_rest_auc_loso": 0.8832016802719084,
+  "balanced_acc_5class_loso": 0.6480112494188022,
+  "n_windows": 37310,
+  "n_subjects": 20
+ }
+}
+null ubm 0.6932026028633115 0.3391793705523014
+null perm 0.6022179126739502 0.17224058229476213
+null hand 0.706530225276947 0.4250797373907907
+VERDICT NULL {"S1": true, "enough_subjects": true, "H1": false, "H1b": true, "H2": false, "K1": false, "K1b": false, "K1c": false, "K2": false, "K3": false, "K4": false, "K5": false, "K6": false, "K7": false}
+  m = np.nanmean(np.array(curves), 0)
+figures written to DATA_DIR/ubm85/figures
+FINISHED

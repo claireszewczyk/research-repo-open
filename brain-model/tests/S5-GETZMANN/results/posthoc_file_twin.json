@@ -1,0 +1,40 @@
+{
+ "all_five": 0.9247517455107782,
+ "only_log_duration": 0.539810965370467,
+ "drop_log_duration": 0.8738213606785001,
+ "only_n_channels_file": 0.49986975873743333,
+ "drop_n_channels_file": 0.9247517455107782,
+ "only_log_line_power_50_60Hz": 0.4050204853231373,
+ "drop_log_line_power_50_60Hz": 0.9112561352984871,
+ "only_log_posterior_abs_dc": 0.9288220297472278,
+ "drop_log_posterior_abs_dc": 0.5810427998457746,
+ "only_n_flat_channels": 0.49986975873743333,
+ "drop_n_flat_channels": 0.9247517455107782,
+ "eo_minus_ec_by_feature": {
+  "log_duration": {
+   "eo_gt_ec": 0.46,
+   "eo_eq_ec": 0.17666666666666667,
+   "median_diff": 0.0
+  },
+  "n_channels_file": {
+   "eo_gt_ec": 0.0,
+   "eo_eq_ec": 1.0,
+   "median_diff": 0.0
+  },
+  "log_line_power_50_60Hz": {
+   "eo_gt_ec": 0.6233333333333333,
+   "eo_eq_ec": 0.0,
+   "median_diff": 0.28444063663482666
+  },
+  "log_posterior_abs_dc": {
+   "eo_gt_ec": 0.9533333333333334,
+   "eo_eq_ec": 0.0,
+   "median_diff": 0.4637439250946045
+  },
+  "n_flat_channels": {
+   "eo_gt_ec": 0.0,
+   "eo_eq_ec": 1.0,
+   "median_diff": 0.0
+  }
+ }
+}

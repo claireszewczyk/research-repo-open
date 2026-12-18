@@ -1,0 +1,34 @@
+{
+ "n_spot_checked": 29,
+ "withheld": [
+  "braindecode/arithmetic_zyma2019",
+  "dronefreak/BIDMC-PPG-Respiration",
+  "dronefreak/EEG-Motor-Movement-Imagery",
+  "dronefreak/HMC-Sleep-Staging",
+  "dronefreak/Siena-Scalp-EEG",
+  "dronefreak/Sleep-Accel"
+ ],
+ "P1": {
+  "predicted": "22/31 FULL PASS; pass bar >=18/31",
+  "observed": "25/29",
+  "observed_frac": 0.862,
+  "bar_scaled": ">= 17/29",
+  "verdict": "PASS"
+ },
+ "P2": {
+  "predicted": "0 listing/download size mismatches",
+  "observed": 0,
+  "note": "but header/event checks found pre-truncated files that a listing match cannot catch",
+  "verdict": "PASS"
+ },
+ "P3": {
+  "predicted": "UBM processor accepts >=28 of those that open (scaled: >=90%)",
+  "observed": "28/28",
+  "verdict": "PASS"
+ },
+ "P4": {
+  "predicted": "label sanity beats shuffled null after Holm in >=70% of eligible",
+  "observed": "0/19",
+  "verdict": "FAIL"
+ }
+}

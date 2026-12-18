@@ -1,0 +1,12 @@
+# S2 hashes written 2026-12-18T01:54:41Z, before any retrieval metric on real data
+bb8be640776726aba9fcde8f6768ba77549c1d0d4fa8d510134c31f6894b2974  docs/preregistration.md
+58ec1a8539529e5e64d09a596c604b45ce788260c456fd518ceb79421ae361e2  docs/premortem.md
+a724cc3e501f0f109654f3e330ff22fad4b2b266b00dc9c3918bf1eec59239dd  code/analyze.py
+c6a6dbcfd7c4ab5cd6a12c2bb492712738f1dd531cd1ab776056beca845ba6f4  code/build.py
+d763c2f30b96fe9075cab558af5b6bdcf7d0ba257b1c43795d2bf158b4d117e7  code/s2lib.py
+ce86a83af7f8a476521bc83077e13be1a589cd0f95f9697fb8a1481cd05eed5d  code/make_lists.py
+ed5eec2b63042878b6e086f26ad6d6bd22e11ca4a230ca69812f26317ce1bd7d  code/run_build.sh
+# label-free unit lists
+105b60bdf7ea70458d696c8e7d270257114776ade8ad9d6f44468e0e64c4e1c6  DATA_DIR/data/work_s2/units_boas.txt
+acbe478f32bae7c91507054d0631ae0e11fb59bb3aff47379c8aaab3de6f5622  DATA_DIR/data/work_s2/units_eyes.txt
+8fe88d4190ddde1f53ef1ea63e5a08ca3e22408626c82e9561bb53a79eccea91  DATA_DIR/data/work_s2/units_surrey.txt

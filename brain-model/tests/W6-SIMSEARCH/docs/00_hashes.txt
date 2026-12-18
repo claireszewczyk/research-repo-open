@@ -1,0 +1,6 @@
+hashed 2026-12-17T22:46:10Z (before any retrieval metric on real data)
+c64a64849ac51f83ed906bcb6aa5acad9e6657f092237d9b3c1ea947fe6deff2  docs/preregistration.md
+1ac4e1cce3da6d879d94badd601fa6cef69abc76464b824c69ea9ce0daa99348  docs/premortem.md
+1ec54db8c255d34bb55eac44677f26d4b7bd81300a0eff2eb27bd738408f4e19  code/analyze.py
+d4ea60a310c93476a2abfa9060d19d38d9feb4a192c2c1f9e3598253ec1aaa5d  code/w6lib.py
+2e46d0413c62cdd217f0e9aed040342025e81a3e39f300d809b215608a53e9ca  code/build.py

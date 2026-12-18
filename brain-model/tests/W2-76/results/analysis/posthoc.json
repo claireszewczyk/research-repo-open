@@ -1,0 +1,134 @@
+{
+ "univariate_fit_free": {
+  "sex_M": {
+   "auc": 0.7222222222222223
+  },
+  "age": {
+   "auc": 0.4467592592592593
+  },
+  "behav_rate": {
+   "auc": 0.46064814814814814
+  },
+  "n_correct_func": {
+   "auc": 0.4930555555555555
+  },
+  "n_correct_exem": {
+   "auc": 0.4398148148148148
+  },
+  "line60": {
+   "auc": 0.5648148148148148
+  },
+  "logvar_raw": {
+   "auc": 0.4490740740740741
+  },
+  "read_pnts": {
+   "auc": 0.4837962962962963
+  },
+  "truncated_frac": {
+   "auc": 0.4837962962962963
+  },
+  "HANDmean_relpow_1-4_front": {
+   "auc": 0.625
+  },
+  "HANDmean_relpow_1-4_cent": {
+   "auc": 0.5324074074074074
+  },
+  "HANDmean_relpow_1-4_par": {
+   "auc": 0.5092592592592593
+  },
+  "HANDmean_relpow_1-4_occ": {
+   "auc": 0.375
+  },
+  "HANDmean_relpow_4-8_front": {
+   "auc": 0.37037037037037035
+  },
+  "HANDmean_relpow_4-8_cent": {
+   "auc": 0.3935185185185185
+  },
+  "HANDmean_relpow_4-8_par": {
+   "auc": 0.39814814814814814
+  },
+  "HANDmean_relpow_4-8_occ": {
+   "auc": 0.31481481481481477
+  },
+  "HANDmean_relpow_8-13_front": {
+   "auc": 0.4444444444444444
+  },
+  "HANDmean_relpow_8-13_cent": {
+   "auc": 0.4629629629629629
+  },
+  "HANDmean_relpow_8-13_par": {
+   "auc": 0.5416666666666666
+  },
+  "HANDmean_relpow_8-13_occ": {
+   "auc": 0.4074074074074074
+  },
+  "HANDmean_relpow_13-30_front": {
+   "auc": 0.5277777777777778
+  },
+  "HANDmean_relpow_13-30_cent": {
+   "auc": 0.5694444444444444
+  },
+  "HANDmean_relpow_13-30_par": {
+   "auc": 0.5092592592592593
+  },
+  "HANDmean_relpow_13-30_occ": {
+   "auc": 0.5787037037037037
+  },
+  "HANDmean_relpow_30-75_front": {
+   "auc": 0.587962962962963
+  },
+  "HANDmean_relpow_30-75_cent": {
+   "auc": 0.6527777777777778
+  },
+  "HANDmean_relpow_30-75_par": {
+   "auc": 0.6296296296296297
+  },
+  "HANDmean_relpow_30-75_occ": {
+   "auc": 0.7314814814814814
+  },
+  "HANDmean_front_theta_alpha": {
+   "auc": 0.46759259259259256
+  },
+  "HANDmean_front_alpha_asym_F4-F3": {
+   "auc": 0.4629629629629629
+  },
+  "HANDmean_Fp_delta_blink": {
+   "auc": 0.6296296296296297
+  },
+  "HANDmean_slope_front": {
+   "auc": 0.5509259259259259
+  },
+  "HANDmean_slope_cent": {
+   "auc": 0.6111111111111112
+  },
+  "HANDmean_slope_par": {
+   "auc": 0.5833333333333333
+  },
+  "HANDmean_slope_occ": {
+   "auc": 0.6805555555555555
+  },
+  "HANDmean_hjorth_mob": {
+   "auc": 0.5601851851851851
+  },
+  "HANDmean_hjorth_comp": {
+   "auc": 0.44907407407407407
+  },
+  "HANDmean_line_length": {
+   "auc": 0.5972222222222222
+  },
+  "HANDmean_log_var": {
+   "auc": 0.5787037037037037
+  }
+ },
+ "HAND_maxfeature": {
+  "obs": 0.7314814814814814,
+  "p_maxT": 0.4325674325674326
+ },
+ "withinfold_UBM": {
+  "mean": 0.48611111111111105,
+  "sd": 0.27708246310083334,
+  "n_folds": 15
+ },
+ "note": "withinfold_UBM copied from results/posthoc_log.txt; PERM/HAND within-fold runs were stopped (deviation 15)"
+}

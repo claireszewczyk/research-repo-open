@@ -1,0 +1,4 @@
+de449dc6fd9ad4d5c603e3d1a41f4cb4d85d62891453b99dc73b6468d03a7fda  docs/preregistration.md
+647f46f77f9dd3be14d73bee0dfb730304a927edc5eae6b6ba019751ba9417b2  docs/premortem.md
+4561a594a3dd6deb96b6f7eaf08ecbba5b0822eb465667e99d2e34984edea322  docs/deviations.md
+Wed Dec 16 13:29:54 UTC 2026

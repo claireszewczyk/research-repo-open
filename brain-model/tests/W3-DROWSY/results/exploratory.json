@@ -1,0 +1,20 @@
+{
+ "smallz alone, window 0 (starts -30 s)": 0.6044,
+ "smallz alone, window 1 (starts -22 s)": 0.6406,
+ "smallz alone, window 2 (starts -14 s)": 0.6158,
+ "smallz alone, window 3 (starts -8 s)": 0.6266,
+ "basez alone, window 0 (starts -30 s)": 0.6084,
+ "basez alone, window 1 (starts -22 s)": 0.6474,
+ "basez alone, window 2 (starts -14 s)": 0.623,
+ "basez alone, window 3 (starts -8 s)": 0.6349,
+ "small+HANDz(no vehicle) vs HANDz(no vehicle)": {
+  "a": 0.8164498609344917,
+  "b": 0.8285730659034608,
+  "delta": -0.01212320496896908,
+  "ci": [
+   -0.02906804500137774,
+   0.0037082181516008687
+  ],
+  "p_signflip": 0.9009549522523874
+ }
+}

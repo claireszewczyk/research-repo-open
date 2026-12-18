@@ -1,0 +1,185 @@
+{
+ "id": "ds004784",
+ "started": "2026-12-16T17:24:52Z",
+ "n_candidate_data_files": 2,
+ "picked": [
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Brain_eeg.set",
+   "payload_bytes": 194674656
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Eyes_eeg.set",
+   "payload_bytes": 172883928
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Brain_eeg.set",
+   "listing": 1654752,
+   "head": 1654752,
+   "downloaded": 1654752,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Brain_eeg.fdt",
+   "listing": 193019904,
+   "head": 193019904,
+   "downloaded": 193019904,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Brain_events.tsv",
+   "listing": 137,
+   "head": 137,
+   "downloaded": 137,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Brain_channels.tsv",
+   "listing": 3376,
+   "head": 3376,
+   "downloaded": 3376,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Eyes_eeg.set",
+   "listing": 1490904,
+   "head": 1490904,
+   "downloaded": 1490904,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Eyes_eeg.fdt",
+   "listing": 171393024,
+   "head": 171393024,
+   "downloaded": 171393024,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Eyes_events.tsv",
+   "listing": 138,
+   "head": 138,
+   "downloaded": 138,
+   "match": true
+  },
+  {
+   "key": "ds004784/sub-001/eeg/sub-001_task-Eyes_channels.tsv",
+   "listing": 3376,
+   "head": 3376,
+   "downloaded": 3376,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 193019904,
+   "actual_bytes": 193019904,
+   "ok": true
+  },
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 171393024,
+   "actual_bytes": 171393024,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 264/264 (exact name match: 264)",
+   "n_channels": 264,
+   "n_data_channels": 128,
+   "sfreq": 512.0,
+   "duration_s": 357.0,
+   "ch_types": [
+    "eeg",
+    "emg",
+    "misc"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "nan_in_mid60s": false
+  },
+  {
+   "description": " channels.tsv types applied to 264/264 (exact name match: 264)",
+   "n_channels": 264,
+   "n_data_channels": 128,
+   "sfreq": 512.0,
+   "duration_s": 317.0,
+   "ch_types": [
+    "eeg",
+    "emg",
+    "misc"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "source": "file-level condition",
+  "value_counts": {
+   "task-Brain": 148,
+   "task-Eyes": 148
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 2,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "task-Brain",
+   "task-Eyes"
+  ],
+  "n": [
+   148,
+   148
+  ],
+  "bal_acc": 0.97,
+  "ci95": [
+   0.949,
+   0.986
+  ],
+  "null_mean": 0.493,
+  "null_95": 0.561,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 87.6
+}

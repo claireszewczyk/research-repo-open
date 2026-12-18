@@ -1,0 +1,89 @@
+{
+ "ds000009": {
+  "conditions": {
+   "holm_p<0.05": true,
+   "delta>=margin": true,
+   "shuffled_null_p<0.05": true,
+   "UBM>PERM": true,
+   "not_ceiling": true
+  },
+  "passes_primary": true,
+  "kill_fired": {
+   "K1_PERM": false,
+   "K2a_vs_B+FD": false,
+   "K2b_FD_gate": false,
+   "K3_vs_B+GS": false,
+   "K4_vs_B+POS": false,
+   "K_all": false,
+   "K5_drop_top10": false,
+   "K6_vs_HAND+PTS": false
+  },
+  "killed": false,
+  "holm_p": 0.0005999400059994001
+ },
+ "ds001242": {
+  "conditions": {
+   "holm_p<0.05": true,
+   "delta>=margin": true,
+   "shuffled_null_p<0.05": true,
+   "UBM>PERM": true,
+   "not_ceiling": true
+  },
+  "passes_primary": true,
+  "kill_fired": {
+   "K1_PERM": false,
+   "K2a_vs_B+FD": false,
+   "K2b_FD_gate": false,
+   "K3_vs_B+GS": false,
+   "K4_vs_B+POS": false,
+   "K_all": false,
+   "K5_drop_top10": false,
+   "K6_vs_HAND+PTS": false
+  },
+  "killed": false,
+  "holm_p": 0.00029997000299970003,
+  "T2": {
+   "best_hand": "PTSz|LR",
+   "best_hand_ba": 0.834467120181406,
+   "combo_ba": 0.8151927437641725,
+   "perm_combo_ba": 0.7709750566893424,
+   "delta": -0.019274376417233556,
+   "p_signflip": 0.9184081591840816,
+   "delta_vs_perm": 0.044217687074829946,
+   "p_vs_perm": 0.00019998000199980003
+  }
+ },
+ "ds001748": {
+  "conditions": {
+   "holm_p<0.05": false,
+   "delta>=margin": false,
+   "shuffled_null_p<0.05": false,
+   "UBM>PERM": true,
+   "not_ceiling": true
+  },
+  "passes_primary": false,
+  "kill_fired": {
+   "K1_PERM": false,
+   "K2a_vs_B+FD": true,
+   "K2b_FD_gate": false,
+   "K3_vs_B+GS": true,
+   "K4_vs_B+POS": true,
+   "K_all": true,
+   "K5_drop_top10": true,
+   "K6_vs_HAND+PTS": true
+  },
+  "killed": false,
+  "holm_p": 0.23497650234976503
+ },
+ "_overall": {
+  "datasets": [
+   "ds000009",
+   "ds001242",
+   "ds001748"
+  ],
+  "n_pass": 2,
+  "n_killed": 0,
+  "k6_fired_in": 1,
+  "PB_result_survives": true
+ }
+}

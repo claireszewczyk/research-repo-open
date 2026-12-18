@@ -1,0 +1,87 @@
+{
+ "id": "braindecode/arithmetic_zyma2019",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:17:22Z",
+ "size_checks": [
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/c/0/0/0",
+   "listing": 845818,
+   "downloaded": 845818,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/data/zarr.json",
+   "listing": 636,
+   "downloaded": 636,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/metadata.tsv",
+   "listing": 257,
+   "downloaded": 257,
+   "match": true
+  },
+  {
+   "key": "sourcedata/braindecode/dataset.zarr/recording_0/zarr.json",
+   "listing": 22561,
+   "downloaded": 22561,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "per_recording_labels": {
+  "recording_0": [
+   "0"
+  ],
+  "recording_1": [
+   "1"
+  ],
+  "recording_2": [
+   "0"
+  ],
+  "recording_3": [
+   "1"
+  ]
+ },
+ "labels": {
+  "value_counts": {
+   "0": 24,
+   "1": 72
+  },
+  "note": "each recording holds ONE condition: the label is a file label"
+ },
+ "label_column": "target",
+ "sfreq": 200.0,
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "seconds_given": 40.0
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "1",
+   "0"
+  ],
+  "n": [
+   72,
+   24
+  ],
+  "bal_acc": 0.882,
+  "ci95": [
+   0.793,
+   0.959
+  ],
+  "null_mean": 0.501,
+  "null_95": 0.569,
+  "p_perm": 0.005,
+  "note": "across 4 recordings; file-level label (recording identity confound)"
+ },
+ "status": "FULL PASS",
+ "seconds": 16.3
+}

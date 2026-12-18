@@ -1,0 +1,12 @@
+ds007181 handz+alpha 46s
+ds007181 base+handz+alpha 228s
+ds007181 eog 6s
+ds007181 emg 2s
+ds007181 eog+emg 10s
+ds007181 alphaonly 13s
+ds007181 time 1s
+ds007181 handz+time 25s
+ds007181 base+handz+time 177s
+ds007181 hand+base 173s
+ds007181 stage5_handz 129s
+ds007181 stage5_base+handz 900s

@@ -1,0 +1,4 @@
+392d67bf4321197f0db3609c46cd25d63e6e23146ea52c40bc7e5ded50e9671d  preregistration.md
+b043c96ae71de53f06de892d4839e2e7f4d86726d7eeaec1315ac57225dcc099  premortem.md
+Thu Dec 17 22:45:02 UTC 2026
+# hashed before any real fit / main EEG download

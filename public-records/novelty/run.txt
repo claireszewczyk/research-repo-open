@@ -1,0 +1,58 @@
+DATA_DIR/folly-harbor/discovery/code/novelty_search.py:54: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  f.write(json.dumps(dict(h=h, source=name, query=s, n=n, top=titles, ts=datetime.datetime.utcnow().isoformat())) + "\n")
+H29 nursing home staffing weather
+H29 nursing home staffing heat
+H29 payroll-based journal weather
+H29 nursing home staff absenteeism snow
+H29 payroll based journal storm staffing
+H02 power outage pedestrian fatalities
+H02 power outage traffic crashes
+H02 blackout traffic fatalities
+H02 streetlight outage crashes
+H02 EAGLE-I outage traffic
+H01 power outage traffic signal crashes
+H01 traffic signal failure crash risk
+H01 blackout intersection crashes
+H01 dark traffic signals outage collisions
+H23 heat unemployment insurance claims
+H23 extreme heat initial claims
+H23 temperature unemployment claims weekly
+H23 heat waves job loss outdoor workers
+H03 geomagnetic bird strike
+H03 geomagnetic storm aircraft bird strikes
+H03 space weather bird strikes
+H03 solar activity bird aircraft collision
+H04 geomagnetic bird collisions buildings
+H04 geomagnetic disturbance bird window collision
+H04 space weather migratory bird collisions
+H31 nursing home power outage staffing
+H31 power outage nursing home
+H31 nursing home outage residents
+H26 robocall complaints disaster
+H26 Do Not Call complaints disaster
+H26 disaster fraud phone scams complaints
+H26 robocall natural disaster scam
+H54 Wikipedia pageviews dietary supplement adverse events
+H54 CAERS Google Trends supplement
+H54 internet search supplement adverse event reports
+H54 Wikipedia page views pharmacovigilance
+H22 electricity price heatstroke
+H22 electricity prices heat illness elderly
+H22 energy poverty heatstroke Japan
+H22 air conditioning cost heatstroke
+H32 power outage medical device adverse events
+H32 MAUDE power outage
+H32 power outage durable medical equipment adverse
+H13 drug shortage medication errors FAERS
+H13 drug shortage adverse event reports substitute
+H13 drug shortages medication errors
+H48 heat warning occupational injuries
+H48 heat advisory workers injuries regression discontinuity
+H48 heat alerts workplace injury
+H39 driver assistance crash sun glare
+H39 standing general order crash sun
+H39 ADAS crashes glare
+H39 automated vehicle crash sun angle
+H37 mishandled wheelchairs airlines
+H37 wheelchair damage air travel
+H37 mishandled mobility devices airline

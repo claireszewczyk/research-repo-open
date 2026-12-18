@@ -1,0 +1,5 @@
+# F2 preregistration hashes, written 2026-12-18T01:21:45Z, before any decoding
+2975f912aaa85e771e9bbb7b550747f5adbb0cca8b3a8ed6a54a13bfdce2030a  docs/preregistration.md
+f4ae1470a43a9c5b8d909eec78ede3d79108b94a66d4144e3cdd5ef866e2f251  docs/premortem.md
+7f972fd877a004e4e1b6f603be1824f069277e249dedc53bf553a795b7c3785e  results/inventory.json
+2a94a9b32dc6aea1e5e69ccd363a39b585865d77e8310643b64cbc1f3036fb0c  code/inventory.py

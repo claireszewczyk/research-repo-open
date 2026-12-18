@@ -1,0 +1,2 @@
+31987d139b6cdf1040188d1795bf23c213c57f8e84fb45f2c04823d996b0defc  tpl-fsLR_hemi-L_space-fsaverage_den-32k_sphere.surf.gii
+8c1f67fa8fb3024ad3b292be995d5c9bae07dc4dbdd53fbac48e511e1366553d  tpl-fsLR_hemi-R_space-fsaverage_den-32k_sphere.surf.gii

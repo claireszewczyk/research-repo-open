@@ -1,0 +1,22 @@
+merged 92
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_Cz (54334, 384) 242s finite True sd 0.7903565764427185
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_perm_Cz (54334, 384) 209s finite True sd 0.8309980034828186
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm2ch_Cz (54334, 768) 399s finite True sd 0.7900241613388062
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_Fp1 (54334, 384) 209s finite True sd 0.8110294938087463
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_Fz (54334, 384) 202s finite True sd 0.8043505549430847
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_Pz (54334, 384) 203s finite True sd 0.7846192121505737
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_Oz (54334, 384) 193s finite True sd 0.7799694538116455
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_C3 (54334, 384) 182s finite True sd 0.7951208353042603
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_T7 (54334, 384) 176s finite True sd 0.7941134572029114
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+emb_mouse_ubm_O1 (54334, 384) 173s finite True sd 0.7901171445846558
+EMBED_MICE_DONE

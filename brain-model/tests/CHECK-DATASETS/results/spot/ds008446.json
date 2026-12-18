@@ -1,0 +1,132 @@
+{
+ "id": "ds008446",
+ "started": "2026-12-16T17:15:33Z",
+ "n_candidate_data_files": 40,
+ "picked": [
+  {
+   "key": "ds008446/sub-01/eeg/sub-01_task-random_run-01_eeg.edf",
+   "payload_bytes": 60985856
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds008446/sub-01/eeg/sub-01_task-random_run-01_eeg.edf",
+   "listing": 60985856,
+   "head": 60985856,
+   "downloaded": 60985856,
+   "match": true
+  },
+  {
+   "key": "ds008446/sub-01/eeg/sub-01_task-random_run-01_events.tsv",
+   "listing": 11179696,
+   "head": 11179696,
+   "downloaded": 11179696,
+   "match": true
+  },
+  {
+   "key": "ds008446/sub-01/eeg/sub-01_task-random_run-01_channels.tsv",
+   "listing": 2177,
+   "head": 2177,
+   "downloaded": 2177,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 916,
+   "expected_bytes": 60985856,
+   "actual_bytes": 60985856,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 65/65 (exact name match: 65)",
+   "n_channels": 65,
+   "n_data_channels": 64,
+   "sfreq": 512.0,
+   "duration_s": 916.0,
+   "ch_types": [
+    "eeg",
+    "stim"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1",
+    "Fpz",
+    "Fp2",
+    "AF7",
+    "AF5",
+    "AF4",
+    "AF8",
+    "F7"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type"
+  ],
+  "n_rows": 463872,
+  "label_column": "trial_type",
+  "rows_before_collapse": 463872,
+  "rows_after_collapse": 227,
+  "value_counts": {
+   "1": 76,
+   "2": 76,
+   "3": 15,
+   "7": 15,
+   "4": 15,
+   "5": 15,
+   "6": 15
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 227
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "1",
+   "2"
+  ],
+  "n": [
+   76,
+   76
+  ],
+  "bal_acc": 0.487,
+  "ci95": [
+   0.403,
+   0.566
+  ],
+  "null_mean": 0.494,
+  "null_95": 0.566,
+  "p_perm": 0.5771
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 135.4
+}

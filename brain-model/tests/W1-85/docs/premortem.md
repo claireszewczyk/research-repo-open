@@ -1,0 +1,11 @@
+# Premortem: idea #85 (written before data)
+
+It's tomorrow morning and #85 failed. The five most likely reasons, ranked:
+
+1. **HAND or PERM shows the same down/up difference, so nothing is UBM-specific.** Propofol EEG has a well-known hysteresis in plain spectra (alpha-delta dynamics differ between induction and emergence at the same concentration), so a handcrafted probe will separate D from U too. And because D and U differ in so many ways, even a meaningless readout separates them. *Kill tests:* K3 (UBM must beat HAND and PERM by ≥ 0.05 AUC) and the 200-rep shuffled-label null (H1 must clear its 95th percentile).
+2. **The REM bump is eye movements.** Slow roving eye movements at sedation onset reach F3/F4 under a mastoid reference, and a sleep probe reads them as REM. *Kill tests:* K1 (frontal-pole EOG proxy regressed out), K1b (posterior-only probe retrained from scratch), K1c (true VEOG/HEOG regression in ds005620).
+3. **The up-side looks wake-like because of emergence movement and EMG, not hysteresis.** Coughing, gagging and grimacing at ROC push U towards Wake and away from REM, which creates a fake D > U. *Kill test:* K6 (unconscious sides only, plus dropping high-gamma windows).
+4. **The probe doesn't transfer.** PSG at 128 Hz with mastoid references, vs clinical caps at 1000 Hz with erratic channel flags: the probe may call everything one class. Or the comparison is confounded by depth and concentration, which ds004541 doesn't log. *Kill tests:* S1 gate, K4 domain sanity (B reads as W, maintenance as N2/N3), K2 (SEF95-depth-matched down-vs-up), K7 (separate scaling of crops).
+5. **Too few subjects. One patient carries it, or the markers mean different things in different patients.** Only 7 usable ds004541 subjects, and LOC is defined by whichever stimulus failed first. *Kill test:* K5 (drop-one-subject stability, ≥ 5/7 positive). Not fully fixable: n = 7 caps the minimum p at 0.0078, and marker heterogeneity can't be undone. Both are reported as limits.
+
+Also possible, not in the top five: the second dataset can't test hysteresis at all (it has no continuous induction/emergence), so a pass or fail there is only partial evidence. Logged in the pre-registration as a design limit, not a kill test.

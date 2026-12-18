@@ -1,0 +1,1 @@
+preregistration.md  sha256=383beb7b5d5184e9ad36ab11bd182949ba78e24df07a6990b41441686d250f8d  hashed=2026-12-17T22:44:45Z  (before any feature build or fit)

@@ -1,0 +1,41 @@
+{
+ "id": "dronefreak/Sleep-Accel",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:17:22Z",
+ "size_checks": [
+  {
+   "key": "data/train-00000-of-00001.parquet",
+   "listing": 816099092,
+   "downloaded": 816099092,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "n_rows": 37312,
+ "subjects": 31,
+ "label_column": "stage_name",
+ "labels": {
+  "value_counts": {
+   "N2": 12954,
+   "nan": 10101,
+   "REM": 5884,
+   "N3": 3329,
+   "wake": 2429,
+   "N1": 1821,
+   "unscored": 438,
+   "N4": 356
+  },
+  "rows_outside_psg": 10101
+ },
+ "ubm": {
+  "ok": null,
+  "note": "not run: irregularly sampled wrist accelerometer (~50 Hz, timestamps per sample); must be resampled first"
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "irregular sampling; band-power rule not applicable without resampling"
+ },
+ "status": "FULL PASS",
+ "seconds": 0.6
+}

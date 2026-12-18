@@ -1,0 +1,238 @@
+{
+  "sub": "sub-09",
+  "events": {
+    "start": 502.297,
+    "loc": 993.448,
+    "roc": 1366.69
+  },
+  "chosen": {
+    "F3": "F3",
+    "F4": "F4",
+    "C3": "CP3",
+    "C4": "CP4",
+    "O1": "PO3",
+    "O2": "PO4"
+  },
+  "degraded": [],
+  "ref": [
+    "M2"
+  ],
+  "eog_proxy": [
+    "Fp1",
+    "Fpz",
+    "Fp2"
+  ],
+  "qc": {
+    "Fp1": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 32.16275741365266,
+      "flat": 0.0
+    },
+    "Fpz": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 34.35781003673935,
+      "flat": 0.0
+    },
+    "Fp2": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 34.25752904223544,
+      "flat": 0.0
+    },
+    "AF3": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 21.08499220395579,
+      "flat": 0.0
+    },
+    "AF4": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 22.218582134873117,
+      "flat": 0.0
+    },
+    "F5": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 15.481535561730357,
+      "flat": 0.0
+    },
+    "F3": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 14.70340487731999,
+      "flat": 0.0
+    },
+    "F1": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 14.699094020149962,
+      "flat": 0.0
+    },
+    "F2": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 13.367398048960128,
+      "flat": 0.0
+    },
+    "F4": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 14.584514616927985,
+      "flat": 0.0
+    },
+    "F6": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 17.4974085715719,
+      "flat": 0.0
+    },
+    "FC3": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 4814.028229537662,
+      "flat": 0.0
+    },
+    "FC4": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 1568.3933514475848,
+      "flat": 0.0
+    },
+    "C5": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 4627.311157625136,
+      "flat": 0.0
+    },
+    "C3": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 5484.207175756107,
+      "flat": 0.0
+    },
+    "C1": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 2483.093076473718,
+      "flat": 0.0
+    },
+    "C2": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 2237.8686686788883,
+      "flat": 0.0
+    },
+    "C4": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 1642.922798381104,
+      "flat": 0.0
+    },
+    "C6": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 1673.4384087972994,
+      "flat": 0.0
+    },
+    "TP7": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 10.661520773570064,
+      "flat": 0.0
+    },
+    "CP3": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 17.615611869760446,
+      "flat": 0.0
+    },
+    "CP4": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 8.39293547649106,
+      "flat": 0.0
+    },
+    "TP8": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 13.066113068856852,
+      "flat": 0.0
+    },
+    "M1": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 234.86563621944114,
+      "flat": 0.0
+    },
+    "M2": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 16.10881824954552,
+      "flat": 0.0
+    },
+    "P5": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 23.48677351059244,
+      "flat": 0.0
+    },
+    "P3": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 27.92111021108194,
+      "flat": 0.0
+    },
+    "P4": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 20.099522664084617,
+      "flat": 0.0
+    },
+    "P6": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 19.43337213244858,
+      "flat": 0.0
+    },
+    "PO7": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 26854.293233833643,
+      "flat": 0.0
+    },
+    "PO3": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 33.76541753732035,
+      "flat": 0.0
+    },
+    "PO4": {
+      "flag": "good",
+      "qc_ok": true,
+      "rsd_uV": 14.942465986698792,
+      "flat": 0.0
+    },
+    "PO8": {
+      "flag": "bad",
+      "qc_ok": true,
+      "rsd_uV": 20.587469393101852,
+      "flat": 0.0
+    },
+    "O1": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 8735.846321850177,
+      "flat": 0.0
+    },
+    "O2": {
+      "flag": "bad",
+      "qc_ok": false,
+      "rsd_uV": 5197.99887142858,
+      "flat": 0.0
+    }
+  },
+  "duration": 1664.8
+}

@@ -1,0 +1,8 @@
+EXPLORATORY (D11): UBMz age-edge contrast, Bz+HANDz minus HANDz, independent person bootstraps (2000)
+  OLD-B vs YOUNG-B: +0.105 vs +0.048, diff +0.058, CI +0.025 to +0.094
+  OLD-Z vs MID-Z: +0.017 vs +0.032, diff -0.016, CI -0.046 to +0.012
+Per-stage F1, Bz+HANDz vs HANDz
+  OLD-Z W:+0.009 N1:+0.016 N2:+0.011 N3:+0.021 R:+0.028
+  OLD-B W:+0.078 N1:+0.108 N2:+0.034 N3:+0.202 R:+0.064
+  YOUNG-B W:+0.052 N1:+0.079 N2:+0.007 N3:+0.001 R:+0.035
+  MID-Z W:+0.041 N1:+0.018 N2:+0.018 N3:+0.018 R:+0.018

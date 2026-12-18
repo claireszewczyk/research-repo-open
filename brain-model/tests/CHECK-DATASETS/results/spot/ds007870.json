@@ -1,0 +1,110 @@
+{
+ "id": "ds007870",
+ "started": "2026-12-16T17:17:57Z",
+ "n_candidate_data_files": 12,
+ "picked": [
+  {
+   "key": "ds007870/sub-05/meg/sub-05_task-Tone_meg.fif",
+   "payload_bytes": 130526831
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds007870/sub-05/meg/sub-05_task-Tone_meg.fif",
+   "listing": 130526831,
+   "head": 130526831,
+   "downloaded": 130526831,
+   "match": true
+  },
+  {
+   "key": "ds007870/sub-05/meg/sub-05_task-Tone_events.tsv",
+   "listing": 2720,
+   "head": 2720,
+   "downloaded": 2720,
+   "match": true
+  },
+  {
+   "key": "ds007870/sub-05/meg/sub-05_task-Tone_channels.tsv",
+   "listing": 12660,
+   "head": 12660,
+   "downloaded": 12660,
+   "match": true
+  }
+ ],
+ "modality": "meg",
+ "header": [
+  {
+   "kind": ".fif",
+   "ok": null
+  }
+ ],
+ "raw": [
+  {
+   "description": null,
+   "n_channels": 193,
+   "n_data_channels": 157,
+   "sfreq": 1000.0,
+   "duration_s": 169.0,
+   "ch_types": [
+    "mag",
+    "misc",
+    "ref_meg",
+    "stim"
+   ],
+   "flat_fraction_mid60s": 0.006369426751592357,
+   "first_channels": [
+    "MEG 001",
+    "MEG 002",
+    "MEG 003",
+    "MEG 004",
+    "MEG 005",
+    "MEG 006",
+    "MEG 007",
+    "MEG 008"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample"
+  ],
+  "n_rows": 100,
+  "label_column": "trial_type",
+  "value_counts": {
+   "tone": 100
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 100
+ },
+ "ubm": {
+  "ok": true,
+  "device": "meg",
+  "x_shape": [
+   1,
+   149,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 149,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 2 classes in usable epochs"
+ },
+ "events_beyond_end": 0,
+ "status": "PARTIAL",
+ "seconds": 10.9
+}

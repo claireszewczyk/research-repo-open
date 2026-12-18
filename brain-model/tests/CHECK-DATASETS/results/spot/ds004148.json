@@ -1,0 +1,194 @@
+{
+ "id": "ds004148",
+ "started": "2026-12-16T17:13:57Z",
+ "n_candidate_data_files": 360,
+ "picked": [
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_eeg.vhdr",
+   "payload_bytes": 36600000
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_eeg.vhdr",
+   "payload_bytes": 36600000
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_eeg.vhdr",
+   "listing": 1122,
+   "head": 1122,
+   "downloaded": 1122,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_eeg.vmrk",
+   "listing": 5960,
+   "head": 5960,
+   "downloaded": 5960,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_eeg.eeg",
+   "listing": 36600000,
+   "head": 36600000,
+   "downloaded": 36600000,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_events.tsv",
+   "listing": 6193,
+   "head": 6193,
+   "downloaded": 6193,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesclosed_channels.tsv",
+   "listing": 983,
+   "head": 983,
+   "downloaded": 983,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_eeg.vhdr",
+   "listing": 1118,
+   "head": 1118,
+   "downloaded": 1118,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_eeg.vmrk",
+   "listing": 5958,
+   "head": 5958,
+   "downloaded": 5958,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_eeg.eeg",
+   "listing": 36600000,
+   "head": 36600000,
+   "downloaded": 36600000,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_events.tsv",
+   "listing": 6193,
+   "head": 6193,
+   "downloaded": 6193,
+   "match": true
+  },
+  {
+   "key": "ds004148/sub-01/ses-session1/eeg/sub-01_ses-session1_task-eyesopen_channels.tsv",
+   "listing": 983,
+   "head": 983,
+   "downloaded": 983,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "vhdr_datafile": "sub-01_ses-session1_task-eyesopen_eeg.eeg",
+ "header": [
+  {
+   "kind": "vhdr",
+   "note": "no sample count in header; truncation shows up as events beyond the end",
+   "ok": null
+  },
+  {
+   "kind": "vhdr",
+   "note": "no sample count in header; truncation shows up as events beyond the end",
+   "ok": null
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 61/61 (exact name match: 61)",
+   "n_channels": 61,
+   "n_data_channels": 61,
+   "sfreq": 500.0,
+   "duration_s": 300.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1",
+    "AF3",
+    "AF7",
+    "Fz",
+    "F1",
+    "F3",
+    "F5",
+    "F7"
+   ],
+   "nan_in_mid60s": false
+  },
+  {
+   "description": " channels.tsv types applied to 61/61 (exact name match: 61)",
+   "n_channels": 61,
+   "n_data_channels": 61,
+   "sfreq": 500.0,
+   "duration_s": 300.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1",
+    "AF3",
+    "AF7",
+    "Fz",
+    "F1",
+    "F3",
+    "F5",
+    "F7"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "source": "file-level condition",
+  "value_counts": {
+   "task-eyesclosed": 145,
+   "task-eyesopen": 145
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "task-eyesclosed",
+   "task-eyesopen"
+  ],
+  "n": [
+   145,
+   145
+  ],
+  "bal_acc": 1.0,
+  "ci95": [
+   1.0,
+   1.0
+  ],
+  "null_mean": 0.498,
+  "null_95": 0.555,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 228.2
+}

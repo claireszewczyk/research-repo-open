@@ -1,0 +1,7 @@
+S3 pre-registration hashes (SHA-256), written 2026-12-18T03:54:09Z, before any retrieval metric on real data
+b08fd44acaac49e55c1c4bf65b78f41abfadf3b61a06578d82fdcd2244d5621c  docs/preregistration.md
+57e394308e88617ee1085e4498fb1c5b1df35dc6780a3cb8336f11c074143436  docs/premortem.md
+ae0129df28bc390311eb1559355051d5be3ea07fa5b4d8716be7ead24f9008e1  code/analyze.py
+ab4b8cec86c95bf23d8eee9876bd8c3fd687a99f8426ff2640f14f0c38e5949e  code/s3lib.py
+127245f53fadeac92ea308e2c911f613cec24b4199d8eba8b5e161469159c3de  code/build.py
+c872b7eb3d0eec5cb955ce4f1e13203d62f35285a8ef69408567247a00922719  code/make_lists.py

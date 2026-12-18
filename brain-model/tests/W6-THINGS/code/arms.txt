@@ -1,0 +1,1 @@
+HAND32,HAND63,UBM-small-real:tm,UBM-small-real:pt,UBM-small-real:reg,UBM-small-perm:tm,UBM-small-perm:pt,UBM-small-perm:reg,UBM-base-real:tm,UBM-base-real:pt,UBM-base-real:reg,UBM-base-perm:tm,UBM-base-perm:pt,UBM-base-perm:reg

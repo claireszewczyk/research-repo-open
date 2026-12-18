@@ -1,0 +1,117 @@
+{
+ "id": "ds004745",
+ "started": "2026-12-16T16:55:25Z",
+ "n_candidate_data_files": 6,
+ "picked": [
+  {
+   "key": "ds004745/sub-003/eeg/sub-003_task-unnamed_eeg.set",
+   "payload_bytes": 41628496
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds004745/sub-003/eeg/sub-003_task-unnamed_eeg.set",
+   "listing": 41628496,
+   "head": 41628496,
+   "downloaded": 41628496,
+   "match": true
+  },
+  {
+   "key": "ds004745/sub-003/eeg/sub-003_task-unnamed_events.tsv",
+   "listing": 1542,
+   "head": 1542,
+   "downloaded": 1542,
+   "match": true
+  },
+  {
+   "key": "ds004745/sub-003/eeg/sub-003_task-unnamed_channels.tsv",
+   "listing": 96,
+   "head": 96,
+   "downloaded": 96,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set (data inside)",
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 8,
+   "n_data_channels": 8,
+   "sfreq": 1000.0,
+   "duration_s": 1036.5,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "value"
+  ],
+  "n_rows": 54,
+  "label_column": "value",
+  "value_counts": {
+   "10": 6,
+   "1": 6,
+   "3": 6,
+   "4": 6,
+   "2": 6,
+   "5": 6,
+   "6": 6,
+   "8": 6,
+   "7": 6
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 54
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": true
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "1",
+   "10"
+  ]
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 9.0
+}

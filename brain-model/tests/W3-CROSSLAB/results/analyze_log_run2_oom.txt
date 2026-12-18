@@ -1,0 +1,64 @@
+rows 102979 nights 329 {'BOAS': 100, 'HMC': 151, 'ZAN': 58, 'SURREY': 20} class counts [18001, 9130, 46547, 13545, 15756]
+03:09:38 fit HAND BOAS ('hgb', 31)
+03:09:38 fit HAND HMC ('hgb', 15)
+03:10:45 fit HAND ZAN ('hgb', 31)
+03:22:12 fit HAND SURREY ('hgb', 31)
+03:22:41 fit UBM BOAS ('hgb', 31)
+03:22:41 fit UBM HMC ('lin', 0.1)
+03:29:45 fit UBM ZAN ('hgb', 31)
+03:36:40 fit UBM SURREY ('lin', 0.01)
+03:36:40 fit PERM BOAS ('lin', 0.01)
+03:38:21 fit PERM HMC ('hgb', 31)
+03:42:46 fit PERM ZAN ('lin', 0.01)
+03:49:40 fit PERM SURREY ('lin', 0.01)
+03:59:52 fit UBM+HAND BOAS ('hgb', 31)
+03:59:52 fit UBM+HAND HMC ('hgb', 31)
+04:08:06 fit UBM+HAND ZAN ('hgb', 15)
+04:20:52 fit UBM+HAND SURREY ('hgb', 31)
+04:20:52 fit PERM+HAND BOAS ('hgb', 31)
+04:20:52 fit PERM+HAND HMC ('hgb', 31)
+04:30:58 fit PERM+HAND ZAN ('hgb', 15)
+04:32:20 fit PERM+HAND SURREY ('hgb', 15)
+04:34:31 fit HAND+T BOAS ('hgb', 31)
+04:34:31 fit HAND+T HMC ('hgb', 15)
+04:36:08 fit HAND+T ZAN ('hgb', 31)
+04:37:10 fit HAND+T SURREY ('hgb', 31)
+04:40:20 fit UBM+HAND+T BOAS ('hgb', 31)
+04:40:20 fit UBM+HAND+T HMC ('hgb', 31)
+04:44:28 fit UBM+HAND+T ZAN ('hgb', 15)
+04:46:03 fit UBM+HAND+T SURREY ('hgb', 31)
+04:46:49 fit HAND_u BOAS ('hgb', 31)
+04:47:30 fit HAND_u HMC ('hgb', 15)
+04:49:33 fit HAND_u ZAN ('hgb', 31)
+04:49:58 fit HAND_u SURREY ('hgb', 31)
+04:54:14 fit UBM_u+HAND_u BOAS ('hgb', 31)
+04:54:14 fit UBM_u+HAND_u HMC ('hgb', 31)
+04:57:28 fit UBM_u+HAND_u ZAN ('hgb', 15)
+05:00:06 fit UBM_u+HAND_u SURREY ('hgb', 31)
+05:09:54 fit UBMpc+HAND BOAS ('hgb', 31)
+05:09:54 fit UBMpc+HAND HMC ('hgb', 31)
+Traceback (most recent call last):
+  File "DATA_DIR/w3/code/analyze.py", line 471, in <module>
+    main()
+    ~~~~^^
+  File "DATA_DIR/w3/code/analyze.py", line 326, in main
+    p2, c2, _ = run_arms({a: f for a, (f, _) in DERIVED.items()}, par, workers=2)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "DATA_DIR/w3/code/analyze.py", line 186, in run_arms
+    for arm, L_, ch, sc, te, pr in ex.map(fit_fold, jobs):
+                                   ~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 621, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 625, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 318, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.

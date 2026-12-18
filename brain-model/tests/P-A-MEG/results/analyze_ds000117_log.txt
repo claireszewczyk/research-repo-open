@@ -1,0 +1,108 @@
+  from pyriemann.utils.mean import mean_riemann
+  from pyriemann.utils.base import invsqrtm
+  from pyriemann.utils.tangentspace import tangent_space
+23:01:03 ds000117 trials 4732 subjects 16 balance 0.5
+23:01:14 main HAND LR
+23:02:13 main HAND GBM
+23:09:03 main HANDz LR
+23:10:12 main HANDz GBM
+23:14:43 main UBM LR
+23:15:00 main UBM GBM
+23:15:37 main PERM LR
+23:15:52 main PERM GBM
+23:16:28 main RIEM LR
+23:16:56 main RIEM GBM
+23:19:19 main UBM+HANDz LR
+23:20:50 main PERM+HANDz LR
+23:22:13 main UBMtime+HANDz LR
+23:24:19 main UBMtime LR
+23:25:21 main PERMtime LR
+23:26:29 PRIMARY {'variant': 'HANDz', 'classifier': 'LR'} -0.001906799180984596 0.8720703125
+23:26:42 null 0 0.0092
+23:29:07 null 10 0.0043
+23:31:51 null 20 -0.0116
+23:34:43 null 30 0.0018
+23:36:59 null 40 0.0034
+23:39:40 null 50 0.0022
+23:42:30 null 60 -0.0056
+23:45:30 null 70 -0.0011
+23:48:15 null 80 -0.0023
+23:50:51 null 90 -0.0037
+23:53:29 null 100 0.006
+23:55:56 null 110 0.0003
+23:59:00 null 120 0.0001
+00:01:27 null 130 -0.0017
+00:04:24 null 140 0.0065
+00:07:04 null 150 -0.0027
+00:09:48 null 160 0.0075
+00:12:21 null 170 -0.0078
+00:14:50 null 180 -0.004
+00:17:41 null 190 -0.0027
+00:20:56 KILLS {'K2_head_cov_delta': -0.0017781095881500703, 'K2_time_in_run_auc': 0.5236104879549381, 'K2_class_balance_per_run': {1: 0.489, 2: 0.458, 3: 0.545}, 'K3_artefact_only_auc': 0.5365476766674175, 'K3_resid_delta': -0.00402161504271905, 'K3_resid_p': 0.9813690185546875, 'K4_n_pos': 6, 'K4_n': 16, 'K4_loso_range': [-0.00276, -0.00122], 'K4_drop_top3': -0.004053846153846154, 'K5_run_heldout_delta': -0.002313382045123324, 'K5_p': 0.89825439453125}
+  x = um.subtract(arr, arrmean, out=...)
+  m = g == s; mu = X[m].mean(0); sd = X[m].std(0); sd[sd == 0] = 1; X[m] = (X[m] - mu) / sd
+Traceback (most recent call last):
+  File "DATA_DIR/pa/code/analyze.py", line 244, in <module>
+    S["S2_time"] = cached("S2", tcurve)
+                   ~~~~~~^^^^^^^^^^^^^^
+  File "DATA_DIR/pa/code/analyze.py", line 25, in cached
+    v = fn(); pickle.dump(v, open(p + ".tmp", "wb")); os.replace(p + ".tmp", p); return v
+  File "DATA_DIR/pa/code/analyze.py", line 239, in tcurve
+    p, _ = cv(Xb, "LR"); out[f"HANDbin_tok{k}"] = float(per_sub(p).mean())
+           ~~^^^^^^^^^^
+  File "DATA_DIR/pa/code/analyze.py", line 101, in cv
+    else: hp = tune(clf, X[tr], yy[tr], g[tr])
+               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "DATA_DIR/pa/code/analyze.py", line 90, in tune
+    ps[te] = make(clf, hp).fit(X[tr], yy[tr]).predict_proba(X[te])[:, 1]
+             ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/pipeline.py", line 685, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py", line 1599, in fit
+    X, y = validate_data(
+           ~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<6 lines>...
+        not in ("liblinear", "newton-cd", "sag", "saga"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 3058, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1308, in check_X_y
+    X = check_array(
+        X,
+    ...<12 lines>...
+        input_name="X",
+    )
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1083, in check_array
+    _assert_all_finite(
+    ~~~~~~~~~~~~~~~~~~^
+        array,
+        ^^^^^^
+    ...<2 lines>...
+        allow_nan=ensure_all_finite == "allow-nan",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 133, in _assert_all_finite
+    _assert_all_finite_element_wise(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X,
+        ^^
+    ...<4 lines>...
+        input_name=input_name,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "DATA_DIR/ubenv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 182, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains NaN.
+LogisticRegression does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values

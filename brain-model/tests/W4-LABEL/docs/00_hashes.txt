@@ -1,0 +1,11 @@
+# SHA-256 at pre-registration (2026-12-17T02:11:21Z), before any EEG signal was read
+837b3e841b71068a4be8662a7832afe1585e6eb473f181c55433858965c2f743  docs/preregistration.md
+f7ef0556ecd7052255100c06a9c5538074f5e3f4ff99be9e7314ca697d914d1c  docs/01_premortem.md
+
+# SHA-256 of final outputs (2026-12-17T05:47:43Z); preregistration.md unchanged since pre-registration
+837b3e841b71068a4be8662a7832afe1585e6eb473f181c55433858965c2f743  docs/preregistration.md
+5fbeb108fe1d96e4c9bbf390f403b6f0c28eb3c4a698ca2cf000dd366eb27901  docs/results.md
+98b40c63c23c45f84dd553639f79b8d34eb403bc3440879b96e467295011f15e  docs/deviations.md
+6696b6f152f7a8ce9f1a1f6337a8c9ef5e3d1a9ccba37ce3d949f582fad3e273  verdict.md
+6b50f369142cac305dda5453c56df4aab55e981dcee9004af0594a6e7dc8cb1c  dinner_version.md
+65391799caa5f5a3bb83caa19a36468bad6688e43c550eab6482bc820160d829  results/summary.json

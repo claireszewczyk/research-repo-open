@@ -1,0 +1,26 @@
+{
+ "L8_BEO|delta=0.0": {
+  "n_pigeons": 4,
+  "powerA": 0.055,
+  "powerB": 0.115,
+  "mean_sd_delta_hat": 0.020803792935686544
+ },
+ "L8_BEO|delta=0.02": {
+  "n_pigeons": 4,
+  "powerA": 0.165,
+  "powerB": 0.395,
+  "mean_sd_delta_hat": 0.0205336547663258
+ },
+ "L8_BEO|delta=0.04": {
+  "n_pigeons": 4,
+  "powerA": 0.425,
+  "powerB": 0.785,
+  "mean_sd_delta_hat": 0.02033183757697282
+ },
+ "L8_BEO|delta=0.08": {
+  "n_pigeons": 4,
+  "powerA": 0.93,
+  "powerB": 0.99,
+  "mean_sd_delta_hat": 0.020385772122934735
+ }
+}

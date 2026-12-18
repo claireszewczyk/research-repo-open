@@ -1,0 +1,80 @@
+09:21:20 fit ('HANDz', 'BOAS') ('hgb', 31)
+09:21:20 fit ('HANDz', 'HMC') ('hgb', 15)
+09:22:45 fit ('HANDz', 'ZAN') ('hgb', 31)
+09:24:17 fit ('HANDz', 'SURREY') ('hgb', 31)
+09:28:29 fit ('UBM+HANDz', 'BOAS') ('hgb', 31)
+09:28:29 fit ('UBM+HANDz', 'HMC') ('hgb', 31)
+09:34:16 fit ('UBM+HANDz', 'ZAN') ('hgb', 15)
+09:36:00 fit ('UBM+HANDz', 'SURREY') ('hgb', 31)
+{
+ "Eb": {
+  "kA": 0.6064688287198232,
+  "kB": 0.6126085552931734,
+  "diff": -0.006139726573350157,
+  "ci95": [
+   -0.01386281558973411,
+   0.0013176842045957468
+  ],
+  "p_one_sided": 0.9090909090909091
+ }
+}
+09:36:42 fit ('HAND', 'BOAS', 0) ('hgb', 31)
+09:37:09 fit ('UBM+HAND', 'BOAS', 0) ('hgb', 31)
+09:37:09 fit ('HANDz', 'BOAS', 0) ('hgb', 31)
+09:37:47 fit ('UBM+HANDz', 'BOAS', 0) ('hgb', 31)
+09:37:47 fit ('HAND', 'BOAS', 1) ('hgb', 31)
+09:38:27 fit ('UBM+HAND', 'BOAS', 1) ('hgb', 31)
+09:38:27 fit ('HANDz', 'BOAS', 1) ('hgb', 31)
+09:38:43 fit ('UBM+HANDz', 'BOAS', 1) ('hgb', 31)
+09:38:52 fit ('HAND', 'BOAS', 2) ('hgb', 31)
+09:39:32 fit ('UBM+HAND', 'BOAS', 2) ('hgb', 31)
+09:39:32 fit ('HANDz', 'BOAS', 2) ('hgb', 31)
+09:39:48 fit ('UBM+HANDz', 'BOAS', 2) ('hgb', 31)
+09:40:27 fit ('HAND', 'HMC', 0) ('hgb', 15)
+09:42:28 fit ('UBM+HAND', 'HMC', 0) ('hgb', 31)
+09:42:28 fit ('HANDz', 'HMC', 0) ('hgb', 15)
+09:43:34 fit ('UBM+HANDz', 'HMC', 0) ('hgb', 31)
+09:43:42 fit ('HAND', 'HMC', 1) ('hgb', 15)
+09:46:20 fit ('UBM+HAND', 'HMC', 1) ('hgb', 31)
+09:46:20 fit ('HANDz', 'HMC', 1) ('hgb', 15)
+09:46:54 fit ('UBM+HANDz', 'HMC', 1) ('hgb', 31)
+09:47:29 fit ('HAND', 'HMC', 2) ('hgb', 15)
+09:49:21 fit ('UBM+HAND', 'HMC', 2) ('hgb', 31)
+09:49:21 fit ('HANDz', 'HMC', 2) ('hgb', 15)
+09:50:30 fit ('UBM+HANDz', 'HMC', 2) ('hgb', 31)
+09:50:30 fit ('HAND', 'ZAN', 0) ('hgb', 31)
+09:50:34 fit ('UBM+HAND', 'ZAN', 0) ('hgb', 15)
+09:50:48 fit ('HANDz', 'ZAN', 0) ('hgb', 31)
+09:51:15 fit ('UBM+HANDz', 'ZAN', 0) ('hgb', 15)
+09:51:15 fit ('HAND', 'ZAN', 1) ('hgb', 31)
+09:51:52 fit ('UBM+HAND', 'ZAN', 1) ('hgb', 15)
+09:51:52 fit ('HANDz', 'ZAN', 1) ('hgb', 31)
+09:52:09 fit ('UBM+HANDz', 'ZAN', 1) ('hgb', 15)
+09:52:15 fit ('HAND', 'ZAN', 2) ('hgb', 31)
+09:52:55 fit ('UBM+HAND', 'ZAN', 2) ('hgb', 15)
+09:52:55 fit ('HANDz', 'ZAN', 2) ('hgb', 31)
+09:53:21 fit ('UBM+HANDz', 'ZAN', 2) ('hgb', 15)
+09:53:21 fit ('HAND', 'SURREY', 0) ('hgb', 31)
+09:53:36 fit ('UBM+HAND', 'SURREY', 0) ('hgb', 31)
+09:53:36 fit ('HANDz', 'SURREY', 0) ('hgb', 31)
+09:53:50 fit ('UBM+HANDz', 'SURREY', 0) ('hgb', 31)
+09:53:50 fit ('HAND', 'SURREY', 1) ('hgb', 31)
+09:54:18 fit ('UBM+HAND', 'SURREY', 1) ('hgb', 31)
+09:54:18 fit ('HANDz', 'SURREY', 1) ('hgb', 31)
+09:54:26 fit ('UBM+HANDz', 'SURREY', 1) ('hgb', 31)
+09:54:32 fit ('HAND', 'SURREY', 2) ('hgb', 31)
+09:54:53 fit ('UBM+HAND', 'SURREY', 2) ('hgb', 31)
+09:54:53 fit ('HANDz', 'SURREY', 2) ('hgb', 31)
+09:55:02 fit ('UBM+HANDz', 'SURREY', 2) ('hgb', 31)
+{
+ "Eb": {
+  "kA": 0.6064688287198232,
+  "kB": 0.6126085552931734,
+  "diff": -0.006139726573350157,
+  "ci95": [
+   -0.01386281558973411,
+   0.0013176842045957468
+  ],
+  "p_one_sided": 0.9090909090909091
+ }
+}

@@ -1,0 +1,68 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+ "verdict": {
+  "verdict": "NULL",
+  "H1_significant": false,
+  "kills_fired": [
+   "K3_one_lab"
+  ],
+  "labs_positive": [
+   "BOAS",
+   "HMC"
+  ]
+ },
+ "primary": {
+  "H1_FT+GBM_vs_GBM": {
+   "est": 0.006837122937798589,
+   "ci95_hksj": [
+    -0.015362820571876133,
+    0.029037066447473312
+   ],
+   "p_one_sided": 0.19965065883820832,
+   "p_holm": 0.19965065883820832,
+   "per_lab": {
+    "BOAS": 0.010348483553965374,
+    "HMC": 0.02500000000000006,
+    "ZAN": -0.003329726313542928,
+    "SURREY": -0.005277777777777752
+   }
+  },
+  "H2_FT_vs_PERM-FT": {
+   "est": 0.1200658208500262,
+   "ci95_hksj": [
+    0.061142688116587365,
+    0.17898895358346506
+   ],
+   "p_one_sided": 0.003721973658988187,
+   "p_holm": 0.01116592097696456,
+   "per_lab": {
+    "BOAS": 0.16925954931782028,
+    "HMC": 0.08923611111111103,
+    "ZAN": 0.09271916372551688,
+    "SURREY": 0.1280555555555555
+   }
+  },
+  "H3_FT_vs_CNN": {
+   "est": 0.05289196127157685,
+   "ci95_hksj": [
+    0.009287225596126186,
+    0.09649669694702752
+   ],
+   "p_one_sided": 0.015363713295162729,
+   "p_holm": 0.030727426590325457,
+   "per_lab": {
+    "BOAS": 0.07307725414332095,
+    "HMC": 0.015624999999999981,
+    "ZAN": 0.04446501621093498,
+    "SURREY": 0.07499999999999997
+   }
+  }
+ },
+ "kills": {
+  "K1_PERM": false,
+  "K2_CNN": false,
+  "K3_one_lab": true,
+  "K4_HMC128": false,
+  "K5_seeds": false
+ }
+}

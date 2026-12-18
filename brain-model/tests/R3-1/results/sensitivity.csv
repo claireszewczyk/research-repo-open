@@ -1,0 +1,9 @@
+arm,analysis,pooled_auc
+ubm,boat_excluded,0.6541666666666667
+hand,boat_excluded,0.6416666666666667
+perm,boat_excluded,0.6916666666666667
+routeA,boat_excluded,0.5166666666666666
+ubm,date_residualised,0.5208333333333333
+hand,date_residualised,0.5583333333333333
+perm,date_residualised,0.5541666666666667
+routeA,date_residualised,0.5208333333333333

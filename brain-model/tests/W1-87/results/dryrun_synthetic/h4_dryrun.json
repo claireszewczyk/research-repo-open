@@ -1,0 +1,31 @@
+{
+  "ubm": {
+    "n": 8,
+    "median_paired_diff": 0.6552534103393555,
+    "wilcoxon_p_one_sided": 0.00390625,
+    "drug_mean": 0.6593807935714722,
+    "placebo_mean": 4.667194843932521e-06
+  },
+  "perm": {
+    "n": 8,
+    "median_paired_diff": 0.8570458292961121,
+    "wilcoxon_p_one_sided": 0.00390625,
+    "drug_mean": 0.8147925138473511,
+    "placebo_mean": 0.0005939463735558093
+  },
+  "hand": {
+    "n": 8,
+    "median_paired_diff": 0.44185757637023926,
+    "wilcoxon_p_one_sided": 0.00390625,
+    "drug_mean": 0.4235818088054657,
+    "placebo_mean": 0.0007118770154193044
+  },
+  "alpha": {
+    "n": 8,
+    "median_paired_diff": 0.22432944178581238,
+    "wilcoxon_p_one_sided": 0.00390625,
+    "drug_mean": 0.21058905124664307,
+    "placebo_mean": 0.0007230315823107958
+  },
+  "note": "Thresholds (pre-registered): UBM p<0.05, median diff>=0.05, also in alpha-matched windows, and UBM diff > ALPHA diff."
+}

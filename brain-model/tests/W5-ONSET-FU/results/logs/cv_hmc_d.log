@@ -1,0 +1,6 @@
+hmc stage5_handz 215s
+hmc stage5_base+handz 2806s
+hmc eog 27s
+hmc emg 4s
+hmc eog+emg 37s
+hmc alphaonly 20s

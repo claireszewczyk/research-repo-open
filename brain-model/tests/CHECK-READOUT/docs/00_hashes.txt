@@ -1,0 +1,1 @@
+preregistration.md  sha256 475434b42c976a30b46f9c1f1aa5c5e6dfaa1b2afa40ebaec83b00d35ee3d458  written 2026-12-16T16:19:45Z (before any rebuilt data was embedded)

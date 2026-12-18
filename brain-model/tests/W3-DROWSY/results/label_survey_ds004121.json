@@ -1,0 +1,362 @@
+{
+ "sub-01_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 240,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-01_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 256,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.7
+ },
+ "sub-01_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 231,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-02_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 229,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-02_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 219,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 31.2
+ },
+ "sub-02_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 237,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-03_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 206,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-03_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 204,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-03_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 213,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-04_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 220,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-04_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 232,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-04_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 228,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.7
+ },
+ "sub-05_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 265,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-05_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 244,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 29.7
+ },
+ "sub-05_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 258,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-06_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 245,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-06_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 224,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-06_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 208,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.8
+ },
+ "sub-07_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 270,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 31.0
+ },
+ "sub-07_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 240,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-07_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 246,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-08_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 295,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 31.0
+ },
+ "sub-08_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 172,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 19.0
+ },
+ "sub-09_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 186,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-09_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 255,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-09_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 231,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-10_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 37,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 52.7
+ },
+ "sub-11_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 216,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.4
+ },
+ "sub-11_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 258,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-11_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 276,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-12_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 257,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-12_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 249,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-12_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 279,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-13_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 252,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-13_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 222,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 31.8
+ },
+ "sub-13_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 188,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 31.6
+ },
+ "sub-14_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 251,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.9
+ },
+ "sub-14_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 230,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-14_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 217,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-15_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 0,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.8
+ },
+ "sub-15_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 246,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-15_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 266,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 34.0
+ },
+ "sub-16_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 245,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-16_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 222,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-16_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 219,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-17_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 192,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-17_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 216,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-17_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 206,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-18_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 183,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.7
+ },
+ "sub-18_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 150,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-18_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 161,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-19_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 245,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-19_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 300,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-19_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 222,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-20_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 228,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ },
+ "sub-20_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 206,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-20_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 219,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-21_ses-01_task-DriveWithTaskAudio_run-1_events.tsv": {
+  "n_dep": 297,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-21_ses-01_task-DriveWithTaskAudio_run-2_events.tsv": {
+  "n_dep": 280,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.6
+ },
+ "sub-21_ses-01_task-DriveWithTaskAudio_run-3_events.tsv": {
+  "n_dep": 254,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 30.5
+ }
+}

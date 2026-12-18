@@ -1,0 +1,29 @@
+human windows 4276 move 2476 subjects 18
+macaque windows 4173 excluded for interp>1% 693 units 29
+primary macaque windows 2424 move 1063 rest 1361
+UBM       C=0.01   human LOSO 0.589 (mean subj 0.620) | macaque primary AUC 0.587
+PERM0     C=0.1    human LOSO 0.530 (mean subj 0.533) | macaque primary AUC 0.615
+PERM1     C=0.001  human LOSO 0.516 (mean subj 0.523) | macaque primary AUC 0.509
+PERM2     C=0.001  human LOSO 0.540 (mean subj 0.548) | macaque primary AUC 0.579
+HAND      C=0.001  human LOSO 0.640 (mean subj 0.665) | macaque primary AUC 0.813
+BETA      C=0.001  human LOSO 0.517 (mean subj 0.545) | macaque primary AUC 0.920
+HG        C=0.001  human LOSO 0.634 (mean subj 0.679) | macaque primary AUC 0.811
+UBM+HAND  C=0.001  human LOSO 0.630 (mean subj 0.662) | macaque primary AUC 0.764
+T1 {'auc': 0.5872957394644385, 'null_mean': 0.46973964622604014, 'null_p95': 0.764056262929905, 'p': 0.30845771144278605, 'nnull': 200, 'p_holm': 1.0, 'pass': False}
+T2 {'vs': 'PERM0', 'diff': -0.02779899401621433, 'ci95': [np.float64(-0.11380182782085281), np.float64(0.06284805606120286)], 'p': 0.7255, 'p_holm': 1.0, 'pass': False}
+T3 {'diff': -0.225503078293795, 'ci95': [np.float64(-0.3059927294636424), np.float64(-0.14699603602363812)], 'p': 1.0, 'p_holm': 1.0, 'pass': False}
+T4 {'diff': -0.048927141862791124, 'ci95': [np.float64(-0.07983502720410014), np.float64(-0.017319393949616714)], 'p': 0.999, 'p_holm': 1.0, 'pass': False}
+trained on OHSU {'UBM': 0.41, 'PERM0': 0.583, 'HAND': 0.478, 'UBM+HAND': 0.439, 'BETA': 0.92, 'HG': 0.811}
+trained on WSU {'UBM': 0.607, 'PERM0': 0.567, 'HAND': 0.837, 'UBM+HAND': 0.579, 'BETA': 0.92, 'HG': 0.811}
+K1_within_run {'UBM': 0.4, 'PERM0': 0.566, 'PERM1': 0.443, 'PERM2': 0.451, 'HAND': 0.086, 'BETA': 0.612, 'HG': 0.092, 'UBM+HAND': 0.105, 'n_move': 1063, 'n_iti': 1056}
+K2a_emg_gate {'UBM': 0.575, 'PERM0': 0.636, 'PERM1': 0.52, 'PERM2': 0.587, 'HAND': 0.839, 'BETA': 0.94, 'HG': 0.822, 'UBM+HAND': 0.767, 'n_move': 668, 'n_rest': 1162}
+K2b_emg_matched {'UBM': 0.513, 'PERM0': 0.599, 'PERM1': 0.521, 'PERM2': 0.568, 'HAND': 0.744, 'BETA': 0.885, 'HG': 0.719, 'UBM+HAND': 0.678, 'n_pairs': 335}
+emg_alone_primary_auc 0.7123303862538128
+K3_frac_units_gt_0.5 {'UBM': 0.667, 'PERM0': 0.741, 'HAND': 1.0}
+K3_spearman_day_vs_auc_UBM -0.2045489262115766
+K3_rest_recorded_before_task_frac 0.9310344827586207
+K3_ext01_flat_all_units True
+K5_remaps {'ubm_median': 0.658, 'ubm_p95': 0.722, 'frac_ubm_gt_hand': 0.0, 'M0_ubm': 0.587}
+K7_mean_score_by_movetype {'UBM': {'reaching': 0.12018982353356505, 'pressing': 0.11016211308986407}, 'PERM0': {'reaching': 0.2263807051611908, 'pressing': 0.2648701197526781}, 'HAND': {'reaching': -0.21767219951550076, 'pressing': -0.1260471299375564}}
+K7_lodo_reach_vs_press {'UBM': 0.84, 'PERM0': 0.659, 'HAND': 0.807}
+VERDICT (rule): {'verdict': 'NULL', 'S1': False, 'T1': False, 'T2': False, 'T3': False, 'T4': False, 'replicated': False, 'K1_ok': False, 'K2_ok': False, 'K5_ok': True, 'beats_BETA_and_HG': False}

@@ -1,0 +1,1 @@
+7f0f9b1ea620d4def67ec84bf7386a214f78f6a2ad9d48ffefdf8a3a4c9cdd58  docs/04_preregistration.md  (hashed 2026-12-16T03:30:00Z, before any EEG data download)

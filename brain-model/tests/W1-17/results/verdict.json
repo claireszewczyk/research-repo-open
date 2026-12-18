@@ -1,0 +1,12 @@
+{
+ "verdict_by_prereg_rule": "NULL",
+ "tests_pass": {
+  "P1": false,
+  "P2": false,
+  "P3": false,
+  "P4": false,
+  "P5": false,
+  "P6": true
+ },
+ "K2_UBM_killed": false
+}

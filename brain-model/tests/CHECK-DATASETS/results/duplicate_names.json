@@ -1,0 +1,151 @@
+{
+ "somatosensory evoked potentials in the human spinal cord to mixed nerve stimulation": [
+  [
+   "ds003873",
+   39,
+   715.07
+  ],
+  [
+   "ds004388",
+   40,
+   732.86
+  ]
+ ],
+ "eeg: rl task (3-armed bandit) with alcohol cues in hazardous drinkers and ctls": [
+  [
+   "ds004595",
+   53,
+   8.32
+  ],
+  [
+   "ds005907",
+   53,
+   6.06
+  ]
+ ],
+ "auditory naming": [
+  [
+   "ds005545",
+   106,
+   42.9
+  ],
+  [
+   "ds006234",
+   119,
+   47.16
+  ]
+ ],
+ "perceiveimagine": [
+  [
+   "ds005672",
+   3,
+   4.55
+  ],
+  [
+   "ds005697",
+   51,
+   71.46
+  ]
+ ],
+ "eegeyenet dataset": [
+  [
+   "ds005872",
+   1,
+   0.04
+  ],
+  [
+   "ds007338",
+   1,
+   0.04
+  ]
+ ],
+ "tacs for patients with post-stroke anomia": [
+  [
+   "ds007314",
+   2,
+   1.17
+  ],
+  [
+   "ds007315",
+   2,
+   1.17
+  ]
+ ],
+ "crossmodal study": [
+  [
+   "ds007648",
+   22,
+   7.54
+  ],
+  [
+   "ds007663",
+   27,
+   105.4
+  ]
+ ],
+ "grupos pre and post bids": [
+  [
+   "ds007666",
+   55,
+   0.65
+  ],
+  [
+   "ds007667",
+   55,
+   0.65
+  ]
+ ],
+ "a covid-19 survivors and close contacts eeg dataset": [
+  [
+   "ds007823",
+   173,
+   1.18
+  ],
+  [
+   "ds008082",
+   173,
+   1.18
+  ],
+  [
+   "ds009198",
+   173,
+   1.18
+  ]
+ ],
+ "auditory streaming and interoception": [
+  [
+   "ds007895",
+   22,
+   7.77
+  ],
+  [
+   "ds007949",
+   22,
+   7.77
+  ]
+ ],
+ "eeg and hedonic responses to sonic-seasoning soundscapes": [
+  [
+   "ds008867",
+   30,
+   0.05
+  ],
+  [
+   "ds009033",
+   30,
+   0.05
+  ]
+ ],
+ "eco/soc": [
+  [
+   "ds009167",
+   119,
+   31.2
+  ],
+  [
+   "ds009169",
+   119,
+   31.2
+  ]
+ ]
+}

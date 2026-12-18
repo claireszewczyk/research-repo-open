@@ -1,0 +1,113 @@
+{
+ "id": "ds005342",
+ "started": "2026-12-16T17:13:23Z",
+ "n_candidate_data_files": 32,
+ "picked": [
+  {
+   "key": "ds005342/sub-004/eeg/sub-004_task-sitstand_eeg.set",
+   "payload_bytes": 67935168
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds005342/sub-004/eeg/sub-004_task-sitstand_eeg.set",
+   "listing": 67935168,
+   "head": 67935168,
+   "downloaded": 67935168,
+   "match": true
+  },
+  {
+   "key": "ds005342/sub-004/eeg/sub-004_task-sitstand_events.tsv",
+   "listing": 30781,
+   "head": 30781,
+   "downloaded": 30781,
+   "match": true
+  },
+  {
+   "key": "ds005342/sub-004/eeg/sub-004_task-sitstand_channels.tsv",
+   "listing": 194,
+   "head": 194,
+   "downloaded": 194,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set (data inside)",
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 17/17 (exact name match: 17)",
+   "n_channels": 17,
+   "n_data_channels": 17,
+   "sfreq": 250.0,
+   "duration_s": 3702.8,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "F3",
+    "Fz",
+    "F4",
+    "FC5",
+    "FC1",
+    "FC2",
+    "FC6",
+    "C3"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "value"
+  ],
+  "n_rows": 1260,
+  "label_column": "value",
+  "value_counts": {
+   "201": 240,
+   "202": 240,
+   "203": 240,
+   "200": 240,
+   "1": 60,
+   "2": 60,
+   "4": 60,
+   "3": 60,
+   "102": 15,
+   "101": 15,
+   "104": 15,
+   "103": 15
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 0
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 26.3
+}

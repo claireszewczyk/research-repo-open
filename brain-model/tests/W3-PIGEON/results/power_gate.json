@@ -1,0 +1,113 @@
+{
+ "L12_BEO|delta=0.0": {
+  "n_pigeons": 4,
+  "powerA": 0.035,
+  "powerB": 0.055,
+  "mean_sd_delta_hat": 0.026104173991313467
+ },
+ "L12_BEO|delta=0.02": {
+  "n_pigeons": 4,
+  "powerA": 0.12,
+  "powerB": 0.27,
+  "mean_sd_delta_hat": 0.03016147674148581
+ },
+ "L12_BEO|delta=0.04": {
+  "n_pigeons": 4,
+  "powerA": 0.325,
+  "powerB": 0.615,
+  "mean_sd_delta_hat": 0.028081108314029015
+ },
+ "L12_BEO|delta=0.08": {
+  "n_pigeons": 4,
+  "powerA": 0.725,
+  "powerB": 0.97,
+  "mean_sd_delta_hat": 0.029716602031707083
+ },
+ "L8_BEO|delta=0.0": {
+  "n_pigeons": 4,
+  "powerA": 0.055,
+  "powerB": 0.115,
+  "mean_sd_delta_hat": 0.020803792935686544
+ },
+ "L8_BEO|delta=0.02": {
+  "n_pigeons": 4,
+  "powerA": 0.165,
+  "powerB": 0.395,
+  "mean_sd_delta_hat": 0.0205336547663258
+ },
+ "L8_BEO|delta=0.04": {
+  "n_pigeons": 4,
+  "powerA": 0.425,
+  "powerB": 0.785,
+  "mean_sd_delta_hat": 0.02033183757697282
+ },
+ "L8_BEO|delta=0.08": {
+  "n_pigeons": 4,
+  "powerA": 0.93,
+  "powerB": 0.99,
+  "mean_sd_delta_hat": 0.020385772122934735
+ },
+ "L12_BEO+LEO+REO|delta=0.0": {
+  "n_pigeons": 8,
+  "powerA": 0.045,
+  "powerB": 0.06,
+  "mean_sd_delta_hat": 0.02054089834674481
+ },
+ "L12_BEO+LEO+REO|delta=0.02": {
+  "n_pigeons": 8,
+  "powerA": 0.28,
+  "powerB": 0.425,
+  "mean_sd_delta_hat": 0.020790576869629776
+ },
+ "L12_BEO+LEO+REO|delta=0.04": {
+  "n_pigeons": 8,
+  "powerA": 0.65,
+  "powerB": 0.83,
+  "mean_sd_delta_hat": 0.02053875639246827
+ },
+ "L12_BEO+LEO+REO|delta=0.08": {
+  "n_pigeons": 8,
+  "powerA": 0.995,
+  "powerB": 1.0,
+  "mean_sd_delta_hat": 0.01956841097083686
+ },
+ "L8_BEO+LEO+REO|delta=0.0": {
+  "n_pigeons": 9,
+  "powerA": 0.05,
+  "powerB": 0.095,
+  "mean_sd_delta_hat": 0.01386078867053783
+ },
+ "L8_BEO+LEO+REO|delta=0.02": {
+  "n_pigeons": 9,
+  "powerA": 0.5,
+  "powerB": 0.695,
+  "mean_sd_delta_hat": 0.014109429550076762
+ },
+ "L8_BEO+LEO+REO|delta=0.04": {
+  "n_pigeons": 9,
+  "powerA": 0.865,
+  "powerB": 0.97,
+  "mean_sd_delta_hat": 0.013008466616290203
+ },
+ "L8_BEO+LEO+REO|delta=0.08": {
+  "n_pigeons": 9,
+  "powerA": 1.0,
+  "powerB": 1.0,
+  "mean_sd_delta_hat": 0.012807763384509225
+ },
+ "L8_BEO+LEO+REO|delta=0.02|optimistic_icc0_tau0": {
+  "n_pigeons": 9,
+  "powerA": 0.685,
+  "powerB": 0.87,
+  "mean_sd_delta_hat": 0.008439919990398259
+ },
+ "GATE": {
+  "primary": {
+   "n_pigeons": 4,
+   "powerA": 0.12,
+   "powerB": 0.27,
+   "mean_sd_delta_hat": 0.03016147674148581
+  },
+  "blocked": true
+ }
+}

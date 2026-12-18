@@ -1,0 +1,14 @@
+hmc eog 10s
+hmc emg 1s
+hmc eog+emg 11s
+hmc alphaonly 7s
+hmc time 1s
+hmc handz+time 14s
+hmc base+handz+time 131s
+hmc hand+base 159s
+hmc attn_base 387s
+hmc attn_perm 397s
+hmc attn_base+handz 383s
+hmc attn_perm+handz 409s
+hmc stage5_handz 49s
+hmc stage5_base+handz 754s

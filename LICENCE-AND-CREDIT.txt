@@ -1,0 +1,10 @@
+Licence and credit
+
+Text, tables and figures: CC BY 4.0, Claire Szewczyk, 2026. https://claireszewczyk.com/open-research/
+Code: MIT.
+Source datasets are not included. Each keeps its own licence, listed per test in the registry. Please cite the original datasets.
+The Universal Brain Model weights belong to Meta (CC BY-NC 4.0) and are not included. Cite Banville et al. 2026. Results that depend on them are non-commercial research.
+
+Non-commercial research on public, de-identified data. Not peer reviewed. No medical, diagnostic or safety claims.
+An AI assistant (Claude, by Anthropic) wrote and ran the code and drafted the write-ups under Claire Szewczyk's direction.
+Some large per-window outputs and internal notes were left out. File paths were replaced with DATA_DIR. Locked plans are unchanged, so their SHA-256 fingerprints still match.

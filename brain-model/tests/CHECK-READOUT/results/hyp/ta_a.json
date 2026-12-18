@@ -1,0 +1,17 @@
+{
+ "arm": "ta",
+ "readout": "a",
+ "n_boas_windows": 17912,
+ "n_people": 48,
+ "n_subjects": 51,
+ "P1_true_vs_sham": {
+  "b": -0.15403573227304304,
+  "p_perm_one_sided": 0.9989001099890011,
+  "dz_adj": -0.45076802079635436
+ },
+ "P3_label_hyp_vs_control": {
+  "b": -0.03569494784216497,
+  "p_perm_one_sided": 0.7508249175082492,
+  "dz_adj": -0.08849846301107954
+ }
+}

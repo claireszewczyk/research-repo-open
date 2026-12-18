@@ -1,0 +1,6 @@
+# SHA-256, computed 2026-12-16T13:38:50Z before any primary data download
+f918fc9eac99f699cad34cde8a77d261989d56243cf347577dc44cddedf0a18b  docs/preregistration.md
+bbb307f912da182fe3d3e5a83ea079516f72e970aaa2dd6905eb3415397499d3  docs/premortem.md
+9061bef947bfdb560e07a40774a9ce89d86f1f2f4672132dd2efb56db0de3a39  docs/selected_shards.csv
+99893e2564c936c2281a62dccce10eb9d0c9ff0f248d5c4550f5a02c15575759  docs/common_cells.csv
+531b5a81cc0be650b5a6056932ea6e48691477edf849b4ca5012080666a02a35  code/select_shards.py

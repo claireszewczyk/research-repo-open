@@ -1,0 +1,290 @@
+{
+ "BOAS/sub-1": {
+  "integrity": [
+   {
+    "file": "sub-1_task-Sleep_acq-psg_eeg.edf",
+    "header_bytes": 3072,
+    "n_records": 27459,
+    "expected": 154652160,
+    "actual": 154652160,
+    "ok": true
+   }
+  ],
+  "fs": 256.0,
+  "hours": 7.63,
+  "eeg_rms_uV": {
+   "F4": 1062.8,
+   "C3": 148.2,
+   "C4": 421.1,
+   "O2": 1017.3
+  },
+  "eog_rms_uV": 212.0,
+  "n_unscored": 1,
+  "per_stage": {
+   "W": {
+    "n": 200,
+    "F4_rel_delta": -1.365,
+    "O2_rel_alpha": -0.818,
+    "EMG_logpow_10_35": 2.612,
+    "EOG_logpow_rem": 2.973,
+    "C4_spindle_n": 1.855,
+    "F4_sw_n": 0.81
+   },
+   "N1": {
+    "n": 57,
+    "F4_rel_delta": -1.075,
+    "O2_rel_alpha": -1.198,
+    "EMG_logpow_10_35": 2.402,
+    "EOG_logpow_rem": 1.882,
+    "C4_spindle_n": 0.86,
+    "F4_sw_n": 0.14
+   },
+   "N2": {
+    "n": 398,
+    "F4_rel_delta": -0.717,
+    "O2_rel_alpha": -2.436,
+    "EMG_logpow_10_35": 0.235,
+    "EOG_logpow_rem": 2.674,
+    "C4_spindle_n": 1.97,
+    "F4_sw_n": 1.166
+   },
+   "N3": {
+    "n": 172,
+    "F4_rel_delta": -0.543,
+    "O2_rel_alpha": -4.619,
+    "EMG_logpow_10_35": -1.397,
+    "EOG_logpow_rem": 4.133,
+    "C4_spindle_n": 0.308,
+    "F4_sw_n": 11.227
+   },
+   "REM": {
+    "n": 87,
+    "F4_rel_delta": -1.016,
+    "O2_rel_alpha": -1.513,
+    "EMG_logpow_10_35": -1.053,
+    "EOG_logpow_rem": 2.785,
+    "C4_spindle_n": 0.241,
+    "F4_sw_n": 0.023
+   }
+  },
+  "meta": {
+   "eog_kind": "bipolar",
+   "ref": "M1 (all)",
+   "sfreq": "256.0"
+  }
+ },
+ "ZAN/sub-02": {
+  "integrity": [
+   {
+    "file": "sub-02_task-sleep_acq-PSG_eeg.edf",
+    "header_bytes": 6656,
+    "n_records": 30990,
+    "expected": 428784296,
+    "actual": 428784296,
+    "ok": true
+   }
+  ],
+  "fs": 256.0,
+  "hours": 8.61,
+  "eeg_rms_uV": {
+   "F4": 21.7,
+   "C3": 25.4,
+   "C4": 20.8,
+   "O2": 19.4
+  },
+  "eog_rms_uV": 23.5,
+  "n_unscored": 0,
+  "per_stage": {
+   "W": {
+    "n": 39,
+    "F4_rel_delta": -1.949,
+    "O2_rel_alpha": -1.534,
+    "EMG_logpow_10_35": 2.016,
+    "EOG_logpow_rem": 3.573,
+    "C4_spindle_n": 1.128,
+    "F4_sw_n": 0.538
+   },
+   "N1": {
+    "n": 148,
+    "F4_rel_delta": -1.019,
+    "O2_rel_alpha": -2.412,
+    "EMG_logpow_10_35": 1.072,
+    "EOG_logpow_rem": 2.272,
+    "C4_spindle_n": 0.554,
+    "F4_sw_n": 0.149
+   },
+   "N2": {
+    "n": 570,
+    "F4_rel_delta": -0.711,
+    "O2_rel_alpha": -2.928,
+    "EMG_logpow_10_35": 0.753,
+    "EOG_logpow_rem": 2.929,
+    "C4_spindle_n": 1.293,
+    "F4_sw_n": 1.268
+   },
+   "N3": {
+    "n": 109,
+    "F4_rel_delta": -0.752,
+    "O2_rel_alpha": -4.589,
+    "EMG_logpow_10_35": 0.735,
+    "EOG_logpow_rem": 3.926,
+    "C4_spindle_n": 0.349,
+    "F4_sw_n": 6.991
+   },
+   "REM": {
+    "n": 167,
+    "F4_rel_delta": -1.104,
+    "O2_rel_alpha": -2.176,
+    "EMG_logpow_10_35": -0.11,
+    "EOG_logpow_rem": 2.89,
+    "C4_spindle_n": 0.126,
+    "F4_sw_n": 0.03
+   }
+  },
+  "meta": {
+   "eog_kind": "E1-E2",
+   "ref": "contralateral M",
+   "sfreq": "1024.0"
+  }
+ },
+ "SURREY/sub-001": {
+  "integrity": [
+   {
+    "file": "sub-001_ses-001_task-sleep_acq-PSG_eeg.fdt",
+    "expected": "661585920",
+    "actual": 661585920,
+    "ok": "True"
+   }
+  ],
+  "fs": 256.0,
+  "hours": 11.96,
+  "eeg_rms_uV": {
+   "F4": 57.9,
+   "C3": 68.9,
+   "C4": 56.6,
+   "O2": 59.0
+  },
+  "eog_rms_uV": 80.9,
+  "n_unscored": 1,
+  "per_stage": {
+   "W": {
+    "n": 681,
+    "F4_rel_delta": -1.01,
+    "O2_rel_alpha": -1.962,
+    "EMG_logpow_10_35": -2.787,
+    "EOG_logpow_rem": 4.832,
+    "C4_spindle_n": 1.295,
+    "F4_sw_n": 2.608
+   },
+   "N1": {
+    "n": 110,
+    "F4_rel_delta": -0.861,
+    "O2_rel_alpha": -2.316,
+    "EMG_logpow_10_35": -3.572,
+    "EOG_logpow_rem": 2.732,
+    "C4_spindle_n": 0.518,
+    "F4_sw_n": 0.536
+   },
+   "N2": {
+    "n": 402,
+    "F4_rel_delta": -0.971,
+    "O2_rel_alpha": -3.178,
+    "EMG_logpow_10_35": -3.868,
+    "EOG_logpow_rem": 2.712,
+    "C4_spindle_n": 1.488,
+    "F4_sw_n": 1.672
+   },
+   "N3": {
+    "n": 142,
+    "F4_rel_delta": -0.712,
+    "O2_rel_alpha": -3.672,
+    "EMG_logpow_10_35": -4.011,
+    "EOG_logpow_rem": 3.463,
+    "C4_spindle_n": 1.0,
+    "F4_sw_n": 5.507
+   },
+   "REM": {
+    "n": 99,
+    "F4_rel_delta": -1.12,
+    "O2_rel_alpha": -2.416,
+    "EMG_logpow_10_35": -3.917,
+    "EOG_logpow_rem": 3.206,
+    "C4_spindle_n": 0.202,
+    "F4_sw_n": 0.859
+   }
+  },
+  "meta": {
+   "eog_kind": "EOG1-EOG2 (A2/A1 refs)",
+   "ref": "contralateral A",
+   "sfreq": "256.0"
+  }
+ },
+ "HMC/SN001": {
+  "integrity": [],
+  "fs": 256.0,
+  "hours": 7.12,
+  "eeg_rms_uV": {
+   "F4": 39.9,
+   "C3": 48.3,
+   "C4": 39.3,
+   "O2": 30.2
+  },
+  "eog_rms_uV": 40.8,
+  "n_unscored": 1,
+  "per_stage": {
+   "W": {
+    "n": 151,
+    "F4_rel_delta": -1.162,
+    "O2_rel_alpha": -2.892,
+    "EMG_logpow_10_35": 1.587,
+    "EOG_logpow_rem": 4.508,
+    "C4_spindle_n": 0.563,
+    "F4_sw_n": 1.285
+   },
+   "N1": {
+    "n": 109,
+    "F4_rel_delta": -1.14,
+    "O2_rel_alpha": -2.66,
+    "EMG_logpow_10_35": 0.541,
+    "EOG_logpow_rem": 3.111,
+    "C4_spindle_n": 0.523,
+    "F4_sw_n": 0.688
+   },
+   "N2": {
+    "n": 430,
+    "F4_rel_delta": -0.875,
+    "O2_rel_alpha": -2.692,
+    "EMG_logpow_10_35": -0.139,
+    "EOG_logpow_rem": 2.29,
+    "C4_spindle_n": 1.363,
+    "F4_sw_n": 0.64
+   },
+   "N3": {
+    "n": 23,
+    "F4_rel_delta": -0.779,
+    "O2_rel_alpha": -2.887,
+    "EMG_logpow_10_35": -0.336,
+    "EOG_logpow_rem": 2.506,
+    "C4_spindle_n": 0.609,
+    "F4_sw_n": 0.913
+   },
+   "REM": {
+    "n": 141,
+    "F4_rel_delta": -1.015,
+    "O2_rel_alpha": -3.217,
+    "EMG_logpow_10_35": -0.507,
+    "EOG_logpow_rem": 3.709,
+    "C4_spindle_n": 0.078,
+    "F4_sw_n": 0.631
+   }
+  },
+  "meta": {
+   "eog_kind": "E1-E2",
+   "ref": "M1/M2",
+   "sfreq": "256.0",
+   "hmc_lp": "35",
+   "units": "['uV', 'uV', 'uV', 'uV', 'uV', 'uV', 'uV', 'uV']",
+   "prefilter": "['HP:0.2Hz LP:35.0Hz', 'HP:0.2Hz LP:35.0Hz', 'HP:0.2Hz LP:35.0Hz', 'HP:0.2Hz LP:35.0Hz', 'HP:1.0Hz LP:150.0Hz', 'HP:0.2Hz LP:35.0Hz', 'HP:0.2Hz LP:35.0Hz', 'HP:1.0Hz LP:150.0Hz']"
+  }
+ }
+}

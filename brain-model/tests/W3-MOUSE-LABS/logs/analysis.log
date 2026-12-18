@@ -1,0 +1,39 @@
+[     17s] resumed 30 feature sets; C known for 28
+[    123s] fingerprint {'HAND': 0.8611833820506964, 'UBM': 0.8071682889350804, 'PERM': 0.39706975472691625, 'HANDeeg': 0.8796944268885069}
+[    216s] null rep 0
+[    401s] null reps cached 10
+[    638s] null reps cached 20
+[    680s] null rep 20
+[    857s] null reps cached 30
+[   1073s] null reps cached 40
+[   1125s] null rep 40
+[   1319s] null reps cached 50
+[   1550s] null reps cached 60
+[   1594s] null rep 60
+[   1770s] null reps cached 70
+[   2004s] null reps cached 80
+[   2054s] null rep 80
+[   2237s] null reps cached 90
+[   2458s] null reps cached 100
+[   2501s] null rep 100
+[   2664s] null reps cached 110
+[   2895s] null reps cached 120
+[   2942s] null rep 120
+[   3115s] null reps cached 130
+[   3328s] null reps cached 140
+[   3371s] null rep 140
+[   3552s] null reps cached 150
+[   3771s] null reps cached 160
+[   3813s] null rep 160
+[   3986s] null reps cached 170
+[   4197s] null reps cached 180
+[   4239s] null rep 180
+[   4407s] null reps cached 190
+[   4616s] null reps cached 200
+[   4616s] null {'n': 200, 'observed_gain_subsample_protocol': 0.2507372721977178, 'null_mean': -0.007034424234824854, 'null_sd': 0.040197322537075225, 'null_max': 0.08386133273089587, 'p': 0.004975124378109453}
+[   4620s] rat HANDz {'mean_auc': 0.6396262906179696, 'C': 0.1}
+[   4669s] rat UBM+HANDz {'mean_auc': 0.664292752085506, 'C': 0.1}
+[   4687s] rat PERM+HANDz {'mean_auc': 0.6529354615353032, 'C': 0.01}
+[   4718s] rat UBM {'mean_auc': 0.6430620987730717, 'C': 0.1}
+[   4718s] done
+FINISH_DONE

@@ -1,0 +1,149 @@
+{
+ "id": "ds008081",
+ "started": "2026-12-16T17:23:05Z",
+ "n_candidate_data_files": 30,
+ "picked": [
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_eeg.vhdr",
+   "payload_bytes": 427680132
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_eeg.vhdr",
+   "listing": 1291,
+   "head": 1291,
+   "downloaded": 1291,
+   "match": true
+  },
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_eeg.vmrk",
+   "listing": 4424,
+   "head": 4424,
+   "downloaded": 4424,
+   "match": true
+  },
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_eeg.eeg",
+   "listing": 427680132,
+   "head": 427680132,
+   "downloaded": 427680132,
+   "match": true
+  },
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_events.tsv",
+   "listing": 6872,
+   "head": 6872,
+   "downloaded": 6872,
+   "match": true
+  },
+  {
+   "key": "ds008081/sub-01/eeg/sub-01_task-ssvep_channels.tsv",
+   "listing": 2125,
+   "head": 2125,
+   "downloaded": 2125,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "vhdr_datafile": "sub-01_task-ssvep_eeg.eeg",
+ "header": [
+  {
+   "kind": "vhdr",
+   "note": "no sample count in header; truncation shows up as events beyond the end",
+   "ok": null
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 33/33 (exact name match: 33)",
+   "n_channels": 33,
+   "n_data_channels": 33,
+   "sfreq": 2000.0,
+   "duration_s": 1620.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Cz",
+    "Fpz",
+    "Fz",
+    "FCz",
+    "CPz",
+    "Pz",
+    "Oz",
+    "T3"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample",
+   "block_id",
+   "trial_id",
+   "frequency",
+   "transparency",
+   "color",
+   "bg_image_id"
+  ],
+  "n_rows": 122,
+  "label_column": "frequency",
+  "value_counts": {
+   "n/a": 62,
+   "10": 20,
+   "15": 20,
+   "12": 20
+  },
+  "other_markers": {
+   "n/a": 62
+  },
+  "onset_outside_recording": 0,
+  "n_epochs": 60
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "10",
+   "12"
+  ],
+  "n": [
+   20,
+   20
+  ],
+  "bal_acc": 0.475,
+  "ci95": [
+   0.321,
+   0.632
+  ],
+  "null_mean": 0.482,
+  "null_95": 0.65,
+  "p_perm": 0.5672
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 117.7
+}

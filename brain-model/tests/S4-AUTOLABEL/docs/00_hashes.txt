@@ -1,0 +1,7 @@
+# S4 hashes, written 2026-12-18 04:02:39 UTC, before any kappa/prediction/neighbour list on real data
+b6ae4c1206c4ef3fb583fc42ff44cd4a7c4fb0e5ad1f49c39c21cb736987bdf5  docs/preregistration.md
+c0038fc836da1e07e11461251a6c803572139b589002e47604387a16b300292b  docs/premortem.md
+38d19e9fc9e5e7eceb9d107b09dc4a471a38dc242ea812be8c39ac24191f466b  code/analyze.py
+300380997e9d286a20739a50dc2a197c55ae5b650aa71d0978da1bd76b12d6cb  code/s4lib.py
+883b472b2b8a257025ecad53a418e280eaf02f392e6710978e48a894a7eabde8  code/build.py
+802cad0ae95aadd21adf0d9b0d2937723519f9ee50b05c5ed322a11e063223c8  code/make_lists.py

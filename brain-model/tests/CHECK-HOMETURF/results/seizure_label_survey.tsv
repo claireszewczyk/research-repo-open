@@ -1,0 +1,324 @@
+unit	run	task	onset	offset
+sub-HUP060	sub-HUP060_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	317.998
+sub-HUP060	sub-HUP060_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	259.998
+sub-HUP060	sub-HUP060_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	553.99609375
+sub-HUP060	sub-HUP060_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP060	sub-HUP060_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP064	sub-HUP064_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	217.998046875
+sub-HUP064	sub-HUP064_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP065	sub-HUP065_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	198.998046875
+sub-HUP065	sub-HUP065_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	213.998046875
+sub-HUP065	sub-HUP065_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	209.998046875
+sub-HUP065	sub-HUP065_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP065	sub-HUP065_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP070	sub-HUP070_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	132.998046875
+sub-HUP070	sub-HUP070_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	128.998046875
+sub-HUP070	sub-HUP070_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	128.998046875
+sub-HUP070	sub-HUP070_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	124.998046875
+sub-HUP070	sub-HUP070_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	126.998046875
+sub-HUP070	sub-HUP070_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP070	sub-HUP070_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP074	sub-HUP074_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	213.998046875
+sub-HUP074	sub-HUP074_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	195.998046875
+sub-HUP074	sub-HUP074_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	178.998046875
+sub-HUP074	sub-HUP074_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	171.998046875
+sub-HUP074	sub-HUP074_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	216.998046875
+sub-HUP074	sub-HUP074_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP074	sub-HUP074_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP075	sub-HUP075_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	787.998046875
+sub-HUP075	sub-HUP075_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP075	sub-HUP075_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP080	sub-HUP080_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	183.998046875
+sub-HUP080	sub-HUP080_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	182.998046875
+sub-HUP080	sub-HUP080_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	192.998046875
+sub-HUP080	sub-HUP080_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	182.998046875
+sub-HUP080	sub-HUP080_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP080	sub-HUP080_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP082	sub-HUP082_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	757.998046875
+sub-HUP082	sub-HUP082_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	1247.998046875
+sub-HUP082	sub-HUP082_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	671.998046875
+sub-HUP082	sub-HUP082_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	191.998046875
+sub-HUP082	sub-HUP082_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	668.998046875
+sub-HUP082	sub-HUP082_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP082	sub-HUP082_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP086	sub-HUP086_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	190.998046875
+sub-HUP086	sub-HUP086_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	199.998046875
+sub-HUP086	sub-HUP086_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP086	sub-HUP086_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP087	sub-HUP087_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	153.998046875
+sub-HUP087	sub-HUP087_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	435.99609375
+sub-HUP087	sub-HUP087_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP087	sub-HUP087_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP088	sub-HUP088_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	337.998046875
+sub-HUP088	sub-HUP088_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	607.99609375
+sub-HUP088	sub-HUP088_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	1027.99609375
+sub-HUP088	sub-HUP088_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP088	sub-HUP088_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP089	sub-HUP089_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	228.998046875
+sub-HUP089	sub-HUP089_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	182.998046875
+sub-HUP089	sub-HUP089_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	211.998046875
+sub-HUP089	sub-HUP089_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	195.998046875
+sub-HUP089	sub-HUP089_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP089	sub-HUP089_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP094	sub-HUP094_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	187.998
+sub-HUP094	sub-HUP094_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	179.998
+sub-HUP094	sub-HUP094_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	230.998
+sub-HUP094	sub-HUP094_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP094	sub-HUP094_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP097	sub-HUP097_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	519.998
+sub-HUP097	sub-HUP097_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	614.998
+sub-HUP097	sub-HUP097_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	574.998
+sub-HUP097	sub-HUP097_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	623.998
+sub-HUP097	sub-HUP097_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	593.998
+sub-HUP097	sub-HUP097_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP097	sub-HUP097_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP105	sub-HUP105_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	169.998
+sub-HUP105	sub-HUP105_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	193.998
+sub-HUP105	sub-HUP105_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP105	sub-HUP105_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP106	sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	217.998
+sub-HUP106	sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	198.998
+sub-HUP106	sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	223.998
+sub-HUP106	sub-HUP106_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP106	sub-HUP106_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP107	sub-HUP107_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	335.998
+sub-HUP107	sub-HUP107_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	198.998
+sub-HUP107	sub-HUP107_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	280.998
+sub-HUP107	sub-HUP107_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	457.99609375
+sub-HUP107	sub-HUP107_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	175.998
+sub-HUP107	sub-HUP107_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP107	sub-HUP107_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP111	sub-HUP111_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	376.998
+sub-HUP111	sub-HUP111_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	180.998
+sub-HUP111	sub-HUP111_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	199.998
+sub-HUP111	sub-HUP111_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	180.998
+sub-HUP111	sub-HUP111_ses-presurgery_task-ictal_acq-ecog_run-05	ictal	120.0	180.998
+sub-HUP111	sub-HUP111_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP111	sub-HUP111_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP112	sub-HUP112_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	319.99609375
+sub-HUP112	sub-HUP112_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	133.998
+sub-HUP112	sub-HUP112_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	325.99609375
+sub-HUP112	sub-HUP112_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	345.99609375
+sub-HUP112	sub-HUP112_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	144.998
+sub-HUP112	sub-HUP112_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP112	sub-HUP112_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP114	sub-HUP114_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	402.99609375
+sub-HUP114	sub-HUP114_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	169.998
+sub-HUP114	sub-HUP114_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	393.99609375
+sub-HUP114	sub-HUP114_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	191.998
+sub-HUP114	sub-HUP114_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP114	sub-HUP114_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP116	sub-HUP116_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	261.998
+sub-HUP116	sub-HUP116_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	281.998
+sub-HUP116	sub-HUP116_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	578.998
+sub-HUP116	sub-HUP116_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP116	sub-HUP116_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP117	sub-HUP117_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	255.998
+sub-HUP117	sub-HUP117_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	421.99609375
+sub-HUP117	sub-HUP117_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	153.998
+sub-HUP117	sub-HUP117_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP117	sub-HUP117_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP123	sub-HUP123_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	187.998
+sub-HUP123	sub-HUP123_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	187.998
+sub-HUP123	sub-HUP123_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	260.998
+sub-HUP123	sub-HUP123_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	265.998
+sub-HUP123	sub-HUP123_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP123	sub-HUP123_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP126	sub-HUP126_ses-presurgery_task-ictal_acq-ecog_run-01	ictal	120.0	143.9990234375
+sub-HUP126	sub-HUP126_ses-presurgery_task-ictal_acq-ecog_run-02	ictal	120.0	148.9990234375
+sub-HUP126	sub-HUP126_ses-presurgery_task-ictal_acq-ecog_run-03	ictal	120.0	147.9990234375
+sub-HUP126	sub-HUP126_ses-presurgery_task-ictal_acq-ecog_run-04	ictal	120.0	157.9990234375
+sub-HUP126	sub-HUP126_ses-presurgery_task-interictal_acq-ecog_run-01	interictal		
+sub-HUP126	sub-HUP126_ses-presurgery_task-interictal_acq-ecog_run-02	interictal		
+sub-HUP130	sub-HUP130_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	180.9990234375
+sub-HUP130	sub-HUP130_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	142.9990234375
+sub-HUP130	sub-HUP130_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	779.99609375
+sub-HUP130	sub-HUP130_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	779.99609375
+sub-HUP130	sub-HUP130_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	192.9990234375
+sub-HUP130	sub-HUP130_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP130	sub-HUP130_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP132	sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	759.99609375
+sub-HUP132	sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	80708.99609375
+sub-HUP132	sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	779.99609375
+sub-HUP132	sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	739.99609375
+sub-HUP132	sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	895.99609375
+sub-HUP132	sub-HUP132_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP132	sub-HUP132_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP133	sub-HUP133_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	196.998046875
+sub-HUP133	sub-HUP133_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	248.998046875
+sub-HUP133	sub-HUP133_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	199.998046875
+sub-HUP133	sub-HUP133_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	184.998046875
+sub-HUP133	sub-HUP133_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	181.998046875
+sub-HUP133	sub-HUP133_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP133	sub-HUP133_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP134	sub-HUP134_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	202.9990234375
+sub-HUP134	sub-HUP134_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP134	sub-HUP134_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP135	sub-HUP135_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	179.998046875
+sub-HUP135	sub-HUP135_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	465.998046875
+sub-HUP135	sub-HUP135_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP135	sub-HUP135_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP138	sub-HUP138_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	208.9990234375
+sub-HUP138	sub-HUP138_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	271.9990234375
+sub-HUP138	sub-HUP138_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	201.9990234375
+sub-HUP138	sub-HUP138_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	213.9990234375
+sub-HUP138	sub-HUP138_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	209.9990234375
+sub-HUP138	sub-HUP138_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP138	sub-HUP138_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP139	sub-HUP139_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	130.9990234375
+sub-HUP139	sub-HUP139_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	154.9990234375
+sub-HUP139	sub-HUP139_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	229.9990234375
+sub-HUP139	sub-HUP139_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP139	sub-HUP139_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP140	sub-HUP140_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	475.9990234375
+sub-HUP140	sub-HUP140_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	469.9990234375
+sub-HUP140	sub-HUP140_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	426.9990234375
+sub-HUP140	sub-HUP140_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP140	sub-HUP140_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP141	sub-HUP141_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	145.998046875
+sub-HUP141	sub-HUP141_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	149.998046875
+sub-HUP141	sub-HUP141_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	148.998046875
+sub-HUP141	sub-HUP141_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	145.998046875
+sub-HUP141	sub-HUP141_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	231.998046875
+sub-HUP141	sub-HUP141_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP141	sub-HUP141_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP142	sub-HUP142_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	198.998046875
+sub-HUP142	sub-HUP142_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	217.998046875
+sub-HUP142	sub-HUP142_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	189.998046875
+sub-HUP142	sub-HUP142_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP142	sub-HUP142_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP144	sub-HUP144_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	224.998046875
+sub-HUP144	sub-HUP144_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	199.998046875
+sub-HUP144	sub-HUP144_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	198.998046875
+sub-HUP144	sub-HUP144_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	198.998046875
+sub-HUP144	sub-HUP144_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	185.998046875
+sub-HUP144	sub-HUP144_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP144	sub-HUP144_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP146	sub-HUP146_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	182.9990234375
+sub-HUP146	sub-HUP146_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	200.9990234375
+sub-HUP146	sub-HUP146_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	202.9990234375
+sub-HUP146	sub-HUP146_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP146	sub-HUP146_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP148	sub-HUP148_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	126.998046875
+sub-HUP148	sub-HUP148_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	235.998046875
+sub-HUP148	sub-HUP148_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	197.998046875
+sub-HUP148	sub-HUP148_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	198.998046875
+sub-HUP148	sub-HUP148_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	141.998046875
+sub-HUP148	sub-HUP148_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP148	sub-HUP148_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP150	sub-HUP150_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	153.998046875
+sub-HUP150	sub-HUP150_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	158.998046875
+sub-HUP150	sub-HUP150_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	154.998046875
+sub-HUP150	sub-HUP150_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	158.998046875
+sub-HUP150	sub-HUP150_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	153.998046875
+sub-HUP150	sub-HUP150_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP150	sub-HUP150_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP151	sub-HUP151_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	191.998046875
+sub-HUP151	sub-HUP151_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	182.998046875
+sub-HUP151	sub-HUP151_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	194.998046875
+sub-HUP151	sub-HUP151_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	181.998046875
+sub-HUP151	sub-HUP151_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	211.998046875
+sub-HUP151	sub-HUP151_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP151	sub-HUP151_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP157	sub-HUP157_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	174.9990234375
+sub-HUP157	sub-HUP157_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	196.9990234375
+sub-HUP157	sub-HUP157_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	196.9990234375
+sub-HUP157	sub-HUP157_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	179.9990234375
+sub-HUP157	sub-HUP157_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	179.9990234375
+sub-HUP157	sub-HUP157_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP157	sub-HUP157_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP160	sub-HUP160_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	171.9990234375
+sub-HUP160	sub-HUP160_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	173.9990234375
+sub-HUP160	sub-HUP160_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	180.9990234375
+sub-HUP160	sub-HUP160_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP160	sub-HUP160_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP162	sub-HUP162_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	142.9990234375
+sub-HUP162	sub-HUP162_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	171.9990234375
+sub-HUP162	sub-HUP162_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	187.9990234375
+sub-HUP162	sub-HUP162_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	171.9990234375
+sub-HUP162	sub-HUP162_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	197.9990234375
+sub-HUP162	sub-HUP162_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP162	sub-HUP162_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP163	sub-HUP163_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	209.9990234375
+sub-HUP163	sub-HUP163_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	238.9990234375
+sub-HUP163	sub-HUP163_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	188.9990234375
+sub-HUP163	sub-HUP163_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP163	sub-HUP163_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP164	sub-HUP164_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	185.9990234375
+sub-HUP164	sub-HUP164_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	184.9990234375
+sub-HUP164	sub-HUP164_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	202.9990234375
+sub-HUP164	sub-HUP164_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP164	sub-HUP164_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP166	sub-HUP166_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	239.9990234375
+sub-HUP166	sub-HUP166_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	265.9990234375
+sub-HUP166	sub-HUP166_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP166	sub-HUP166_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP171	sub-HUP171_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	167.998046875
+sub-HUP171	sub-HUP171_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	169.998046875
+sub-HUP171	sub-HUP171_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	142.998046875
+sub-HUP171	sub-HUP171_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	165.998046875
+sub-HUP171	sub-HUP171_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP171	sub-HUP171_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP172	sub-HUP172_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	180.998046875
+sub-HUP172	sub-HUP172_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	180.998046875
+sub-HUP172	sub-HUP172_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	183.998046875
+sub-HUP172	sub-HUP172_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	172.998046875
+sub-HUP172	sub-HUP172_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	176.998046875
+sub-HUP172	sub-HUP172_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP172	sub-HUP172_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP173	sub-HUP173_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	166.99609375
+sub-HUP173	sub-HUP173_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	154.99609375
+sub-HUP173	sub-HUP173_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	144.99609375
+sub-HUP173	sub-HUP173_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	174.99609375
+sub-HUP173	sub-HUP173_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	213.99609375
+sub-HUP173	sub-HUP173_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP173	sub-HUP173_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP177	sub-HUP177_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	139.998046875
+sub-HUP177	sub-HUP177_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	214.998046875
+sub-HUP177	sub-HUP177_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	216.998046875
+sub-HUP177	sub-HUP177_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP177	sub-HUP177_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP179	sub-HUP179_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	154.998046875
+sub-HUP179	sub-HUP179_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	171.998046875
+sub-HUP179	sub-HUP179_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP179	sub-HUP179_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP180	sub-HUP180_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	166.998046875
+sub-HUP180	sub-HUP180_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	163.998046875
+sub-HUP180	sub-HUP180_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	158.998046875
+sub-HUP180	sub-HUP180_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	171.998046875
+sub-HUP180	sub-HUP180_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	158.998046875
+sub-HUP180	sub-HUP180_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP180	sub-HUP180_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP181	sub-HUP181_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	136.998046875
+sub-HUP181	sub-HUP181_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	298.998046875
+sub-HUP181	sub-HUP181_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	332.998046875
+sub-HUP181	sub-HUP181_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	369.998046875
+sub-HUP181	sub-HUP181_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	322.998046875
+sub-HUP181	sub-HUP181_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP181	sub-HUP181_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP185	sub-HUP185_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	168.998046875
+sub-HUP185	sub-HUP185_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	157.998046875
+sub-HUP185	sub-HUP185_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	139.998046875
+sub-HUP185	sub-HUP185_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	192.998046875
+sub-HUP185	sub-HUP185_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	298.998046875
+sub-HUP185	sub-HUP185_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP185	sub-HUP185_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP187	sub-HUP187_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	157.998046875
+sub-HUP187	sub-HUP187_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	161.998046875
+sub-HUP187	sub-HUP187_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	181.998046875
+sub-HUP187	sub-HUP187_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	189.998046875
+sub-HUP187	sub-HUP187_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	153.998046875
+sub-HUP187	sub-HUP187_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP187	sub-HUP187_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP188	sub-HUP188_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	129.998046875
+sub-HUP188	sub-HUP188_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	124.998046875
+sub-HUP188	sub-HUP188_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	132.998046875
+sub-HUP188	sub-HUP188_ses-presurgery_task-ictal_acq-seeg_run-04	ictal	120.0	133.998046875
+sub-HUP188	sub-HUP188_ses-presurgery_task-ictal_acq-seeg_run-05	ictal	120.0	140.998046875
+sub-HUP188	sub-HUP188_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP188	sub-HUP188_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		
+sub-HUP190	sub-HUP190_ses-presurgery_task-ictal_acq-seeg_run-01	ictal	120.0	213.9990234375
+sub-HUP190	sub-HUP190_ses-presurgery_task-ictal_acq-seeg_run-02	ictal	120.0	211.9990234375
+sub-HUP190	sub-HUP190_ses-presurgery_task-ictal_acq-seeg_run-03	ictal	120.0	192.9990234375
+sub-HUP190	sub-HUP190_ses-presurgery_task-interictal_acq-seeg_run-01	interictal		
+sub-HUP190	sub-HUP190_ses-presurgery_task-interictal_acq-seeg_run-02	interictal		

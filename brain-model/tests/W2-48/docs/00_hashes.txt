@@ -1,0 +1,2 @@
+4ec4c61355563c9659a6958dc12f1b088353977407c470d99348d3765c0439b4  docs/preregistration.md  (hashed 2026-12-16T13:26:20Z, before bulk primary-data download)
+premortem: 6bf92563a144685d9909b73a2bc44f16f6e7030196b5edff767b0961a448c541  docs/premortem.md

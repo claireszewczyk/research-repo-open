@@ -1,0 +1,1484 @@
+{
+ "sub-01_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 20,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 15.4
+ },
+ "sub-02_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 32,
+  "n_elig": 10,
+  "n_pairs": 6,
+  "dur_min": 15.5
+ },
+ "sub-03_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.6
+ },
+ "sub-04_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 14,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.3
+ },
+ "sub-05_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 7,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-06_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 5,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-07_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-08_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-09_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 25,
+  "n_elig": 9,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-100_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 15.3
+ },
+ "sub-100_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-100_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-100_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-100_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.2
+ },
+ "sub-100_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 15.3
+ },
+ "sub-100_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 5,
+  "n_elig": 4,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-101_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 5,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-102_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-103_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 24,
+  "n_elig": 8,
+  "n_pairs": 4,
+  "dur_min": 15.4
+ },
+ "sub-104_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 17,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.4
+ },
+ "sub-105_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 15.5
+ },
+ "sub-106_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 46,
+  "n_elig": 6,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-106_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 17,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.3
+ },
+ "sub-107_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-108_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-109_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-10_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 6,
+  "n_pairs": 6,
+  "dur_min": 15.3
+ },
+ "sub-110_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 6,
+  "n_pairs": 6,
+  "dur_min": 15.3
+ },
+ "sub-111_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-112_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 14,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.2
+ },
+ "sub-112_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-112_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 6,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-112_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 55,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.9
+ },
+ "sub-112_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 80,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-112_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 54,
+  "n_elig": 5,
+  "n_pairs": 3,
+  "dur_min": 15.2
+ },
+ "sub-112_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 5,
+  "n_pairs": 4,
+  "dur_min": 15.2
+ },
+ "sub-113_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 4,
+  "n_pairs": 4,
+  "dur_min": 15.2
+ },
+ "sub-114_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-115_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 30,
+  "n_elig": 9,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-116_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 15,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-117_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 13,
+  "n_pairs": 7,
+  "dur_min": 15.2
+ },
+ "sub-117_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 33,
+  "n_elig": 12,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-117_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 17,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-117_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 32,
+  "n_elig": 10,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-117_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 14,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 15.3
+ },
+ "sub-117_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 10,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-118_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-119_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.3
+ },
+ "sub-11_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-120_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.2
+ },
+ "sub-120_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-120_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 4,
+  "n_pairs": 4,
+  "dur_min": 15.4
+ },
+ "sub-120_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-120_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-120_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-120_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.2
+ },
+ "sub-121_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 12,
+  "n_pairs": 10,
+  "dur_min": 15.3
+ },
+ "sub-121_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 20,
+  "n_elig": 13,
+  "n_pairs": 8,
+  "dur_min": 15.4
+ },
+ "sub-121_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 8,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-121_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 13,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-121_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 20,
+  "n_elig": 10,
+  "n_pairs": 9,
+  "dur_min": 15.4
+ },
+ "sub-121_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 5,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.5
+ },
+ "sub-121_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 15,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 15.3
+ },
+ "sub-122_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 42,
+  "n_elig": 8,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-122_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 39,
+  "n_elig": 10,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-122_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 7,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-122_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 34,
+  "n_elig": 8,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-122_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 8,
+  "n_pairs": 1,
+  "dur_min": 15.5
+ },
+ "sub-122_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 51,
+  "n_elig": 8,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-122_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 57,
+  "n_elig": 7,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-123_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 19,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.4
+ },
+ "sub-123_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-123_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-123_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 11,
+  "n_elig": 8,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-123_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 23,
+  "n_elig": 6,
+  "n_pairs": 6,
+  "dur_min": 15.5
+ },
+ "sub-123_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 9,
+  "n_elig": 7,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-124_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 13,
+  "n_elig": 11,
+  "n_pairs": 11,
+  "dur_min": 15.4
+ },
+ "sub-124_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 15,
+  "n_elig": 7,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-124_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 27,
+  "n_elig": 12,
+  "n_pairs": 5,
+  "dur_min": 15.2
+ },
+ "sub-124_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 27,
+  "n_elig": 9,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-124_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 19,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-124_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 9,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-124_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 20,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.2
+ },
+ "sub-125_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 9,
+  "n_pairs": 5,
+  "dur_min": 15.3
+ },
+ "sub-125_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 11,
+  "n_elig": 7,
+  "n_pairs": 6,
+  "dur_min": 15.3
+ },
+ "sub-125_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 22,
+  "n_elig": 9,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-125_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.4
+ },
+ "sub-125_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 24,
+  "n_elig": 5,
+  "n_pairs": 4,
+  "dur_min": 15.2
+ },
+ "sub-125_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 58,
+  "n_elig": 7,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-125_ses-07_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 8,
+  "n_pairs": 6,
+  "dur_min": 15.3
+ },
+ "sub-126_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-126_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-126_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-126_ses-04_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-126_ses-05_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-126_ses-06_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-127_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-128_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 4,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-128_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.2
+ },
+ "sub-129_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 28,
+  "n_elig": 7,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-12_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.4
+ },
+ "sub-130_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 10,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.4
+ },
+ "sub-130_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-131_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 39,
+  "n_elig": 6,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-131_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 46,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-132_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 7,
+  "n_pairs": 2,
+  "dur_min": 15.2
+ },
+ "sub-133_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 29,
+  "n_elig": 13,
+  "n_pairs": 3,
+  "dur_min": 15.2
+ },
+ "sub-133_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 35,
+  "n_elig": 13,
+  "n_pairs": 1,
+  "dur_min": 15.2
+ },
+ "sub-134_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 34,
+  "n_elig": 13,
+  "n_pairs": 1,
+  "dur_min": 15.6
+ },
+ "sub-135_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 86,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-136_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 11,
+  "n_elig": 6,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-137_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 32,
+  "n_elig": 12,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-138_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 5,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-139_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 27,
+  "n_elig": 9,
+  "n_pairs": 7,
+  "dur_min": 15.2
+ },
+ "sub-13_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 27,
+  "n_elig": 7,
+  "n_pairs": 5,
+  "dur_min": 15.4
+ },
+ "sub-140_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 53,
+  "n_elig": 9,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-140_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 8,
+  "n_pairs": 8,
+  "dur_min": 15.2
+ },
+ "sub-140_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 28,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.2
+ },
+ "sub-141_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 31,
+  "n_elig": 9,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-142_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-143_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 9,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.2
+ },
+ "sub-143_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 10,
+  "n_pairs": 9,
+  "dur_min": 15.2
+ },
+ "sub-144_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 23,
+  "n_elig": 9,
+  "n_pairs": 3,
+  "dur_min": 15.4
+ },
+ "sub-145_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-146_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 39,
+  "n_elig": 10,
+  "n_pairs": 3,
+  "dur_min": 15.2
+ },
+ "sub-146_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 55,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-147_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 45,
+  "n_elig": 7,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-148_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 16,
+  "n_elig": 10,
+  "n_pairs": 10,
+  "dur_min": 15.3
+ },
+ "sub-149_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 37,
+  "n_elig": 10,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-149_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 15,
+  "n_elig": 11,
+  "n_pairs": 10,
+  "dur_min": 15.2
+ },
+ "sub-14_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 15.3
+ },
+ "sub-150_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 26,
+  "n_elig": 15,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-150_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 13,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-151_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-152_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 13,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 17.6
+ },
+ "sub-153_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 32,
+  "n_elig": 12,
+  "n_pairs": 2,
+  "dur_min": 15.2
+ },
+ "sub-154_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 23,
+  "n_elig": 10,
+  "n_pairs": 9,
+  "dur_min": 15.3
+ },
+ "sub-155_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 2,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-155_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 11,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-156_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 52,
+  "n_elig": 6,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-15_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 19,
+  "n_elig": 11,
+  "n_pairs": 9,
+  "dur_min": 15.4
+ },
+ "sub-16_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 0,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-17_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 16,
+  "n_elig": 8,
+  "n_pairs": 7,
+  "dur_min": 15.3
+ },
+ "sub-18_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 34,
+  "n_elig": 7,
+  "n_pairs": 4,
+  "dur_min": 15.1
+ },
+ "sub-19_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.2
+ },
+ "sub-20_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-21_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 56,
+  "n_elig": 6,
+  "n_pairs": 1,
+  "dur_min": 15.5
+ },
+ "sub-22_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 48,
+  "n_elig": 8,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-23_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 9,
+  "n_pairs": 7,
+  "dur_min": 15.4
+ },
+ "sub-24_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 3,
+  "n_elig": 2,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-25_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 43,
+  "n_elig": 6,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-26_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 86,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-27_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 48,
+  "n_elig": 6,
+  "n_pairs": 2,
+  "dur_min": 15.3
+ },
+ "sub-28_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 58,
+  "n_elig": 5,
+  "n_pairs": 1,
+  "dur_min": 15.5
+ },
+ "sub-29_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 45,
+  "n_elig": 9,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-30_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 95,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-31_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 71,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 16.7
+ },
+ "sub-31_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 64,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.9
+ },
+ "sub-32_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 69,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-33_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 73,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-33_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 72,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-33_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 86,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 17.3
+ },
+ "sub-34_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 56,
+  "n_elig": 6,
+  "n_pairs": 0,
+  "dur_min": 15.8
+ },
+ "sub-35_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 60,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-36_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 63,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.6
+ },
+ "sub-37_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 42,
+  "n_elig": 9,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-38_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 104,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-39_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 99,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 18.8
+ },
+ "sub-40_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 59,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-41_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 71,
+  "n_elig": 5,
+  "n_pairs": 0,
+  "dur_min": 16.4
+ },
+ "sub-42_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 44,
+  "n_elig": 10,
+  "n_pairs": 1,
+  "dur_min": 16.8
+ },
+ "sub-43_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 6,
+  "n_pairs": 5,
+  "dur_min": 15.9
+ },
+ "sub-44_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 67,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-44_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 77,
+  "n_elig": 10,
+  "n_pairs": 0,
+  "dur_min": 17.4
+ },
+ "sub-45_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 81,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.6
+ },
+ "sub-46_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 87,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-47_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 57,
+  "n_elig": 7,
+  "n_pairs": 1,
+  "dur_min": 16.4
+ },
+ "sub-47_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 78,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-48_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 8,
+  "n_pairs": 2,
+  "dur_min": 15.6
+ },
+ "sub-49_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 82,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-50_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 87,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-51_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 76,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-52_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 72,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-53_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-54_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 68,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-55_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 71,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-56_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 91,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-57_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 50,
+  "n_elig": 7,
+  "n_pairs": 2,
+  "dur_min": 15.9
+ },
+ "sub-58_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 7,
+  "n_pairs": 2,
+  "dur_min": 17.0
+ },
+ "sub-58_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 48,
+  "n_elig": 8,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-58_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 35,
+  "n_elig": 11,
+  "n_pairs": 4,
+  "dur_min": 15.4
+ },
+ "sub-59_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 72,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-59_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 54,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-59_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 70,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.8
+ },
+ "sub-60_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 80,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 16.1
+ },
+ "sub-61_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 96,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-61_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.6
+ },
+ "sub-62_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-63_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 13,
+  "n_pairs": 3,
+  "dur_min": 17.1
+ },
+ "sub-63_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 30,
+  "n_elig": 8,
+  "n_pairs": 7,
+  "dur_min": 15.5
+ },
+ "sub-63_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 43,
+  "n_elig": 9,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-64_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 3,
+  "n_pairs": 1,
+  "dur_min": 15.4
+ },
+ "sub-65_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 60,
+  "n_elig": 6,
+  "n_pairs": 1,
+  "dur_min": 15.3
+ },
+ "sub-66_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 84,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 17.0
+ },
+ "sub-66_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-66_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 68,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-67_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 43,
+  "n_elig": 7,
+  "n_pairs": 2,
+  "dur_min": 15.4
+ },
+ "sub-68_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 69,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-69_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 62,
+  "n_elig": 8,
+  "n_pairs": 1,
+  "dur_min": 16.1
+ },
+ "sub-70_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 60,
+  "n_elig": 5,
+  "n_pairs": 1,
+  "dur_min": 15.3
+ },
+ "sub-70_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-70_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 66,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-71_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 99,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-71_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 58,
+  "n_elig": 5,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-71_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 83,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.7
+ },
+ "sub-72_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 79,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-73_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 45,
+  "n_elig": 9,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-74_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 76,
+  "n_elig": 2,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-75_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 78,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-76_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 64,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-76_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 64,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ },
+ "sub-76_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 56,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-77_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 5,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-78_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-78_ses-02_task-Drive_run-1_events.tsv": {
+  "n_dep": 64,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-78_ses-03_task-Drive_run-1_events.tsv": {
+  "n_dep": 72,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-79_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 1,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-80_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-81_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 87,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-82_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 37,
+  "n_elig": 7,
+  "n_pairs": 5,
+  "dur_min": 15.0
+ },
+ "sub-83_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 56,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-84_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 10,
+  "n_pairs": 0,
+  "dur_min": 15.2
+ },
+ "sub-85_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 15,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-86_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 63,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.6
+ },
+ "sub-87_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 76,
+  "n_elig": 4,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-88_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 65,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-89_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 7,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-90_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 55,
+  "n_elig": 4,
+  "n_pairs": 1,
+  "dur_min": 15.3
+ },
+ "sub-91_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 85,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 16.3
+ },
+ "sub-92_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 7,
+  "n_pairs": 3,
+  "dur_min": 15.3
+ },
+ "sub-93_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 8,
+  "n_pairs": 4,
+  "dur_min": 15.3
+ },
+ "sub-94_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 36,
+  "n_elig": 7,
+  "n_pairs": 4,
+  "dur_min": 15.2
+ },
+ "sub-95_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 55,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 16.0
+ },
+ "sub-96_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 6,
+  "n_pairs": 0,
+  "dur_min": 15.3
+ },
+ "sub-97_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 86,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 15.4
+ },
+ "sub-98_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 10,
+  "n_pairs": 6,
+  "dur_min": 15.4
+ },
+ "sub-99_ses-01_task-Drive_run-1_events.tsv": {
+  "n_dep": 53,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 15.5
+ }
+}

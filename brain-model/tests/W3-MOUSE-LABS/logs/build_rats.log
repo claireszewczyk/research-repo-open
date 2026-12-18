@@ -1,0 +1,26 @@
+rat {'sub': 'sub-01', 'seconds': 21605, 'accel_nonconstant_fraction': 0.9999537144179588, 'n_sleep_likely': 221, 'n_quiet_wake_likely': 61, 'n_bouts': 496, 'usable': True}
+rat {'sub': 'sub-02', 'seconds': 21605, 'accel_nonconstant_fraction': 0.9996297153436704, 'n_sleep_likely': 88, 'n_quiet_wake_likely': 64, 'n_bouts': 1142, 'usable': True}
+rat {'sub': 'sub-03', 'seconds': 21605, 'accel_nonconstant_fraction': 0.999537144179588, 'n_sleep_likely': 93, 'n_quiet_wake_likely': 71, 'n_bouts': 1389, 'usable': True}
+rat {'sub': 'sub-04', 'seconds': 21605, 'accel_nonconstant_fraction': 0.9997685720897941, 'n_sleep_likely': 66, 'n_quiet_wake_likely': 96, 'n_bouts': 1094, 'usable': True}
+rat {'sub': 'sub-05', 'seconds': 22019, 'accel_nonconstant_fraction': 0.9995004314455698, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3352, 'usable': False}
+rat {'sub': 'sub-06', 'seconds': 22019, 'accel_nonconstant_fraction': 0.9991825241836596, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3510, 'usable': False}
+rat {'sub': 'sub-07', 'seconds': 22017, 'accel_nonconstant_fraction': 0.9996366444111369, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3479, 'usable': False}
+rat {'sub': 'sub-08', 'seconds': 22060, 'accel_nonconstant_fraction': 0.9959202175883953, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3325, 'usable': False}
+rat {'sub': 'sub-09', 'seconds': 22060, 'accel_nonconstant_fraction': 0.999274705349048, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3388, 'usable': False}
+rat {'sub': 'sub-10', 'seconds': 22060, 'accel_nonconstant_fraction': 0.9996826835902085, 'n_sleep_likely': 0, 'n_quiet_wake_likely': 0, 'n_bouts': 3442, 'usable': False}
+rat {'sub': 'sub-11', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9994921514312096, 'n_sleep_likely': 109, 'n_quiet_wake_likely': 104, 'n_bouts': 717, 'usable': True}
+rat {'sub': 'sub-12', 'seconds': 21660, 'accel_nonconstant_fraction': 0.9999076638965836, 'n_sleep_likely': 90, 'n_quiet_wake_likely': 116, 'n_bouts': 795, 'usable': True}
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+IndexError: list index out of range
+rat merged 6
+RATS_DONE

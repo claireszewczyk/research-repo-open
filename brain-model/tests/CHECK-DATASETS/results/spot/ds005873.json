@@ -1,0 +1,102 @@
+{
+ "id": "ds005873",
+ "started": "2026-12-16T17:23:25Z",
+ "n_candidate_data_files": 2850,
+ "picked": [
+  {
+   "key": "ds005873/sub-081/ses-01/eeg/sub-081_ses-01_task-szMonitoring_run-34_eeg.edf",
+   "payload_bytes": 4063684
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds005873/sub-081/ses-01/eeg/sub-081_ses-01_task-szMonitoring_run-34_eeg.edf",
+   "listing": 4063684,
+   "head": 4063684,
+   "downloaded": 4063684,
+   "match": true
+  },
+  {
+   "key": "ds005873/sub-081/ses-01/eeg/sub-081_ses-01_task-szMonitoring_run-34_events.tsv",
+   "listing": 178,
+   "head": 178,
+   "downloaded": 178,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 3570,
+   "expected_bytes": 4063684,
+   "actual_bytes": 4063684,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": null,
+   "n_channels": 2,
+   "n_data_channels": 2,
+   "sfreq": 256.0,
+   "duration_s": 3570.0,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "BTEleft SD",
+    "CROSStop SD"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "eventType",
+   "lateralization",
+   "localization",
+   "vigilance",
+   "confidence",
+   "channels",
+   "dateTime",
+   "recordingDuration"
+  ],
+  "n_rows": 1,
+  "label_column": "eventType",
+  "value_counts": {
+   "bckg": 1
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 119
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   2,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 2,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 2 classes in usable epochs"
+ },
+ "events_beyond_end": 0,
+ "status": "PARTIAL",
+ "seconds": 27.2
+}

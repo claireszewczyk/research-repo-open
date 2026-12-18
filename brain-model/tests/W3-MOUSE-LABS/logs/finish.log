@@ -1,0 +1,5 @@
+mouse_hand_eeg (54334, 20) 10s finite True sd 6.125215473750013
+mouse_hand_emg (54334, 3) 13s finite True sd 2.879785629511055
+rat_hand_eeg (3053, 20) 14s finite True sd 16.166768540606967
+emb_rat_ubm_Cz (3053, 384) 16s finite True sd 0.7826794981956482
+emb_rat_perm_Cz (3053, 384) 17s finite True sd 0.8324963450431824

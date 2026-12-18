@@ -1,0 +1,10 @@
+# SHA-256 of the preregistration and code, frozen 2026-12-17T20:09:31Z before any labelled analysis (extraction running; no classifier fitted)
+25bd8e0f730a12740777e4dd98d685218c893d19dc0b7478d24e4e28ce6ef547  docs/01_api_notes.md
+326dff3e69069ff91db7547749ca8fe5bdd01d280f4dc36ad8278b1160cd9fda  docs/02_skeptic_twins_premortem.md
+d014ff2af2b06d91103509bda96bbc743c3d808a404df1df5662d5d8f5426760  docs/03_preregistration.md
+655e0a3ff1e94099dd153489e3064dab90e0c0504fb53fade947166310273e25  code/common.py
+9516148a418352e7ea5c3ce8ba2115500199f46daf49cea2f63530e25fc643f4  code/plan.py
+52c93cc98bc94b64ffa0a4d35ef7d60b0aa5f2c939eceabe6a3710883b1f43ad  code/extract.py
+733ca5c60307b314f2f55bcfc4ebd756687f96d463c4aeb63aeb0e41199f82c8  code/run_extract_all.py
+78a48a718e1d550df5c02554565dfebe596a9ea2c3afb9f1d924c286f975149f  code/mag24.json
+56c5125f55229c16ec80dd6b60dfce4ae2912f809268f9caf3f36067da904ab8  results/plan.csv

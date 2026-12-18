@@ -1,0 +1,48 @@
+{
+ "exploratory_primary_without_StraitofGeorgia": {
+  "UBM": 0.5965,
+  "PERM7": 0.5412,
+  "PERM8": 0.5484,
+  "PERM9": 0.5182,
+  "HAND": 0.6328,
+  "HAND_full": 0.6317,
+  "UBM_full": 0.5795,
+  "UBM+HAND": 0.6077,
+  "TWIN": 0.5975,
+  "UBMSCR": 0.5842
+ },
+ "exploratory_RvT_cells_only": {
+  "UBM": 0.649,
+  "PERM7": 0.6019,
+  "PERM8": 0.5977,
+  "PERM9": 0.5625,
+  "HAND": 0.6836,
+  "HAND_full": 0.684,
+  "UBM_full": 0.6303,
+  "UBM+HAND": 0.6606,
+  "TWIN": 0.6158,
+  "UBMSCR": 0.6387
+ },
+ "exploratory_OvT_cells_only": {
+  "UBM": 0.5647,
+  "PERM7": 0.4496,
+  "PERM8": 0.4827,
+  "PERM9": 0.4667,
+  "HAND": 0.5643,
+  "HAND_full": 0.5514,
+  "UBM_full": 0.5487,
+  "UBM+HAND": 0.5541,
+  "TWIN": 0.632,
+  "UBMSCR": 0.5508
+ },
+ "cells_UBM_gt_HAND": 8,
+ "cells_UBM_gt_PERM7": 13,
+ "n_cells": 18,
+ "exploratory_T1_within_hydrophone_mean": {
+  "UBM": 0.5713,
+  "PERM7": 0.3928,
+  "HAND": 0.5483,
+  "UBM+HAND": 0.5836,
+  "TWIN": 0.4422
+ }
+}

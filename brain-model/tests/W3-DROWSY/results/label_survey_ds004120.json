@@ -1,0 +1,788 @@
+{
+ "ds004120__sub-01__ses-01__eeg__sub-01_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 116,
+  "n_elig": 40,
+  "n_pairs": 36,
+  "dur_min": 71.5
+ },
+ "ds004120__sub-02__ses-01__eeg__sub-02_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 82,
+  "n_elig": 39,
+  "n_pairs": 36,
+  "dur_min": 69.0
+ },
+ "ds004120__sub-03__ses-01__eeg__sub-03_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 52,
+  "n_elig": 36,
+  "n_pairs": 36,
+  "dur_min": 75.2
+ },
+ "ds004120__sub-04__ses-01__eeg__sub-04_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 17,
+  "n_pairs": 17,
+  "dur_min": 68.7
+ },
+ "ds004120__sub-05__ses-01__eeg__sub-05_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 1,
+  "n_elig": 0,
+  "n_pairs": 0,
+  "dur_min": 73.5
+ },
+ "ds004120__sub-06__ses-01__eeg__sub-06_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 27,
+  "n_elig": 21,
+  "n_pairs": 21,
+  "dur_min": 72.4
+ },
+ "ds004120__sub-07__ses-01__eeg__sub-07_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 14,
+  "n_pairs": 14,
+  "dur_min": 66.6
+ },
+ "ds004120__sub-08__ses-01__eeg__sub-08_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 11,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 74.2
+ },
+ "ds004120__sub-09__ses-01__eeg__sub-09_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 16,
+  "n_elig": 14,
+  "n_pairs": 14,
+  "dur_min": 71.7
+ },
+ "ds004120__sub-100__ses-01__eeg__sub-100_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 138,
+  "n_elig": 40,
+  "n_pairs": 30,
+  "dur_min": 69.8
+ },
+ "ds004120__sub-101__ses-01__eeg__sub-101_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 69,
+  "n_elig": 40,
+  "n_pairs": 37,
+  "dur_min": 68.7
+ },
+ "ds004120__sub-102__ses-01__eeg__sub-102_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 106,
+  "n_elig": 40,
+  "n_pairs": 39,
+  "dur_min": 71.4
+ },
+ "ds004120__sub-102__ses-02__eeg__sub-102_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 96,
+  "n_elig": 40,
+  "n_pairs": 35,
+  "dur_min": 68.9
+ },
+ "ds004120__sub-103__ses-01__eeg__sub-103_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 136,
+  "n_elig": 40,
+  "n_pairs": 36,
+  "dur_min": 75.2
+ },
+ "ds004120__sub-103__ses-02__eeg__sub-103_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 132,
+  "n_elig": 33,
+  "n_pairs": 17,
+  "dur_min": 55.7
+ },
+ "ds004120__sub-104__ses-01__eeg__sub-104_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 18,
+  "n_elig": 14,
+  "n_pairs": 14,
+  "dur_min": 69.0
+ },
+ "ds004120__sub-105__ses-01__eeg__sub-105_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 7,
+  "n_elig": 1,
+  "n_pairs": 1,
+  "dur_min": 5.9
+ },
+ "ds004120__sub-106__ses-01__eeg__sub-106_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 165,
+  "n_elig": 35,
+  "n_pairs": 21,
+  "dur_min": 70.1
+ },
+ "ds004120__sub-107__ses-01__eeg__sub-107_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 75,
+  "n_elig": 40,
+  "n_pairs": 38,
+  "dur_min": 71.1
+ },
+ "ds004120__sub-108__ses-01__eeg__sub-108_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 43,
+  "n_elig": 33,
+  "n_pairs": 33,
+  "dur_min": 68.3
+ },
+ "ds004120__sub-108__ses-02__eeg__sub-108_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 232,
+  "n_elig": 30,
+  "n_pairs": 16,
+  "dur_min": 69.0
+ },
+ "ds004120__sub-109__ses-01__eeg__sub-109_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 273,
+  "n_elig": 24,
+  "n_pairs": 19,
+  "dur_min": 73.3
+ },
+ "ds004120__sub-10__ses-01__eeg__sub-10_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 158,
+  "n_elig": 32,
+  "n_pairs": 20,
+  "dur_min": 63.2
+ },
+ "ds004120__sub-11__ses-01__eeg__sub-11_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 51,
+  "n_elig": 28,
+  "n_pairs": 25,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-12__ses-01__eeg__sub-12_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 79,
+  "n_elig": 27,
+  "n_pairs": 16,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-13__ses-01__eeg__sub-13_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 22,
+  "n_elig": 17,
+  "n_pairs": 17,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-14__ses-01__eeg__sub-14_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 166,
+  "n_elig": 21,
+  "n_pairs": 9,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-15__ses-01__eeg__sub-15_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 41,
+  "n_elig": 21,
+  "n_pairs": 20,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-16__ses-01__eeg__sub-16_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 27,
+  "n_pairs": 25,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-17__ses-01__eeg__sub-17_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 37,
+  "n_elig": 25,
+  "n_pairs": 23,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-18__ses-01__eeg__sub-18_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 46,
+  "n_elig": 26,
+  "n_pairs": 24,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-19__ses-01__eeg__sub-19_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 80,
+  "n_elig": 27,
+  "n_pairs": 23,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-20__ses-01__eeg__sub-20_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 76,
+  "n_elig": 18,
+  "n_pairs": 16,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-21__ses-01__eeg__sub-21_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 8,
+  "n_elig": 7,
+  "n_pairs": 7,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-22__ses-01__eeg__sub-22_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 125,
+  "n_elig": 29,
+  "n_pairs": 8,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-23__ses-01__eeg__sub-23_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 35,
+  "n_elig": 19,
+  "n_pairs": 16,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-24__ses-01__eeg__sub-24_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 69,
+  "n_elig": 30,
+  "n_pairs": 20,
+  "dur_min": 45.5
+ },
+ "ds004120__sub-25__ses-01__eeg__sub-25_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 23,
+  "n_elig": 19,
+  "n_pairs": 19,
+  "dur_min": 46.0
+ },
+ "ds004120__sub-26__ses-01__eeg__sub-26_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 127,
+  "n_elig": 25,
+  "n_pairs": 6,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-27__ses-01__eeg__sub-27_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 205,
+  "n_elig": 12,
+  "n_pairs": 0,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-28__ses-01__eeg__sub-28_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 120,
+  "n_elig": 22,
+  "n_pairs": 10,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-29__ses-01__eeg__sub-29_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 174,
+  "n_elig": 19,
+  "n_pairs": 1,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-30__ses-01__eeg__sub-30_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 386,
+  "n_elig": 3,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-31__ses-01__eeg__sub-31_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 115,
+  "n_elig": 21,
+  "n_pairs": 10,
+  "dur_min": 46.1
+ },
+ "ds004120__sub-32__ses-01__eeg__sub-32_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 261,
+  "n_elig": 5,
+  "n_pairs": 0,
+  "dur_min": 46.0
+ },
+ "ds004120__sub-33__ses-01__eeg__sub-33_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 227,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-34__ses-01__eeg__sub-34_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 240,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-35__ses-01__eeg__sub-35_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 184,
+  "n_elig": 17,
+  "n_pairs": 1,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-36__ses-01__eeg__sub-36_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 147,
+  "n_elig": 24,
+  "n_pairs": 1,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-37__ses-01__eeg__sub-37_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 169,
+  "n_elig": 16,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-38__ses-01__eeg__sub-38_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 193,
+  "n_elig": 12,
+  "n_pairs": 0,
+  "dur_min": 46.1
+ },
+ "ds004120__sub-39__ses-01__eeg__sub-39_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 134,
+  "n_elig": 30,
+  "n_pairs": 4,
+  "dur_min": 46.1
+ },
+ "ds004120__sub-40__ses-01__eeg__sub-40_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 246,
+  "n_elig": 12,
+  "n_pairs": 2,
+  "dur_min": 46.4
+ },
+ "ds004120__sub-41__ses-01__eeg__sub-41_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 178,
+  "n_elig": 16,
+  "n_pairs": 1,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-42__ses-01__eeg__sub-42_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 174,
+  "n_elig": 13,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-43__ses-01__eeg__sub-43_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 76,
+  "n_elig": 30,
+  "n_pairs": 14,
+  "dur_min": 45.8
+ },
+ "ds004120__sub-44__ses-01__eeg__sub-44_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 213,
+  "n_elig": 19,
+  "n_pairs": 2,
+  "dur_min": 46.7
+ },
+ "ds004120__sub-45__ses-01__eeg__sub-45_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 225,
+  "n_elig": 6,
+  "n_pairs": 0,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-46__ses-01__eeg__sub-46_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 221,
+  "n_elig": 8,
+  "n_pairs": 0,
+  "dur_min": 45.9
+ },
+ "ds004120__sub-47__ses-01__eeg__sub-47_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 195,
+  "n_elig": 11,
+  "n_pairs": 0,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-48__ses-01__eeg__sub-48_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 205,
+  "n_elig": 17,
+  "n_pairs": 2,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-49__ses-01__eeg__sub-49_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 234,
+  "n_elig": 9,
+  "n_pairs": 0,
+  "dur_min": 45.7
+ },
+ "ds004120__sub-50__ses-01__eeg__sub-50_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 199,
+  "n_elig": 14,
+  "n_pairs": 5,
+  "dur_min": 45.6
+ },
+ "ds004120__sub-51__ses-01__eeg__sub-51_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 102,
+  "n_elig": 40,
+  "n_pairs": 29,
+  "dur_min": 71.3
+ },
+ "ds004120__sub-52__ses-01__eeg__sub-52_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 202,
+  "n_elig": 27,
+  "n_pairs": 18,
+  "dur_min": 69.2
+ },
+ "ds004120__sub-53__ses-01__eeg__sub-53_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 46,
+  "n_elig": 31,
+  "n_pairs": 31,
+  "dur_min": 70.8
+ },
+ "ds004120__sub-53__ses-02__eeg__sub-53_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 22,
+  "n_elig": 16,
+  "n_pairs": 16,
+  "dur_min": 68.6
+ },
+ "ds004120__sub-54__ses-01__eeg__sub-54_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 20,
+  "n_elig": 17,
+  "n_pairs": 17,
+  "dur_min": 66.0
+ },
+ "ds004120__sub-55__ses-01__eeg__sub-55_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 33,
+  "n_elig": 21,
+  "n_pairs": 21,
+  "dur_min": 70.7
+ },
+ "ds004120__sub-56__ses-01__eeg__sub-56_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 108,
+  "n_elig": 40,
+  "n_pairs": 33,
+  "dur_min": 69.5
+ },
+ "ds004120__sub-57__ses-01__eeg__sub-57_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 80,
+  "n_elig": 40,
+  "n_pairs": 38,
+  "dur_min": 71.4
+ },
+ "ds004120__sub-58__ses-01__eeg__sub-58_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 22,
+  "n_pairs": 22,
+  "dur_min": 69.0
+ },
+ "ds004120__sub-59__ses-01__eeg__sub-59_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 177,
+  "n_elig": 30,
+  "n_pairs": 19,
+  "dur_min": 73.7
+ },
+ "ds004120__sub-59__ses-02__eeg__sub-59_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 129,
+  "n_elig": 40,
+  "n_pairs": 26,
+  "dur_min": 68.3
+ },
+ "ds004120__sub-60__ses-01__eeg__sub-60_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 12,
+  "n_elig": 9,
+  "n_pairs": 9,
+  "dur_min": 71.4
+ },
+ "ds004120__sub-61__ses-01__eeg__sub-61_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 109,
+  "n_elig": 35,
+  "n_pairs": 30,
+  "dur_min": 69.0
+ },
+ "ds004120__sub-62__ses-01__eeg__sub-62_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 31,
+  "n_pairs": 31,
+  "dur_min": 68.0
+ },
+ "ds004120__sub-63__ses-01__eeg__sub-63_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 99,
+  "n_elig": 40,
+  "n_pairs": 40,
+  "dur_min": 70.3
+ },
+ "ds004120__sub-64__ses-01__eeg__sub-64_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 59,
+  "n_elig": 32,
+  "n_pairs": 32,
+  "dur_min": 73.9
+ },
+ "ds004120__sub-65__ses-01__eeg__sub-65_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 214,
+  "n_elig": 25,
+  "n_pairs": 17,
+  "dur_min": 72.7
+ },
+ "ds004120__sub-65__ses-02__eeg__sub-65_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 179,
+  "n_elig": 31,
+  "n_pairs": 23,
+  "dur_min": 73.4
+ },
+ "ds004120__sub-66__ses-01__eeg__sub-66_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 113,
+  "n_elig": 40,
+  "n_pairs": 38,
+  "dur_min": 74.9
+ },
+ "ds004120__sub-67__ses-01__eeg__sub-67_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 4,
+  "n_pairs": 4,
+  "dur_min": 67.4
+ },
+ "ds004120__sub-68__ses-01__eeg__sub-68_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 106,
+  "n_elig": 40,
+  "n_pairs": 37,
+  "dur_min": 70.3
+ },
+ "ds004120__sub-69__ses-01__eeg__sub-69_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 40,
+  "n_pairs": 38,
+  "dur_min": 70.5
+ },
+ "ds004120__sub-70__ses-01__eeg__sub-70_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 114,
+  "n_elig": 40,
+  "n_pairs": 39,
+  "dur_min": 71.8
+ },
+ "ds004120__sub-70__ses-02__eeg__sub-70_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 92,
+  "n_elig": 40,
+  "n_pairs": 36,
+  "dur_min": 66.9
+ },
+ "ds004120__sub-71__ses-01__eeg__sub-71_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 135,
+  "n_elig": 34,
+  "n_pairs": 31,
+  "dur_min": 75.9
+ },
+ "ds004120__sub-72__ses-01__eeg__sub-72_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 31,
+  "n_elig": 23,
+  "n_pairs": 23,
+  "dur_min": 65.8
+ },
+ "ds004120__sub-73__ses-01__eeg__sub-73_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 19,
+  "n_pairs": 19,
+  "dur_min": 67.7
+ },
+ "ds004120__sub-73__ses-02__eeg__sub-73_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 16,
+  "n_elig": 13,
+  "n_pairs": 13,
+  "dur_min": 66.7
+ },
+ "ds004120__sub-74__ses-01__eeg__sub-74_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 42,
+  "n_elig": 26,
+  "n_pairs": 26,
+  "dur_min": 71.7
+ },
+ "ds004120__sub-74__ses-02__eeg__sub-74_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 47,
+  "n_elig": 31,
+  "n_pairs": 31,
+  "dur_min": 68.6
+ },
+ "ds004120__sub-75__ses-01__eeg__sub-75_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 162,
+  "n_elig": 34,
+  "n_pairs": 30,
+  "dur_min": 75.1
+ },
+ "ds004120__sub-75__ses-02__eeg__sub-75_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 163,
+  "n_elig": 36,
+  "n_pairs": 23,
+  "dur_min": 73.3
+ },
+ "ds004120__sub-76__ses-01__eeg__sub-76_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 34,
+  "n_elig": 25,
+  "n_pairs": 25,
+  "dur_min": 77.0
+ },
+ "ds004120__sub-77__ses-01__eeg__sub-77_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 28,
+  "n_elig": 14,
+  "n_pairs": 12,
+  "dur_min": 36.0
+ },
+ "ds004120__sub-77__ses-01__eeg__sub-77_ses-01_task-DriveWithSpeedChange_run-2_events.tsv": {
+  "n_dep": 38,
+  "n_elig": 19,
+  "n_pairs": 19,
+  "dur_min": 34.8
+ },
+ "ds004120__sub-77__ses-02__eeg__sub-77_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 21,
+  "n_elig": 13,
+  "n_pairs": 13,
+  "dur_min": 23.7
+ },
+ "ds004120__sub-77__ses-02__eeg__sub-77_ses-02_task-DriveWithSpeedChange_run-2_events.tsv": {
+  "n_dep": 115,
+  "n_elig": 17,
+  "n_pairs": 15,
+  "dur_min": 49.9
+ },
+ "ds004120__sub-78__ses-01__eeg__sub-78_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 40,
+  "n_elig": 21,
+  "n_pairs": 21,
+  "dur_min": 72.2
+ },
+ "ds004120__sub-79__ses-01__eeg__sub-79_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 26,
+  "n_elig": 22,
+  "n_pairs": 22,
+  "dur_min": 72.7
+ },
+ "ds004120__sub-80__ses-01__eeg__sub-80_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 114,
+  "n_elig": 34,
+  "n_pairs": 30,
+  "dur_min": 73.7
+ },
+ "ds004120__sub-81__ses-01__eeg__sub-81_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 57,
+  "n_elig": 31,
+  "n_pairs": 31,
+  "dur_min": 78.1
+ },
+ "ds004120__sub-81__ses-02__eeg__sub-81_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 44,
+  "n_elig": 33,
+  "n_pairs": 33,
+  "dur_min": 71.7
+ },
+ "ds004120__sub-82__ses-01__eeg__sub-82_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 3,
+  "n_pairs": 3,
+  "dur_min": 8.8
+ },
+ "ds004120__sub-83__ses-01__eeg__sub-83_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 6,
+  "n_elig": 5,
+  "n_pairs": 5,
+  "dur_min": 15.8
+ },
+ "ds004120__sub-83__ses-01__eeg__sub-83_ses-01_task-DriveWithSpeedChange_run-2_events.tsv": {
+  "n_dep": 55,
+  "n_elig": 30,
+  "n_pairs": 29,
+  "dur_min": 52.2
+ },
+ "ds004120__sub-83__ses-02__eeg__sub-83_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 71,
+  "n_elig": 40,
+  "n_pairs": 35,
+  "dur_min": 73.9
+ },
+ "ds004120__sub-84__ses-01__eeg__sub-84_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 178,
+  "n_elig": 36,
+  "n_pairs": 17,
+  "dur_min": 68.8
+ },
+ "ds004120__sub-84__ses-02__eeg__sub-84_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 213,
+  "n_elig": 29,
+  "n_pairs": 13,
+  "dur_min": 69.8
+ },
+ "ds004120__sub-85__ses-01__eeg__sub-85_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 148,
+  "n_elig": 30,
+  "n_pairs": 16,
+  "dur_min": 60.6
+ },
+ "ds004120__sub-86__ses-01__eeg__sub-86_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 118,
+  "n_elig": 35,
+  "n_pairs": 32,
+  "dur_min": 70.2
+ },
+ "ds004120__sub-86__ses-02__eeg__sub-86_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 116,
+  "n_elig": 40,
+  "n_pairs": 31,
+  "dur_min": 69.9
+ },
+ "ds004120__sub-87__ses-01__eeg__sub-87_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 154,
+  "n_elig": 37,
+  "n_pairs": 29,
+  "dur_min": 72.2
+ },
+ "ds004120__sub-88__ses-01__eeg__sub-88_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 280,
+  "n_elig": 16,
+  "n_pairs": 11,
+  "dur_min": 69.3
+ },
+ "ds004120__sub-89__ses-01__eeg__sub-89_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 121,
+  "n_elig": 38,
+  "n_pairs": 30,
+  "dur_min": 69.6
+ },
+ "ds004120__sub-90__ses-01__eeg__sub-90_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 145,
+  "n_elig": 40,
+  "n_pairs": 31,
+  "dur_min": 71.4
+ },
+ "ds004120__sub-91__ses-01__eeg__sub-91_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 124,
+  "n_elig": 36,
+  "n_pairs": 34,
+  "dur_min": 76.4
+ },
+ "ds004120__sub-92__ses-01__eeg__sub-92_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 53,
+  "n_elig": 34,
+  "n_pairs": 34,
+  "dur_min": 70.1
+ },
+ "ds004120__sub-93__ses-01__eeg__sub-93_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 127,
+  "n_elig": 40,
+  "n_pairs": 28,
+  "dur_min": 67.2
+ },
+ "ds004120__sub-93__ses-02__eeg__sub-93_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 111,
+  "n_elig": 40,
+  "n_pairs": 35,
+  "dur_min": 65.4
+ },
+ "ds004120__sub-93__ses-03__eeg__sub-93_ses-03_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 137,
+  "n_elig": 40,
+  "n_pairs": 28,
+  "dur_min": 67.4
+ },
+ "ds004120__sub-94__ses-01__eeg__sub-94_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 140,
+  "n_elig": 34,
+  "n_pairs": 28,
+  "dur_min": 69.3
+ },
+ "ds004120__sub-95__ses-01__eeg__sub-95_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 41,
+  "n_elig": 28,
+  "n_pairs": 25,
+  "dur_min": 69.5
+ },
+ "ds004120__sub-96__ses-01__eeg__sub-96_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 52,
+  "n_elig": 40,
+  "n_pairs": 40,
+  "dur_min": 69.3
+ },
+ "ds004120__sub-96__ses-02__eeg__sub-96_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 33,
+  "n_elig": 23,
+  "n_pairs": 23,
+  "dur_min": 69.2
+ },
+ "ds004120__sub-97__ses-01__eeg__sub-97_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 61,
+  "n_elig": 32,
+  "n_pairs": 29,
+  "dur_min": 55.8
+ },
+ "ds004120__sub-98__ses-01__eeg__sub-98_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 72,
+  "n_elig": 36,
+  "n_pairs": 35,
+  "dur_min": 69.9
+ },
+ "ds004120__sub-99__ses-01__eeg__sub-99_ses-01_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 167,
+  "n_elig": 37,
+  "n_pairs": 26,
+  "dur_min": 74.7
+ },
+ "ds004120__sub-99__ses-02__eeg__sub-99_ses-02_task-DriveWithSpeedChange_run-1_events.tsv": {
+  "n_dep": 273,
+  "n_elig": 14,
+  "n_pairs": 9,
+  "dur_min": 76.0
+ }
+}

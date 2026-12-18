@@ -1,0 +1,7 @@
+# Deviations from the pre-registration
+
+Logged before the affected results were seen.
+
+1. **Lorenz time scale (about 13:38 UTC, found in the synthetic dry run, before any real-data result).** The pre-registration says the flows' "spectral peak" is placed at 2/4/8/16 Hz. For Lorenz x the spectral maximum is the slow lobe switching (0.06 cycles per model time unit), which put the actual rotations above Nyquist at the higher levels. The Lorenz time scale is now set by its rotation frequency (spectral peak of the z component, ~1.3 cycles/unit), so its main rotation rhythm sits at 2/4/8/16 Hz like Rössler's. Rössler unchanged (peak of x).
+2. **UMF centre unusable (about 13:41 UTC, during the window build, no results yet).** All ds003029 UMF ictal runs (umf002-umf005; umf001's run too) have truncated .eeg files on OpenNeuro S3: e.g. umf002's ictal .eeg is 690,980 bytes (1.3 s of 129 channels at 1 kHz) while its markers sit at 87 s and 138 s. The UBM processor refuses them (filter longer than data). UMF is dropped from ds003029; K6 (leave-one-centre-out) therefore covers 3 centres (NIH, JHH, UMMC) and fires if AUC < 0.65 on 2 or more of the 3.
+3. **Correction to deviation 2 (logged at 14:20 UTC, after the first ds003029 results were printed).** UMF was not entirely lost: sub-umf001's ictal run was intact and gives 16 windows (1 patient). The other 4 UMF patients were dropped as described. So K6 shows 4 centres, but UMF (n = 1 patient, 16 windows) is too small to count. K6 is judged on NIH, JHH and UMMC as stated in deviation 2. No analysis was changed.

@@ -1,0 +1,201 @@
+{
+ "human": {
+  "n_recordings": 128,
+  "n_participants": 100,
+  "n_test_participants": 20,
+  "n_windows_train": 16736,
+  "n_windows_test": 4765,
+  "stage_counts": {
+   "W": 5085,
+   "N1": 3673,
+   "N2": 5120,
+   "N3": 2570,
+   "REM": 5053
+  }
+ },
+ "S1": {
+  "pass_": true,
+  "table": [
+   {
+    "features": "UBM",
+    "auc_wake_vs_N2N3": 0.9848106971153848,
+    "auc_wake_vs_N1N2N3": 0.9403203843765875,
+    "balanced_acc_5class": 0.7882854515235177
+   },
+   {
+    "features": "PERM",
+    "auc_wake_vs_N2N3": 0.9668843363667583,
+    "auc_wake_vs_N1N2N3": 0.8799893816673252,
+    "balanced_acc_5class": 0.6306332665075747
+   },
+   {
+    "features": "HAND",
+    "auc_wake_vs_N2N3": 0.9728070269574176,
+    "auc_wake_vs_N1N2N3": 0.8502554044138397,
+    "balanced_acc_5class": 0.6892565035307607
+   }
+  ]
+ },
+ "P1": {
+  "ubm": {
+   "analysis": "P1 UBM 20x Nichols pooled",
+   "n": 40,
+   "n_pos": 19,
+   "auc": 0.368421052631579,
+   "p_perm": 0.9396120775844831,
+   "ci_lo": 0.21303258145363407,
+   "ci_hi": 0.5338972431077691
+  },
+  "perm": {
+   "analysis": "PERM 20x Nichols pooled",
+   "n": 40,
+   "n_pos": 19,
+   "auc": 0.28571428571428575,
+   "p_perm": 0.9938012397520496,
+   "ci_lo": 0.13533834586466165,
+   "ci_hi": 0.4360902255639098
+  },
+  "hand": {
+   "analysis": "HAND 20x Nichols pooled",
+   "n": 40,
+   "n_pos": 19,
+   "auc": 0.7468671679197996,
+   "p_perm": 0.0023995200959808036,
+   "ci_lo": 0.5914786967418546,
+   "ci_hi": 0.8847744360902252
+  },
+  "margins": [
+   {
+    "comparison": "UBM - PERM",
+    "diff": 0.08270676691729323,
+    "ci_lo": -0.1303884711779449,
+    "ci_hi": 0.3057644110275689
+   },
+   {
+    "comparison": "UBM - HAND",
+    "diff": -0.3784461152882206,
+    "ci_lo": -0.6040726817042607,
+    "ci_hi": -0.14536340852130325
+   }
+  ],
+  "met": false
+ },
+ "P2": {
+  "aucs": {
+   "N2": 0.22727272727272727,
+   "npr1": 0.5444444444444444
+  },
+  "met": false
+ },
+ "P3": {
+  "analysis": "P3 UBM 20x Skora starved vs fasted",
+  "n": 12,
+  "n_pos": 6,
+  "auc": 0.3611111111111111,
+  "p_perm": 0.7998400319936013,
+  "ci_lo": 0.05555555555555556,
+  "ci_hi": 0.722916666666663
+ },
+ "electrode_spread": 0.3107769423558897,
+ "crop": {
+  "analysis": "twin5 crop to first 6 windows UBM 20x",
+  "n": 40,
+  "n_pos": 19,
+  "auc": 0.368421052631579,
+  "p_perm": 0.9396120775844831,
+  "ci_lo": 0.21303258145363407,
+  "ci_hi": 0.5338972431077691
+ },
+ "phase": [
+  {
+   "type": "independent",
+   "features": "HAND",
+   "mean": 0.4736842105263158,
+   "std": 0.008519665018534302,
+   "min": 0.46115288220551376,
+   "max": 0.48370927318295737
+  },
+  {
+   "type": "independent",
+   "features": "UBM",
+   "mean": 0.5546365914786968,
+   "std": 0.03920345725469356,
+   "min": 0.47619047619047616,
+   "max": 0.6140350877192983
+  },
+  {
+   "type": "joint",
+   "features": "HAND",
+   "mean": 0.4859649122807018,
+   "std": 0.01805168666418807,
+   "min": 0.44862155388471175,
+   "max": 0.5037593984962406
+  },
+  {
+   "type": "joint",
+   "features": "UBM",
+   "mean": 0.6659147869674186,
+   "std": 0.013211821438878474,
+   "min": 0.6466165413533835,
+   "max": 0.68671679197995
+  }
+ ],
+ "ris20": 0.6832298136645963,
+ "kills": [
+  {
+   "test": "K7 S1 human gate fails",
+   "fired": false,
+   "value": 0.9848106971153848,
+   "threshold": "AUC < 0.85"
+  },
+  {
+   "test": "K6 RIS-only positive control fails",
+   "fired": true,
+   "value": 0.6832298136645963,
+   "threshold": "AUC < 0.70"
+  },
+  {
+   "test": "K1a HAND >= UBM",
+   "fired": true,
+   "value": 0.7468671679197996,
+   "threshold": "UBM AUC 0.368"
+  },
+  {
+   "test": "K1b summary score >= UBM",
+   "fired": true,
+   "value": 0.9448621553884712,
+   "threshold": "UBM AUC 0.368"
+  },
+  {
+   "test": "K2 independent phase-rand within 0.05",
+   "fired": true,
+   "value": 0.5546365914786968,
+   "threshold": "> 0.318"
+  },
+  {
+   "test": "K3 effect only at non-primary speed",
+   "fired": false,
+   "value": "{\"5\": false, \"10\": false, \"20\": false, \"40\": false}",
+   "threshold": "20x fails, other passes"
+  },
+  {
+   "test": "K4 electrode-mapping spread > 0.10",
+   "fired": true,
+   "value": 0.3107769423558897,
+   "threshold": "> 0.10 (0.05-0.10 caps WEAK)"
+  },
+  {
+   "test": "K5 genotypes opposite sides of 0.5",
+   "fired": true,
+   "value": "{\"N2\": 0.22727272727272727, \"npr1\": 0.5444444444444444}",
+   "threshold": "opposite signs"
+  },
+  {
+   "test": "twin5 crop drop > 0.05",
+   "fired": false,
+   "value": 0.368421052631579,
+   "threshold": "< 0.318"
+  }
+ ],
+ "verdict": "NULL (not testable: pipeline stop)"
+}

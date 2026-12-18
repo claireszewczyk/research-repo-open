@@ -1,0 +1,4 @@
+# SHA-256 of pre-registration documents, computed 2026-12-16T13:27:58Z before any ds003570 EEG sample was downloaded
+d01b9a417ec865b75b452ec60439f90a1daa73a779fab480d16a829af87aa534  docs/preregistration.md
+f84620596a9cb3e7dc66deffe8c92ecea5e263bfc085e946f27bfc83ceadbd3d  docs/premortem.md
+297a1e7a7bfc34757e729da1686775a519ca7f809043400ee7baf5ddeb8dfdcb  docs/01_reviewers_and_twins.md

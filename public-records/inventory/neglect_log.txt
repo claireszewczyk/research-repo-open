@@ -1,0 +1,114 @@
+0 FAA Wildlife Strike Database {'openalex': 111, 'europepmc': 3, 'arxiv': 0, 'github': 7, 'pubmed': -1}
+1 Aviation Safety Reporting System {'openalex': 2003, 'europepmc': 101, 'arxiv': 3, 'github': 12, 'pubmed': 20}
+2 Service Difficulty Reporting System {'openalex': 30, 'europepmc': 0, 'arxiv': 0, 'github': 0, 'pubmed': -1}
+3 laser strike reports {'openalex': 4, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+4 UAS sightings report {'openalex': 90, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 3}
+5 mishandled wheelchairs {'openalex': 82, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+6 disability-related complaints airline {'openalex': 1, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+7 TSA claims data {'openalex': 8, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 27}
+8 TSA checkpoint throughput {'openalex': 3, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 2}
+9 highway-rail grade crossing accident {'openalex': 306, 'europepmc': 4, 'pubmed': 4, 'arxiv': 0, 'github': 1}
+10 rail equipment accident {'openalex': 72, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+11 railroad trespasser fatalities {'openalex': 7, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+12 PHMSA hazardous materials incident {'openalex': 4, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+13 PHMSA pipeline incident {'openalex': 56, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 4}
+14 NHTSA vehicle complaints {'openalex': 10, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 23}
+15 Standing General Order crash reporting {'openalex': 79, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+16 Fatality Analysis Reporting System {'openalex': 4401, 'europepmc': 851, 'pubmed': 452, 'arxiv': 11, 'github': 74}
+17 Motor Carrier Management Information System {'openalex': 357, 'europepmc': 7, 'pubmed': 5, 'arxiv': 0, 'github': 1}
+18 Travel Monitoring Analysis System {'openalex': 62, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+19 marine casualty MISLE {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+20 MarineCadastre AIS {'openalex': 29, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+21 CADORS {'openalex': 1355832, 'europepmc': 2, 'pubmed': 1, 'arxiv': 2, 'github': 28538}
+22 BAAC accidents corporels {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+23 OSHA severe injury reports {'openalex': 104, 'europepmc': 11, 'pubmed': 4, 'arxiv': 1, 'github': 8}
+24 MSHA accident injuries data {'openalex': 3, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+25 Fatality Assessment and Control Evaluation {'openalex': 722, 'europepmc': 81, 'pubmed': 42, 'arxiv': 0, 'github': 0}
+26 OSHA inspection data {'openalex': 45, 'europepmc': 9, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+27 Wage and Hour Division enforcement data {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+28 H-2A disclosure data {'openalex': 17, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+29 ETA 539 unemployment claims {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+30 SaferProducts.gov {'openalex': 43, 'europepmc': 5, 'pubmed': 1, 'arxiv': 1, 'github': 0}
+31 National Electronic Injury Surveillance System {'openalex': 3868, 'europepmc': 2068, 'pubmed': 1243, 'arxiv': 4, 'github': 11}
+32 CPSC recalls API {'openalex': 2, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+33 CFSAN Adverse Event Reporting System {'openalex': 100, 'europepmc': 38, 'pubmed': -1, 'arxiv': 0, 'github': 5}
+34 MAUDE database {'openalex': 3613, 'europepmc': 1263, 'pubmed': 570, 'arxiv': 3, 'github': 23}
+35 FDA drug shortages database {'openalex': 43, 'europepmc': 10, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+36 FDA enforcement reports food recalls {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+37 FSIS recall {'openalex': 128, 'europepmc': 7, 'pubmed': -1, 'arxiv': 0, 'github': 5}
+38 FDA warning letters {'openalex': 834, 'europepmc': 130, 'pubmed': 42, 'arxiv': 0, 'github': 22}
+39 heatstroke ambulance transport Japan {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+40 NNDSS weekly tables {'openalex': 6, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+41 National Wastewater Surveillance System {'openalex': 598, 'europepmc': 254, 'pubmed': 31, 'arxiv': 2, 'github': 2}
+42 nursing home deficiency citations {'openalex': 102, 'europepmc': 10, 'pubmed': 7, 'arxiv': 0, 'github': 0}
+43 Payroll-Based Journal {'openalex': 301, 'europepmc': 227, 'pubmed': 50, 'arxiv': 0, 'github': 17}
+44 BEACON beach advisories {'openalex': 3, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+45 Cyanobacteria Assessment Network {'openalex': 106, 'europepmc': 24, 'pubmed': 3, 'arxiv': 0, 'github': 0}
+46 RadNet {'openalex': 1271, 'europepmc': 539, 'pubmed': 182, 'arxiv': 8, 'github': 103}
+47 Iowa Environmental Mesonet {'openalex': 1232, 'europepmc': 84, 'pubmed': -1, 'arxiv': 0, 'github': 11}
+48 Local Storm Reports {'openalex': 197, 'europepmc': 4, 'pubmed': -1, 'arxiv': 0, 'github': 12}
+49 Hazard Mapping System smoke {'openalex': 57, 'europepmc': 21, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+50 Kp index {'openalex': 7697, 'europepmc': 253, 'pubmed': 44, 'arxiv': 23, 'github': 89}
+51 neutron monitor database NMDB {'openalex': 270, 'europepmc': 6, 'pubmed': -1, 'arxiv': 1, 'github': 1}
+52 GOES X-ray flare {'openalex': 194, 'europepmc': 3, 'pubmed': -1, 'arxiv': 6, 'github': 2}
+53 Did You Feel It {'openalex': 59513, 'europepmc': 14907, 'pubmed': -1, 'arxiv': 3, 'github': 269}
+54 seismic ambient noise human activity {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+55 high tide flooding NOAA tide gauge {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+56 USGS groundwater levels NWIS {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+57 CoCoRaHS {'openalex': 776, 'europepmc': 28, 'pubmed': 1, 'arxiv': 0, 'github': 28}
+58 mPING {'openalex': 3009, 'europepmc': 285, 'pubmed': 53, 'arxiv': 1, 'github': 147}
+59 Blitzortung {'openalex': 177, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 92}
+60 Geostationary Lightning Mapper {'openalex': 1148, 'europepmc': 47, 'pubmed': 17, 'arxiv': 7, 'github': 10}
+61 EPA UV index {'openalex': 13, 'europepmc': 3, 'pubmed': -1, 'arxiv': 0, 'github': 5}
+62 OE-417 {'openalex': 181, 'europepmc': 8, 'pubmed': 1, 'arxiv': 0, 'github': 2}
+63 EAGLE-I {'openalex': 3193, 'europepmc': 217, 'pubmed': 20, 'arxiv': 9, 'github': 316}
+64 EIA-861 reliability SAIDI {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+65 National Inventory of Dams {'openalex': 858, 'europepmc': 60, 'pubmed': -1, 'arxiv': 0, 'github': 11}
+66 HABSOS Karenia brevis {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+67 NOAA commercial fisheries landings {'openalex': 6, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+68 USDA Market News {'openalex': 321, 'europepmc': 10, 'pubmed': -1, 'arxiv': 0, 'github': 6}
+69 honey bee colonies NASS {'openalex': 1, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+70 bird collisions McCormick Place {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+71 dBird {'openalex': 288, 'europepmc': 79, 'pubmed': 6, 'arxiv': 0, 'github': 53}
+72 Bird Banding Laboratory encounter {'openalex': 1, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+73 California Roadkill Observation System {'openalex': 43, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+74 eBird {'openalex': 28191, 'europepmc': 1219, 'pubmed': 173, 'arxiv': 24, 'github': 1307}
+75 iNaturalist {'openalex': 58272, 'europepmc': 2534, 'pubmed': 347, 'arxiv': 149, 'github': 1461}
+76 Individuals and Households Program valid registrations {'openalex': 10, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+77 NFIP redacted claims {'openalex': 85, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+78 SBA disaster loan data {'openalex': 14, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+79 consumer complaint database CFPB {'openalex': 9, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+80 Do Not Call complaint data {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 2}
+81 SNAP retailer historical {'openalex': 1, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+82 IRS migration data {'openalex': 130, 'europepmc': 19, 'pubmed': -1, 'arxiv': 0, 'github': 10}
+83 HUD Fair Market Rents {'openalex': 148, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 16}
+84 Eviction Tracking System {'openalex': 39, 'europepmc': 6, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+85 PBGC unclaimed pensions {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+86 Seattle Public Library checkouts {'openalex': 3, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 10}
+87 Public Libraries Survey {'openalex': 564, 'europepmc': 10, 'pubmed': -1, 'arxiv': 0, 'github': 17}
+88 Chronicling America {'openalex': 2233, 'europepmc': 15, 'pubmed': -1, 'arxiv': 8, 'github': 84}
+89 Bills of Mortality {'openalex': 4150, 'europepmc': 1190, 'pubmed': 42, 'arxiv': 0, 'github': 4}
+90 CLIWOC {'openalex': 210, 'europepmc': 8, 'pubmed': -1, 'arxiv': 0, 'github': 11}
+91 Life-Saving Service annual report {'openalex': 4, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+92 Smithsonian Open Access {'openalex': 76, 'europepmc': 3, 'pubmed': -1, 'arxiv': 0, 'github': 20}
+93 iDigBio {'openalex': 1342, 'europepmc': 423, 'pubmed': 42, 'arxiv': 1, 'github': 99}
+94 Wikipedia page views {'openalex': 1105, 'europepmc': 106, 'pubmed': 17, 'arxiv': 15, 'github': 95}
+95 regulations.gov comments {'openalex': 49, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 5}
+96 NIH RePORTER {'openalex': 1732, 'europepmc': 1139, 'pubmed': 190, 'arxiv': 3, 'github': 83}
+97 311 service requests {'openalex': 413, 'europepmc': 24, 'pubmed': 6, 'arxiv': 7, 'github': 667}
+98 NYC dog bite data {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+99 Austin Animal Center {'openalex': 25, 'europepmc': 3, 'pubmed': -1, 'arxiv': 0, 'github': 181}
+100 Chicago building violations {'openalex': 2, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 7}
+101 TTC subway delay {'openalex': 5, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 99}
+102 London Fire Brigade animal rescue {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 4}
+103 data.police.uk {'openalex': 196, 'europepmc': 26, 'pubmed': -1, 'arxiv': 0, 'github': 75}
+104 DansMaRue {'openalex': 28, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 31}
+105 NUFORC {'openalex': 75, 'europepmc': 2, 'pubmed': -1, 'arxiv': 0, 'github': 126}
+106 NPS visitor use statistics {'openalex': 38, 'europepmc': 5, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+107 national park visitor deaths {'openalex': 0, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+108 Coast Guard search and rescue statistics {'openalex': 6, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 0}
+109 Federal Register API {'openalex': 39, 'europepmc': 1, 'pubmed': -1, 'arxiv': 0, 'github': 30}
+110 USAspending {'openalex': 309, 'europepmc': 11, 'pubmed': 5, 'arxiv': 0, 'github': 449}
+111 BLS average price data {'openalex': 10, 'europepmc': 0, 'pubmed': -1, 'arxiv': 0, 'github': 1}
+112 National Drug Code Directory {'openalex': 436, 'europepmc': 165, 'pubmed': 13, 'arxiv': 0, 'github': 6}
+113 Medicare Part D prescriber {'openalex': 460, 'europepmc': 113, 'pubmed': 53, 'arxiv': 0, 'github': 32}

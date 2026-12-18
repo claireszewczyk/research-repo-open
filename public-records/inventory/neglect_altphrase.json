@@ -1,0 +1,254 @@
+{
+ "D003": {
+  "phrase": "Service Difficulty Report",
+  "openalex": 197,
+  "europepmc": 0,
+  "github": 14
+ },
+ "D004": {
+  "phrase": "laser illumination aircraft",
+  "openalex": 0,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D007": {
+  "phrase": "air travel disability complaints",
+  "openalex": 1,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D009": {
+  "phrase": "TSA throughput",
+  "openalex": 10,
+  "europepmc": 3,
+  "github": 13
+ },
+ "D012": {
+  "phrase": "railroad trespass",
+  "openalex": 196,
+  "europepmc": 1,
+  "github": 2
+ },
+ "D013": {
+  "phrase": "hazardous materials incident report",
+  "openalex": 155,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D020": {
+  "phrase": "MISLE",
+  "openalex": 143181,
+  "europepmc": 53,
+  "github": 454
+ },
+ "D021": {
+  "phrase": "AIS vessel traffic",
+  "openalex": 151,
+  "europepmc": 15,
+  "github": 19
+ },
+ "D023": {
+  "phrase": "BAAC",
+  "openalex": 4595,
+  "europepmc": 280,
+  "github": 748
+ },
+ "D025": {
+  "phrase": "MSHA accident",
+  "openalex": 174,
+  "europepmc": 22,
+  "github": 3
+ },
+ "D028": {
+  "phrase": "WHISARD",
+  "openalex": 10,
+  "europepmc": 0,
+  "github": 4
+ },
+ "D029": {
+  "phrase": "H-2A",
+  "openalex": 27056,
+  "europepmc": 3918,
+  "github": 884
+ },
+ "D030": {
+  "phrase": "ETA 539",
+  "openalex": 22,
+  "europepmc": 3,
+  "github": 2
+ },
+ "D033": {
+  "phrase": "CPSC recall",
+  "openalex": 107,
+  "europepmc": 6,
+  "github": 48
+ },
+ "D037": {
+  "phrase": "FDA enforcement report",
+  "openalex": 144,
+  "europepmc": 18,
+  "github": 4
+ },
+ "D040": {
+  "phrase": "Fire and Disaster Management Agency",
+  "openalex": 1750,
+  "europepmc": 410,
+  "github": 0
+ },
+ "D041": {
+  "phrase": "NNDSS",
+  "openalex": 4033,
+  "europepmc": 1112,
+  "github": 44
+ },
+ "D045": {
+  "phrase": "BEACON EPA beach",
+  "openalex": 1,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D055": {
+  "phrase": "seismic noise COVID lockdown",
+  "openalex": 0,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D056": {
+  "phrase": "high tide flooding",
+  "openalex": 5440,
+  "europepmc": 75,
+  "github": 15
+ },
+ "D057": {
+  "phrase": "NWIS groundwater",
+  "openalex": 46,
+  "europepmc": 0,
+  "github": 1
+ },
+ "D062": {
+  "phrase": "UV index forecast",
+  "openalex": 258,
+  "europepmc": 22,
+  "github": 6
+ },
+ "D065": {
+  "phrase": "EIA-861",
+  "openalex": 693,
+  "europepmc": 14,
+  "github": 18
+ },
+ "D067": {
+  "phrase": "HABSOS",
+  "openalex": 75,
+  "europepmc": 8,
+  "github": 4
+ },
+ "D068": {
+  "phrase": "fisheries landings",
+  "openalex": 9094,
+  "europepmc": 313,
+  "github": 13
+ },
+ "D070": {
+  "phrase": "honey bee colonies",
+  "openalex": 19338,
+  "europepmc": 2896,
+  "github": 21
+ },
+ "D071": {
+  "phrase": "McCormick Place",
+  "openalex": 1314,
+  "europepmc": 164,
+  "github": 2
+ },
+ "D073": {
+  "phrase": "Bird Banding Laboratory",
+  "openalex": 1202,
+  "europepmc": 209,
+  "github": 0
+ },
+ "D077": {
+  "phrase": "Individuals and Households Program",
+  "openalex": 245,
+  "europepmc": 13,
+  "github": 1
+ },
+ "D079": {
+  "phrase": "SBA disaster loans",
+  "openalex": 262,
+  "europepmc": 5,
+  "github": 7
+ },
+ "D080": {
+  "phrase": "Consumer Complaint Database",
+  "openalex": 281,
+  "europepmc": 8,
+  "github": 88
+ },
+ "D081": {
+  "phrase": "Do Not Call Registry complaints",
+  "openalex": 6,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D082": {
+  "phrase": "SNAP retailer",
+  "openalex": 368,
+  "europepmc": 50,
+  "github": 13
+ },
+ "D086": {
+  "phrase": "PBGC unclaimed",
+  "openalex": 0,
+  "europepmc": 0,
+  "github": 0
+ },
+ "D087": {
+  "phrase": "Seattle Public Library",
+  "openalex": 1175,
+  "europepmc": 13,
+  "github": 62
+ },
+ "D092": {
+  "phrase": "Life-Saving Service",
+  "openalex": 2298,
+  "europepmc": 124,
+  "github": 8
+ },
+ "D099": {
+  "phrase": "dog bite NYC",
+  "openalex": 0,
+  "europepmc": 0,
+  "github": 3
+ },
+ "D101": {
+  "phrase": "Chicago building code violations",
+  "openalex": 3,
+  "europepmc": 1,
+  "github": 2
+ },
+ "D103": {
+  "phrase": "London Fire Brigade",
+  "openalex": 933,
+  "europepmc": 78,
+  "github": 121
+ },
+ "D108": {
+  "phrase": "national park deaths",
+  "openalex": 36,
+  "europepmc": 0,
+  "github": 2
+ },
+ "D109": {
+  "phrase": "Coast Guard search and rescue",
+  "openalex": 269,
+  "europepmc": 9,
+  "github": 2
+ },
+ "D112": {
+  "phrase": "BLS average price",
+  "openalex": 27,
+  "europepmc": 0,
+  "github": 2
+ }
+}

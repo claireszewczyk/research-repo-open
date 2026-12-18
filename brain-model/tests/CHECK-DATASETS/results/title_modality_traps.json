@@ -1,0 +1,114 @@
+[
+ [
+  "ds000116",
+  [
+   "anat",
+   "func"
+  ],
+  17,
+  "Auditory and Visual Oddball EEG-fMRI"
+ ],
+ [
+  "ds000201",
+  [
+   "anat",
+   "beh",
+   "dwi",
+   "fmap",
+   "func"
+  ],
+  86,
+  "The Stockholm Sleepy Brain Study: Effects of Sleep Deprivation on Cognitive and Emotional "
+ ],
+ [
+  "ds002739",
+  [
+   "anat",
+   "func"
+  ],
+  24,
+  "Simultaneous EEG-fMRI - Confidence in perceptual decisions"
+ ],
+ [
+  "ds003826",
+  [
+   "anat"
+  ],
+  136,
+  "Structural (t1) images of 136 young healthy adults; study of effects of chronotype, sleep "
+ ],
+ [
+  "ds003838",
+  [
+   "beh"
+  ],
+  86,
+  "EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span tas"
+ ],
+ [
+  "ds004731",
+  [
+   "anat",
+   "pet"
+  ],
+  35,
+  "Rates of cerebral protein synthesis and memory formation during sleep"
+ ],
+ [
+  "ds004733",
+  [
+   "anat",
+   "pet"
+  ],
+  18,
+  "Rates of cerebral protein synthesis in stages of sleep"
+ ],
+ [
+  "ds004798",
+  [
+   "anat",
+   "fmap",
+   "func"
+  ],
+  15,
+  "fMRI data for: Multimodal single-neuron, intracranial EEG, and fMRI brain responses during"
+ ],
+ [
+  "ds005346",
+  [
+   "anat",
+   "func"
+  ],
+  60,
+  "Naturalistic fMRI and MEG recordings during viewing of a reality TV show"
+ ],
+ [
+  "ds005533",
+  [
+   "anat"
+  ],
+  9,
+  "High-quality multimodal MRI with simultaneous EEG using conductive ink and polymer-thick f"
+ ],
+ [
+  "ds005589",
+  [],
+  32,
+  "A multi-subject and multi-session EEG dataset for modelling human visual object recognitio"
+ ],
+ [
+  "ds007327",
+  [],
+  35,
+  "Basketball Motor Imagery EEG Dataset"
+ ],
+ [
+  "ds007761",
+  [
+   "anat",
+   "func"
+  ],
+  15,
+  "Cortex-specific inversion of visual responses during sleep"
+ ]
+]

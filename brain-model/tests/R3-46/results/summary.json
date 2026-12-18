@@ -1,0 +1,75 @@
+{
+ "code_map_standard_ok": false,
+ "code_map_override_A6": true,
+ "n_human_recordings": 128,
+ "n_human_pids": 100,
+ "n_train_windows": 45031,
+ "n_test_windows": 9997,
+ "K5_auc_ubm": 0.9159156627471083,
+ "K5_pass": true,
+ "n_mediums": 13,
+ "mean_d": {
+  "ubm": 0.031657256047415455,
+  "hand": -0.005575585996923157,
+  "perm": 0.03366707547721513
+ },
+ "median_d": {
+  "ubm": 0.004147953043381374,
+  "hand": -0.0003994647413492203,
+  "perm": 0.021592953552802413
+ },
+ "P1_wilcoxon_p": 0.1527099609375,
+ "P1_wilcoxon_pass": false,
+ "hand_wilcoxon_p": 0.6822509765625,
+ "perm_wilcoxon_p": 0.02392578125,
+ "boot_ubm_minus_hand_CI": [
+  0.0007657808427333847,
+  0.09038480412695363
+ ],
+ "boot_vs_hand_pass": true,
+ "boot_ubm_minus_perm_CI": [
+  -0.03886045442884202,
+  0.043027528384673955
+ ],
+ "boot_vs_perm_pass": false,
+ "K1_hand_ge_ubm": false,
+ "shuffle_null_sessions_used": 21,
+ "shuffle_null_p": 0.0008,
+ "K4_sign_flip": false,
+ "K2_mean_d80": 0.029107265246029083,
+ "K2_p80": 0.2486572265625,
+ "K2_pass": false,
+ "alpha_n_mediums": 13,
+ "alpha_mean_d": 0.028071194076731514,
+ "alpha_p": 0.2486572265625,
+ "alpha_pass": false,
+ "alpha_windows_kept": {
+  "rest": 2272,
+  "trance": 1874
+ },
+ "alpha_windows_before": {
+  "rest": 2541,
+  "trance": 2003
+ },
+ "K3_coef": 0.034508968982916124,
+ "K3_p": 0.0017556018118395549,
+ "K3_block_index_coef": -0.0035846844883312802,
+ "K3_line_coef": -0.0021117479395967513,
+ "K3_pass": true,
+ "P3_n": 9,
+ "P3_median_d": -0.02173510193824768,
+ "P3_p_two_sided": 0.42578125,
+ "P3_same_sign": false,
+ "P3_median_d_hand": -0.05817037324110667,
+ "P3_median_d_perm": -0.05113861213127772,
+ "K6_opposite": true,
+ "twin4_auc_trance_vs_drowsy": 0.9931720757421861,
+ "twin4_auc_rest_vs_drowsy": 0.9790603383507344,
+ "twin4_pass": true,
+ "twin4_uninformative": true,
+ "twin4_cosine_trance_rest_vs_drowsy_alert": 0.3331061601638794,
+ "P2_EXPLORATORY_n": 13,
+ "P2_EXPLORATORY_mean_rho": -0.016431394640605154,
+ "P2_EXPLORATORY_t_p": 0.9143039007533025,
+ "verdict": "KILLED"
+}

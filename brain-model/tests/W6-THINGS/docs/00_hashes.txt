@@ -1,0 +1,12 @@
+1bd704c1e21da7d1bddb9132240bd8297eecc8544e85f5fa0ce03b948ce6860a  docs/preregistration.md
+0cb216c62c73f5e8035112a02a6a3e94a2521ae04546cfbaddc6a1acf8ae6891  docs/premortem.md
+fa77e10a87d1e638bc3b68d0014f9b295d3348ca3672f259a7f9885f7b1c7f87  code/tcommon.py
+0a5d400015862d19117a1df480eebc75d557ffd9a954158698ab997763d7e81f  code/extract.py
+f89f4f6da71ddf574a070fe57129502f0aa36133523931905c17c9987381b29c  code/analyze.py
+2dc3cd99a93a39b70d638144fdfdaa92d3bf916d8d5d24aecf119a0c95f5568a  code/targets.py
+hashed 2026-12-17T22:57:47Z before any real fit
+4ae78471b2ac2efeb6e986b779068027b93cecb8093cc05a84a27a2d1e8a1501  code/tcommon.py  (after D1 chunking fix, 22:58Z, still before any fit)
+8e535b61efd780c1a7dd682f2333935e686ce39346208dde6c62822e0ccf7d3a  code/analyze.py (after D2)
+609a7418e26ede30dfb90b626c8a0bc2eed59c9594cdd33169081df0bf4c075f  code/analyze.py (hubness diagnostic added before sub-03 fit)
+c907f4d26341ca43f9a4a3f5379836a65da794de4b63f218dc52d7d54ed3ffca  tcommon.py 5b0a4a7c14424731077e83b0106c6dca318a06da36c8718da4e053117f10de35  extract.py  (after D4)
+9de7c5c0cb5827e2865c5ad365bab29948ed5a6b06859ec79641e87b076219fa  code/analyze.py (after D5)

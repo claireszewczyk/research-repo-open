@@ -1,0 +1,9 @@
+ee86d2e28ae090916d959f956e808027c9165be628375a6048c0baae00ef75bb  docs/04_preregistration.md
+ff74da80e1271e69401937dc12db89f703a95a028efec7ec0ce217fdaaf93790  docs/year_selection.md
+# hashed 2026-12-16T13:34:29Z, before any waveform download
+1a3094b21bd7c1ea357cc1fbec2e2fe0161dcaab9bec05ee46b42ed704cd3f89  docs/05_deviations.md
+2b655c74b5f2e1d0fb8ae341aa2f62106c9edd4a1bd84286829beaeaf305dab6  docs/06_results.md
+bbfc71d38af2501b1d28530c4e68cbf60498ed80fd41d9d627babcb1cc902cd5  docs/07_verdict.md
+f174ac1b984c74e25a9b2d08288b0875f0c3bd4b14682c88ff0e34c7b9445d1d  results/main_tests.csv
+aff48c0165b564d807f23530777e5108d4bbc4f49fc2b86424dddf94482f1b06  results/main_summary.json
+# later docs hashed 2026-12-16T15:23:27Z

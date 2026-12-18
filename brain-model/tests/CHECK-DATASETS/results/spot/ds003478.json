@@ -1,0 +1,123 @@
+{
+ "id": "ds003478",
+ "started": "2026-12-16T17:22:51Z",
+ "n_candidate_data_files": 243,
+ "picked": [
+  {
+   "key": "ds003478/sub-001/eeg/sub-001_task-Rest_run-02_eeg.set",
+   "payload_bytes": 49540368
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds003478/sub-001/eeg/sub-001_task-Rest_run-02_eeg.set",
+   "listing": 939816,
+   "head": 939816,
+   "downloaded": 939816,
+   "match": true
+  },
+  {
+   "key": "ds003478/sub-001/eeg/sub-001_task-Rest_run-02_eeg.fdt",
+   "listing": 48600552,
+   "head": 48600552,
+   "downloaded": 48600552,
+   "match": true
+  },
+  {
+   "key": "ds003478/sub-001/eeg/sub-001_task-Rest_run-02_events.tsv",
+   "listing": 36605,
+   "head": 36605,
+   "downloaded": 36605,
+   "match": true
+  },
+  {
+   "key": "ds003478/sub-001/eeg/sub-001_task-Rest_run-02_channels.tsv",
+   "listing": 778,
+   "head": 778,
+   "downloaded": 778,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "set+fdt",
+   "expected_bytes": 48600552,
+   "actual_bytes": 48600552,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": " channels.tsv types applied to 0/66 (exact name match: 66)",
+   "n_channels": 66,
+   "n_data_channels": 66,
+   "sfreq": 500.0,
+   "duration_s": 368.2,
+   "ch_types": [
+    "eeg"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "sample",
+   "trial_type",
+   "response_time",
+   "stim_file",
+   "value"
+  ],
+  "n_rows": 633,
+  "label_column": "trial_type",
+  "value_counts": {
+   "EC": 304,
+   "EO": 304
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 39
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 8,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "EC",
+   "EO"
+  ]
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 11.0
+}

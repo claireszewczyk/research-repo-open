@@ -1,0 +1,8 @@
+{
+ "enc": "small",
+ "readout": "b",
+ "auc_orig": 0.8846661799970957,
+ "auc_iaaft_ictal_vs_nonseizure": 0.8731323074024797,
+ "retention": 0.9869624578678322,
+ "K1_fires": true
+}

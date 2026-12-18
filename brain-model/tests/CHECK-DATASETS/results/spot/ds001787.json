@@ -1,0 +1,122 @@
+{
+ "id": "ds001787",
+ "started": "2026-12-16T17:23:58Z",
+ "n_candidate_data_files": 40,
+ "picked": [
+  {
+   "key": "ds001787/sub-011/ses-01/eeg/sub-011_ses-01_task-meditation_eeg.bdf",
+   "payload_bytes": 167014656
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds001787/sub-011/ses-01/eeg/sub-011_ses-01_task-meditation_eeg.bdf",
+   "listing": 167014656,
+   "head": 167014656,
+   "downloaded": 167014656,
+   "match": true
+  },
+  {
+   "key": "ds001787/sub-011/ses-01/eeg/sub-011_ses-01_task-meditation_events.tsv",
+   "listing": 4719,
+   "head": 4719,
+   "downloaded": 4719,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 2718,
+   "expected_bytes": 167014656,
+   "actual_bytes": 167014656,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "description": null,
+   "n_channels": 80,
+   "n_data_channels": 79,
+   "sfreq": 256.0,
+   "duration_s": 2718.0,
+   "ch_types": [
+    "eeg",
+    "stim"
+   ],
+   "flat_fraction_mid60s": 0.02531645569620253,
+   "first_channels": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "response_time",
+   "sample",
+   "value"
+  ],
+  "n_rows": 88,
+  "label_column": "trial_type",
+  "value_counts": {
+   "response": 65,
+   "stimulus": 22,
+   "STATUS": 1
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 88
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 2,
+   "biosemi_ABCD_names": true,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "response",
+   "stimulus"
+  ],
+  "n": [
+   65,
+   22
+  ],
+  "bal_acc": 0.703,
+  "ci95": [
+   0.578,
+   0.815
+  ],
+  "null_mean": 0.498,
+  "null_95": 0.561,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 135.5
+}

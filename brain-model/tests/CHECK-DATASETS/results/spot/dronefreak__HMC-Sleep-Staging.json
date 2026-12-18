@@ -1,0 +1,58 @@
+{
+ "id": "dronefreak/HMC-Sleep-Staging",
+ "source": "huggingface-mirror (owner approved)",
+ "reader": "mirrorcheck.py",
+ "started": "2026-12-16T20:16:42Z",
+ "size_checks": [
+  {
+   "key": "samples/train-00000-of-00001.parquet",
+   "listing": 15265915,
+   "downloaded": 15265915,
+   "match": true
+  }
+ ],
+ "size_ok": true,
+ "n_rows": 60,
+ "label_column": "stage",
+ "sfreq": 256.0,
+ "channels": [
+  "EEG F4-M1",
+  "EEG C4-M1",
+  "EEG O2-M1",
+  "EEG C3-M2",
+  "EMG chin",
+  "EOG E1-M2",
+  "EOG E2-M2",
+  "ECG"
+ ],
+ "recordings": 26,
+ "labels": {
+  "value_counts": {
+   "N2": 12,
+   "N1": 12,
+   "W": 12,
+   "N3": 12,
+   "R": 12
+  }
+ },
+ "ubm": {
+  "ok": true,
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "seconds_given": 90.0
+ },
+ "sanity": {
+  "eligible": false,
+  "reason": "fewer than 15 epochs in a class",
+  "classes": [
+   "N1",
+   "N2"
+  ],
+  "note": "sample epochs drawn across recordings (not within one file)"
+ },
+ "status": "FULL PASS",
+ "seconds": 6.4
+}

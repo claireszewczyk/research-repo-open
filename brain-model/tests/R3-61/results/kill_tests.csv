@@ -1,0 +1,10 @@
+test,fired,value,threshold
+K7 S1 human gate fails,False,0.9848106971153848,AUC < 0.85
+K6 RIS-only positive control fails,True,0.6832298136645963,AUC < 0.70
+K1a HAND >= UBM,True,0.7468671679197996,UBM AUC 0.368
+K1b summary score >= UBM,True,0.9448621553884712,UBM AUC 0.368
+K2 independent phase-rand within 0.05,True,0.5546365914786968,> 0.318
+K3 effect only at non-primary speed,False,"{""5"": false, ""10"": false, ""20"": false, ""40"": false}","20x fails, other passes"
+K4 electrode-mapping spread > 0.10,True,0.3107769423558897,> 0.10 (0.05-0.10 caps WEAK)
+K5 genotypes opposite sides of 0.5,True,"{""N2"": 0.22727272727272727, ""npr1"": 0.5444444444444444}",opposite signs
+twin5 crop drop > 0.05,False,0.368421052631579,< 0.318

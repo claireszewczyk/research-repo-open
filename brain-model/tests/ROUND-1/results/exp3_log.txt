@@ -1,0 +1,170 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-09 22:19:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:19:56 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:19:58 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:02 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:04 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:08 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:14 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:17 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:21 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:30 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:35 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:45 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:47 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:49 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:52 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:20:59 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:21:01 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:21:06 - INFO - neuralset.extractors.neuro:864 - Applying notch filter with notch_freqs=[50.0, 60.0, 100.0, 120.0]
+2026-12-09 22:21:08.610 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:08.621 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:08.634 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:08.648 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:12.917 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:12.934 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:12.949 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-09 22:21:12.964 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+DATA_DIR/ubenv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 10 leaked semlock objects to clean up at shutdown: {'/loky-1521-mwajd7pu': 1, '/loky-1521-02zhqsf9': 1, '/loky-1521-3jbd2spe': 1, '/loky-1521-es7uby6x': 1, '/loky-1521-46q10fhv': 1, '/loky-1521-edxegxhs': 1, '/loky-1521-prl16dv3': 1, '/loky-1521-dqk1giym': 1, '/loky-1521-qytbzgo1': 1, '/loky-1521-t1jury1x': 1}
+  warnings.warn(
+DATA_DIR/ubenv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 55 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_1521_e501accc8e444257a0e89524fe3a3ed3_384ce39e1f7a47bab5bfdb1d92a3016f': 1, '/dev/shm/joblib_memmapping_folder_1521_ceaef01b7180419584800d5505aee54b_ed5e29401208401491b7284b9f22d4ff': 1, '/dev/shm/joblib_memmapping_folder_1521_ad7b6d31e7a44e8baa5adaa8e50144a7_3884f6b881024d67a5e1fc8f20787621': 1, '/dev/shm/joblib_memmapping_folder_1521_5de104da1bd64057972dfaca0e347f67_d087e879961f431b874fc1f4472eed81': 1, '/dev/shm/joblib_memmapping_folder_1521_cededa952d034336a639429dcf7217d1_e73dd20be6ae4e73819e748af955c585': 1, '/dev/shm/joblib_memmapping_folder_1521_672502509a474db6b868a04c1131e91c_7903ad5293994d50bc09d3c02242bcb0': 1, '/dev/shm/joblib_memmapping_folder_1521_5c317ec09b61437e8875cfc82233b00c_90d5a90a56064219a7872141b7b8f85f': 1, '/dev/shm/joblib_memmapping_folder_1521_6f91bbaa65ae43a28840f2c58bd3de8f_2415d34deba745b18456ee4e32f1c991': 1, '/dev/shm/joblib_memmapping_folder_1521_a9bdda5f2285470298cfa447ab498f2e_afda8a8659a245f899357464765b8099': 1, '/dev/shm/joblib_memmapping_folder_1521_31168cdcb7534e06beeafa4ffeb7d366_3320baef654648da892774aa6e96a1e0': 1, '/dev/shm/joblib_memmapping_folder_1521_fa195002172449088a76e4da66cde9e9_fe285a9d6583403989b34fe5bcea2b72': 1, '/dev/shm/joblib_memmapping_folder_1521_c297c6fe8cf141a59df2992addd52355_7dc768cf7e6441ae8ccf863388fa6cdd': 1, '/dev/shm/joblib_memmapping_folder_1521_d9101bf794034fa196878885fa73fc25_c982b45f1dd84b9bbd2ccf8384a08ac8': 1, '/dev/shm/joblib_memmapping_folder_1521_e9708c8656854c1da452bb87ad55a4e2_940268ed1c7140cda599889330658fcc': 1, '/dev/shm/joblib_memmapping_folder_1521_49e8b68490e24324a4280508ddda1e0e_a3f4dbeddab3491ab67b46e20893e14d': 1, '/dev/shm/joblib_memmapping_folder_1521_f087046c44c2425bb203ba5912656b64_583a592b9b5740119603970f9c0629c9': 1, '/dev/shm/joblib_memmapping_folder_1521_b5abc4d5eaaa4ced84a67225aeb4f9a5_686bc8f0d27a4ba0a38181cd8da322c0': 1, '/dev/shm/joblib_memmapping_folder_1521_a4468d626cde4b07a7d5cb23cb0ab09d_c72bafa2bc3b40ec9002d85663a34cd3': 1, '/dev/shm/joblib_memmapping_folder_1521_bb3eab433dc144708dfcf10aba32b42b_41b09c55287c4a90aecb00ae5ad55d8d': 1, '/dev/shm/joblib_memmapping_folder_1521_1e8dcc25222c40aca18145561f32f584_c3cd0488d2544271aea201eef0eef0b7': 1, '/dev/shm/joblib_memmapping_folder_1521_be4ba4368d90418ab99a8b39ad56ae87_3fca6f42eab24780b06ab9f75e0dea9b': 1, '/dev/shm/joblib_memmapping_folder_1521_641603f5042240179a2a1bf5ace25ec9_3b0bdcfbd7a4447698e5879630cd406c': 1, '/dev/shm/joblib_memmapping_folder_1521_ae98f284b94c46b89b3dd2c6edb7d456_310fbbd7f0f84eb19df082cfd49d7d3b': 1, '/dev/shm/joblib_memmapping_folder_1521_7fcfc33f567744728f81fddc7402013d_fd847a860ea24ffd951730b430db4c10': 1, '/dev/shm/joblib_memmapping_folder_1521_3d5dece42ad6436ea63741fac68102f1_9f29791569814f5c8ef0a9de7593380e': 1, '/dev/shm/joblib_memmapping_folder_1521_9a8593f8c854458ab5d27921f0546f7a_d0b25432ce8a4c27b45d5ed5a6fbba78': 1, '/dev/shm/joblib_memmapping_folder_1521_60c07028c0484597a6422a23ae642e97_939625a61bb149d5bb640c610cfd7528': 1, '/dev/shm/joblib_memmapping_folder_1521_59a1da997e8a477e82f7032464160ccf_ebd345e62d674654a39534e810a195df': 1, '/dev/shm/joblib_memmapping_folder_1521_7d4b80fd57e64ce6b3d5eb9e384c26f9_f3ed76e0625746ba922fa9381a476b76': 1, '/dev/shm/joblib_memmapping_folder_1521_ea47ff0442e14015a2a74a5efdfaeaeb_1b18285af4214ccaa9716025a711824a': 1, '/dev/shm/joblib_memmapping_folder_1521_de2a82b0d3aa4b99bacf9a39a391a75c_aacf8e19647c428cb4f84ce38f1011e9': 1, '/dev/shm/joblib_memmapping_folder_1521_8c754488ebc64b9992d097d07099f92d_02c213fa68ad4b878c81bc8a4afea8b3': 1, '/dev/shm/joblib_memmapping_folder_1521_4cd32b2215dd4cefbee9a4fcc3daec27_29fcdc390eab4fe5a407583086df6610': 1, '/dev/shm/joblib_memmapping_folder_1521_941f5f6a35634423978a4cf675ddea61_20cb16c342e542ddb6881088632871f8': 1, '/dev/shm/joblib_memmapping_folder_1521_f1cf252ec3aa4562a668da43cfed82ea_38a1c04bc56147898201ee9e425e6fa8': 1, '/dev/shm/joblib_memmapping_folder_1521_e521134bb98c49d5a27b3b6093e53ac1_0042f37e56cd4ff8b83b09f5ccc4e44d': 1, '/dev/shm/joblib_memmapping_folder_1521_b9965934c46f438899b3c261bce5ad42_920136e9e881451cbdc1188a14f1434a': 1, '/dev/shm/joblib_memmapping_folder_1521_c9c82d5af76e4a29bffae0c210fd9668_7427812914f3400aa71956930db46548': 1, '/dev/shm/joblib_memmapping_folder_1521_18476ca3cc324fa989c94afaac56e76a_9d828a47bdc64f1b8bde78807db1f3d0': 1, '/dev/shm/joblib_memmapping_folder_1521_d365fa79dc19479f9c71afee34bad686_d1ae567bb2004102b56390354ef0052b': 1, '/dev/shm/joblib_memmapping_folder_1521_6493b65cc07945058442edf90d457960_59977da2c7284aaaad9da30cd415a0bd': 1, '/dev/shm/joblib_memmapping_folder_1521_ca34fdf0529845e2897837dde3187b9f_a1d31d574e0842e29ca2099711b5edd1': 1, '/dev/shm/joblib_memmapping_folder_1521_bc3db5833b45450086fe3c883e7b0579_5fffc665978d45428fb0bdbb5c7c8c04': 1, '/dev/shm/joblib_memmapping_folder_1521_04d04facc73949a3aa4e67d2097f11d7_7309af4e63f44fc3884394b1d423b0f9': 1, '/dev/shm/joblib_memmapping_folder_1521_9e0fd79479c14a5bb8a89e0c802008fa_d4b1a3e0bb92484d8035849721ca5997': 1, '/dev/shm/joblib_memmapping_folder_1521_3bae40914de94d9d94cd3dff6bb2a253_45bbbc40fa674130bbdc15070cbc5085': 1, '/dev/shm/joblib_memmapping_folder_1521_7c3e4b5af0bc4a519f71e73ac55e2d59_c7d53a85a65a43e29e0379c08ee95a81': 1, '/dev/shm/joblib_memmapping_folder_1521_922645ebd9a44811838469e3665da5af_0caf35ddaebb4306bae5600ed2aa9e3f': 1, '/dev/shm/joblib_memmapping_folder_1521_0765a34bbeb7497e893295eab580deb8_dc1f7c38491744f29beba6ee7f98c7f6': 1, '/dev/shm/joblib_memmapping_folder_1521_24ba0f021de44c66af38bbe7a8ef5c0c_f18bab5452304f1ca37a6049cb51998a': 1, '/dev/shm/joblib_memmapping_folder_1521_4b96665d365a44b8be6d6127b5c7f25e_344163b74f4d4cd2804d3383f8821d9f': 1, '/dev/shm/joblib_memmapping_folder_1521_b392ecc40aed4dde8c777805ad5f5188_60128aae4222408c9f0913df30c82a31': 1, '/dev/shm/joblib_memmapping_folder_1521_ad6078f841c64dc5a33fb1c7120eed6b_b31c8686e02d4c899045fb9f2fdfa2b7': 1, '/dev/shm/joblib_memmapping_folder_1521_1ce5fc950ce841c2902f255aa0182dc8_99575fc7207d45f3a72774f54feecbbe': 1, '/dev/shm/joblib_memmapping_folder_1521_51edc5aa2b2a44578388a3386b855ebb_8f964dde0b594650afffac5ce51a6557': 1}
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-10 02:17:07.550 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:07.561 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:07.576 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:07.589 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:11.329 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:11.341 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:11.354 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 02:17:11.368 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+UBM-small {"S1_heldout_baby_auc": 0.8291094926810756, "S1_per_baby": {"38": 0.9082183908045978, "19": 0.8554222222222222, "66": 0.9152444444444443, "75": 0.7646198830409356, "73": 0.9637192982456141, "20": 0.9072494669509595}, "zeroshot_auc_events_vs_noise": 0.7683421469170444, "zeroshot_auc_LP_vs_VT": 0.905323683949638, "mean_score": {"LP": 0.9466924667358398, "VT": 0.6891022324562073, "NTR": 0.7380157709121704}}
+PERM0 {"S1_heldout_baby_auc": 0.756864967969481, "S1_per_baby": {"38": 0.7443103448275862, "19": 0.7863111111111111, "66": 0.6913333333333334, "75": 0.8490643274853801, "73": 0.976, "20": 0.7796730632551528}, "zeroshot_auc_events_vs_noise": 0.8750179869055328, "zeroshot_auc_LP_vs_VT": 0.8686923763259641, "mean_score": {"LP": 0.9292293787002563, "VT": 0.8021387457847595, "NTR": 0.6884787082672119}}
+PERM1 {"S1_heldout_baby_auc": 0.7511663820236483, "S1_per_baby": {"38": 0.7641954022988505, "19": 0.759511111111111, "66": 0.6844444444444444, "75": 0.8044444444444444, "73": 0.9741052631578948, "20": 0.7973229092632078}, "zeroshot_auc_events_vs_noise": 0.8773382977192604, "zeroshot_auc_LP_vs_VT": 0.8714682264300584, "mean_score": {"LP": 0.9360519051551819, "VT": 0.8282512426376343, "NTR": 0.7209799885749817}}
+PERM2 {"S1_heldout_baby_auc": 0.7538361372306525, "S1_per_baby": {"38": 0.7502298850574712, "19": 0.7811555555555555, "66": 0.7050666666666666, "75": 0.8181871345029239, "73": 0.9614035087719297, "20": 0.795072257758825}, "zeroshot_auc_events_vs_noise": 0.8871051874235556, "zeroshot_auc_LP_vs_VT": 0.8495092693565977, "mean_score": {"LP": 0.9286596775054932, "VT": 0.8237048983573914, "NTR": 0.7001655101776123}}
+2026-12-10 03:19:57.121 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.121 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.122 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.122 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.220 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.220 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.221 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+2026-12-10 03:19:57.221 +00:00 | WARNING  | vector_quantize_pytorch.vector_quantize_pytorch:__init__:397 - `threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead
+UBM-tiny {"S1_heldout_baby_auc": 0.7911440031932366, "S1_per_baby": {"38": 0.8770689655172413, "19": 0.8005333333333333, "66": 0.831288888888889, "75": 0.8535672514619883, "73": 0.9471578947368421, "20": 0.904524994077233}, "zeroshot_auc_events_vs_noise": 0.7231230664076552, "zeroshot_auc_LP_vs_VT": 0.8334985625061961, "mean_score": {"LP": 0.8764656186103821, "VT": 0.619642972946167, "NTR": 0.676348090171814}}
+HAND {"S1_heldout_baby_auc": 0.6586377704926615, "S1_per_baby": {"38": 0.6545977011494253, "19": 0.7779111111111111, "66": 0.6930222222222222, "75": 0.7391812865497076, "73": 0.8846315789473683, "20": 0.6304193319118692}, "zeroshot_auc_events_vs_noise": 0.7506340384200302, "zeroshot_auc_LP_vs_VT": 0.6257559234658472, "mean_score": {"LP": 0.9997696706061847, "VT": 0.9769289298800258, "NTR": 0.999973241827288}}
+{
+ "train_babies": [
+  41,
+  5,
+  69,
+  39,
+  14,
+  78,
+  67,
+  13,
+  9,
+  4,
+  50,
+  1
+ ],
+ "test_babies": [
+  38,
+  19,
+  66,
+  75,
+  73,
+  20
+ ],
+ "n_windows": {
+  "41": [
+   0,
+   150
+  ],
+  "5": [
+   28,
+   150
+  ],
+  "38": [
+   116,
+   150
+  ],
+  "69": [
+   13,
+   150
+  ],
+  "39": [
+   150,
+   150
+  ],
+  "19": [
+   150,
+   150
+  ],
+  "14": [
+   60,
+   150
+  ],
+  "78": [
+   108,
+   150
+  ],
+  "66": [
+   150,
+   150
+  ],
+  "67": [
+   150,
+   150
+  ],
+  "13": [
+   150,
+   150
+  ],
+  "75": [
+   150,
+   114
+  ],
+  "9": [
+   150,
+   105
+  ],
+  "4": [
+   150,
+   105
+  ],
+  "50": [
+   150,
+   94
+  ],
+  "73": [
+   150,
+   95
+  ],
+  "1": [
+   150,
+   68
+  ],
+  "20": [
+   126,
+   67
+  ]
+ },
+ "zeroshot_label_perm_p": 0.0004997501249375312,
+ "best_perm": "PERM2",
+ "UBM-small_vs_PERM2": {
+  "diff": -0.11876304050651121,
+  "ci95": [
+   -0.14400397063262,
+   -0.09752497409788313
+  ],
+  "p_one_sided": 1.0
+ },
+ "UBM-small_vs_HAND": {
+  "diff": 0.017708108497014208,
+  "ci95": [
+   -0.026916057329789793,
+   0.060315449870379
+  ],
+  "p_one_sided": 0.2195
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "ds004100",
+ "started": "2026-12-16T16:52:33Z",
+ "n_candidate_data_files": 213,
+ "picked": [
+  {
+   "key": "ds004100/sub-HUP106/ses-presurgery/ieeg/sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-01_ieeg.edf",
+   "payload_bytes": 32866412
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds004100/sub-HUP106/ses-presurgery/ieeg/sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-01_ieeg.edf",
+   "listing": 32866412,
+   "head": 32866412,
+   "downloaded": 32866412,
+   "match": true
+  },
+  {
+   "key": "ds004100/sub-HUP106/ses-presurgery/ieeg/sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-01_events.tsv",
+   "listing": 99,
+   "head": 99,
+   "downloaded": 99,
+   "match": true
+  },
+  {
+   "key": "ds004100/sub-HUP106/ses-presurgery/ieeg/sub-HUP106_ses-presurgery_task-ictal_acq-ecog_run-01_channels.tsv",
+   "listing": 7190,
+   "head": 7190,
+   "downloaded": 7190,
+   "match": true
+  }
+ ],
+ "modality": "ieeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 278,
+   "expected_bytes": 32866412,
+   "actual_bytes": 32866412,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 118,
+   "n_data_channels": 118,
+   "sfreq": 500.0,
+   "duration_s": 278.0,
+   "ch_types": [
+    "ecog"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "ECG1",
+    "ECG2",
+    "LA1",
+    "LA2",
+    "LA3",
+    "LA4",
+    "LAT1",
+    "LAT2"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "trial_type",
+   "value",
+   "sample"
+  ],
+  "n_rows": 2,
+  "label_column": "trial_type",
+  "value_counts": {
+   "sz onset": 1,
+   "sz offset": 1
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 49
+ },
+ "ubm": {
+  "ok": true,
+  "device": "ieeg",
+  "x_shape": [
+   1,
+   8,
+   4000
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "pre",
+   "seizure"
+  ],
+  "n": [
+   25,
+   24
+  ],
+  "bal_acc": 0.917,
+  "ci95": [
+   0.841,
+   0.979
+  ],
+  "null_mean": 0.476,
+  "null_95": 0.633,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 165.8
+}

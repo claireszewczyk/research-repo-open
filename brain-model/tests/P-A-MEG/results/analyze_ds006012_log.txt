@@ -1,0 +1,42 @@
+  from pyriemann.utils.mean import mean_riemann
+  from pyriemann.utils.base import invsqrtm
+  from pyriemann.utils.tangentspace import tangent_space
+02:09:33 ds006012 trials 6000 subjects 20 balance 0.5
+02:09:53 main HAND LR
+02:12:01 main HAND GBM
+02:13:07 main HANDz LR
+02:15:21 main HANDz GBM
+02:16:27 main UBM LR
+02:18:34 main UBM GBM
+02:18:49 main PERM LR
+02:20:30 main PERM GBM
+02:20:45 main RIEM LR
+02:21:48 main RIEM GBM
+02:22:13 main UBM+HANDz LR
+02:24:50 main PERM+HANDz LR
+02:27:05 main UBMtime+HANDz LR
+02:30:29 main UBMtime LR
+02:33:48 main PERMtime LR
+02:36:38 PRIMARY {'variant': 'HANDz', 'classifier': 'LR'} 0.007957777777777817 0.07527828216552734
+02:36:47 null 0 0.0034
+02:38:13 null 10 -0.0022
+02:39:39 null 20 -0.0014
+02:40:59 null 30 -0.0083
+02:42:21 null 40 0.0022
+02:43:49 null 50 0.003
+02:45:19 null 60 -0.0011
+02:46:44 null 70 0.0059
+02:48:10 null 80 0.0055
+02:49:38 null 90 0.0017
+02:51:05 null 100 -0.0033
+02:52:39 null 110 -0.007
+02:54:09 null 120 -0.0003
+02:55:38 null 130 -0.0031
+02:57:06 null 140 -0.0
+02:58:32 null 150 -0.006
+02:59:57 null 160 0.0028
+03:01:19 null 170 0.0028
+03:02:42 null 180 0.0008
+03:04:12 null 190 -0.0027
+03:06:29 KILLS {'K2_head_cov_delta': 0.0080777777777778, 'K2_time_in_run_auc': 0.5670555555555555, 'K2_class_balance_per_run': {1: 0.469, 2: 0.562, 3: 0.558, 4: 0.429}, 'K3_artefact_only_auc': 0.5027533333333334, 'K3_resid_delta': 0.009813333333333346, 'K3_resid_p': 0.034125328063964844, 'K4_n_pos': 15, 'K4_n': 20, 'K4_loso_range': [0.0055842105263157905, 0.010657894736842106], 'K4_drop_top3': 0.001470588235294118, 'K5_run_heldout_delta': 0.0074309685084539, 'K5_p': 0.03936576843261719}
+03:24:19 DONE ds006012

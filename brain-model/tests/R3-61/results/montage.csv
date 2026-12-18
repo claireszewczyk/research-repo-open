@@ -1,0 +1,13 @@
+neuron,coverage,rank,in_montage,electrode
+AVAL,56,1,True,C3
+AVAR,53,3,True,C4
+VB2,54,2,True,O1
+RMED,53,4,True,O2
+URYDL,50,9,False,
+URYDR,51,7,False,
+AIBL,52,5,True,F3
+AIBR,52,6,True,F4
+RIML,51,8,False,
+RID,46,10,False,
+RIS,55,,False,all (positive control)
+ALA,52,,False,banned

@@ -1,0 +1,30 @@
+# SHA-256 at pre-registration, 2026-12-16T20:57:12Z, before any full download, model fit or UBM-vs-HAND comparison
+5045636ecf0ee5c9c7b995c1e2a3255286e1e8a045d16e51b22ba4338b5fe1fd  docs/preregistration.md
+2884b068eb28799dc7264c5c1fd00a1b9987aaf038207aacd6eb70c64559aa3e  docs/premortem.md
+c6ac5626d6e09481a76efe125d56aeb5d71cca7c7059b19ec915dd807a37805b  docs/01_preflight.md
+550e9ccc8b9206f5d356fc2f169b65a8c64c2c9f669710ce118205bc4f5ff632  code/w3lib.py
+76203f9da72ce38685f23136b0531a432ab1474ffe8a5c2dd64d7ffc85224671  code/build.py
+493a6d1872a630a734aff37dc23e7c7b4d47ba6f084fa0a20646b5b41854012f  code/preflight.py
+581e510f9f7c82a62b9476433263d84c0e907cab462e112ede44edb872a2b693  code/s3list.py
+
+# Added 2026-12-16T21:03:45Z: analysis + runner code, hashed after the synthetic dry run and BEFORE any analysis of real data (see deviations.md D1)
+f909ad7161810be7e5d212d0e77c9c991d4283a04de6a09fc44766a32d8f8a07  code/analyze.py
+c514e0002a0604d0f9aaab1a05aadb0b41124768bd7435a11f6ccfd6a4300528  code/run_build.py
+
+# 2026-12-16T21:53:53Z: w3lib.py after D3 (SURREY channel alias), before any analysis
+039367d15ac9373421bc2d325df1d52e56354fcc67bd14e21f6f8107e2d831cb  code/w3lib.py
+
+# 2026-12-17T02:03:20Z: EXPLORATORY code (D5), hashed before any primary or exploratory result was seen
+5120032374dd365c607f70e4d3c78016387506c35052e64c9376b38624ae203e  code/analyze_explore.py
+f54e728dc77dfe4a4939abbaa4a4df3893ebd98f545ec8bb5ccddd257ab0b1de  code/build_base.py
+08ba123aa6c1ef5b0e6d35a29d43f7cdce0acb565ac40b023d2bc6576bcfcb4c  code/run_base.py
+
+# 2026-12-17T02:54:07Z: analyze.py after D6 (checkpointing, 2 workers for derived arms), before any primary result
+579f4a50109c4430f057404101b2d2bc2046310199ee86de6f0eab469d3cb679  code/analyze.py
+# 2026-12-17T05:19:33Z: analyze.py derived arms workers=1 (D6 addendum)
+40250ba7200fdb9a80740f808acda4d9ef1a2550942586e8e9736e1bb9b5f41f  code/analyze.py
+# 2026-12-17T07:00:36Z: D7 compute-setting edits
+27e23d58fae73890bed4edac4f840e752ba64bfb756e7702be1b4595fc9ed123  code/analyze_explore.py
+9e8fb01eb9a739776231f840109ec42fc3cf268384ca16c0e2e67c2030805921  code/run_base.py
+# 2026-12-17T08:48:30Z: analyze_explore.py after D8
+d60a47b11f98bbe0f14c3f2367428d6a1e4b5b3cef31dd77e18dbab6cf01c17e  code/analyze_explore.py

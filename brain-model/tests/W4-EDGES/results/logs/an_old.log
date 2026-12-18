@@ -1,0 +1,3 @@
+OLD-Z n_epochs 3451 persons 22 recs 22
+OLD-Z stage5 HANDz: 0.6198  C=[0.001, 0.001, 0.01, 0.01, 0.01]  237s
+OLD-Z stage5 S: 0.6013  C=[0.01, 0.01, 0.01, 0.01, 0.001]  252s

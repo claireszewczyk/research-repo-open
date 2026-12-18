@@ -1,0 +1,130 @@
+{
+ "id": "ds007181",
+ "started": "2026-12-16T17:06:00Z",
+ "n_candidate_data_files": 59,
+ "picked": [
+  {
+   "key": "ds007181/sub-23/eeg/sub-23_task-sleep_acq-PSG_eeg.edf",
+   "payload_bytes": 392257256
+  }
+ ],
+ "size_checks": [
+  {
+   "key": "ds007181/sub-23/eeg/sub-23_task-sleep_acq-PSG_eeg.edf",
+   "listing": 392257256,
+   "head": 392257256,
+   "downloaded": 392257256,
+   "match": true
+  },
+  {
+   "key": "ds007181/sub-23/eeg/sub-23_task-sleep_acq-PSG_events.tsv",
+   "listing": 12693,
+   "head": 12693,
+   "downloaded": 12693,
+   "match": true
+  },
+  {
+   "key": "ds007181/sub-23/eeg/sub-23_task-sleep_acq-PSG_channels.tsv",
+   "listing": 340,
+   "head": 340,
+   "downloaded": 340,
+   "match": true
+  }
+ ],
+ "modality": "eeg",
+ "header": [
+  {
+   "kind": "edf",
+   "header_records": 28350,
+   "expected_bytes": 392257256,
+   "actual_bytes": 392257256,
+   "ok": true
+  }
+ ],
+ "raw": [
+  {
+   "n_channels": 24,
+   "n_data_channels": 19,
+   "sfreq": 1024.0,
+   "duration_s": 28350.0,
+   "ch_types": [
+    "eeg",
+    "emg",
+    "eog",
+    "misc"
+   ],
+   "flat_fraction_mid60s": 0.0,
+   "first_channels": [
+    "Fp1-M2",
+    "Fp2-M1",
+    "F3-M2",
+    "F4-M1",
+    "F7-M2",
+    "F8-M1",
+    "C3-M2",
+    "C4-M1"
+   ],
+   "nan_in_mid60s": false
+  }
+ ],
+ "size_ok": true,
+ "header_ok": true,
+ "labels": {
+  "columns": [
+   "onset",
+   "duration",
+   "offset",
+   "stage"
+  ],
+  "n_rows": 945,
+  "label_column": "stage",
+  "value_counts": {
+   "W": 275,
+   "N2": 234,
+   "N3": 200,
+   "N1": 153,
+   "REM": 83
+  },
+  "other_markers": {},
+  "onset_outside_recording": 0,
+  "n_epochs": 945
+ },
+ "ubm": {
+  "ok": true,
+  "device": "eeg",
+  "x_shape": [
+   1,
+   8,
+   1600
+  ],
+  "has_positions": true,
+  "montage": {
+   "n_picked": 8,
+   "names_in_standard_1005": 0,
+   "biosemi_ABCD_names": false,
+   "numeric_names": false
+  }
+ },
+ "sanity": {
+  "eligible": true,
+  "classes": [
+   "W",
+   "N2"
+  ],
+  "n": [
+   275,
+   234
+  ],
+  "bal_acc": 0.996,
+  "ci95": [
+   0.989,
+   1.0
+  ],
+  "null_mean": 0.497,
+  "null_95": 0.541,
+  "p_perm": 0.005
+ },
+ "events_beyond_end": 0,
+ "status": "FULL PASS",
+ "seconds": 569.1
+}

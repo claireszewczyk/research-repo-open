@@ -1,0 +1,14 @@
+hmc handz 15s
+hmc base+handz 134s
+hmc hand 20s
+hmc small 39s
+hmc base 115s
+hmc perm 66s
+hmc noeye 98s
+hmc small+handz 59s
+hmc perm+handz 111s
+hmc noeye+handz 123s
+hmc handz+periph 20s
+hmc base+handz+periph 152s
+hmc handz+alpha 20s
+hmc base+handz+alpha 149s

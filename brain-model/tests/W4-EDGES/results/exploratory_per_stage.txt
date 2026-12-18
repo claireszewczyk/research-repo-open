@@ -1,0 +1,18 @@
+EXPLORATORY (not pre-registered): per-stage F1, stage5, B+HANDz vs HANDz
+OLD-Z W:0.754->0.793(+0.039) N1:0.474->0.485(+0.012) N2:0.685->0.707(+0.022) N3:0.815->0.827(+0.012) R:0.753->0.759(+0.006)
+OLD-B W:0.822->0.861(+0.040) N1:0.555->0.590(+0.034) N2:0.760->0.790(+0.030) N3:0.588->0.864(+0.276) R:0.758->0.785(+0.027)
+YOUNG-B W:0.847->0.876(+0.029) N1:0.573->0.599(+0.026) N2:0.761->0.759(-0.002) N3:0.898->0.899(+0.001) R:0.844->0.872(+0.028)
+MID-Z W:0.781->0.817(+0.036) N1:0.509->0.493(-0.017) N2:0.677->0.665(-0.012) N3:0.849->0.854(+0.005) R:0.790->0.797(+0.006)
+
+EXPLORATORY: OLD-B N3 by person (n N3 epochs sampled; N3 recall HANDz -> B+HANDz)
+  bo100: nN3=  5 recall HAND 0.80 HANDz 1.00 B+HANDz 0.80
+  bo83: nN3=  6 recall HAND 0.00 HANDz 1.00 B+HANDz 0.83
+  bo86: nN3=  9 recall HAND 0.00 HANDz 0.11 B+HANDz 0.67
+  bo92: nN3= 10 recall HAND 0.30 HANDz 1.00 B+HANDz 1.00
+  bo93: nN3= 60 recall HAND 1.00 HANDz 0.43 B+HANDz 0.90
+  bo96: nN3= 64 recall HAND 1.00 HANDz 0.66 B+HANDz 1.00
+  predicted-N3 count (all epochs): HAND 189 HANDz 152 B+HANDz 177 true 154
+  kappa without true-N3 epochs: HANDz 0.6445  B+HANDz 0.6872  delta +0.0427
+  OLD-Z kappa without true-N3: delta +0.0377
+  YOUNG-B kappa without true-N3: delta +0.0348
+  MID-Z kappa without true-N3: delta +0.0078

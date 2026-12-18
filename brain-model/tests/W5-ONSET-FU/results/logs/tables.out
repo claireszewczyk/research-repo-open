@@ -1,0 +1,36 @@
+# Tables (generated 2026-12-18 01:21 UTC)
+
+Mechanical verdict: **NULL** {"famA_pass": [], "famB_pass": [], "kills_fired": [], "any_secondary_pass": true}
+
+## Family A (primary): UBM-base + HANDz vs HANDz, logistic
+
+| dataset | nights | baseline | with UBM | gain | 95% CI | sign-flip p | Holm p | null p (reps) | null 95th pct | passes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Surrey ds005207 | 19 | 0.957 | 0.965 | +0.0083 | [+0.004, +0.014] | 0.0002 | 0.0004 | 0.184 (200) | +0.0162 | False |
+| ds007181 | 59 | 0.908 | 0.917 | +0.0097 | [+0.004, +0.016] | 0.0003 | 0.0004 | 0.095 (200) | +0.0111 | False |
+| HMC (replication) | 52 | 0.901 | 0.941 | +0.0403 | [+0.031, +0.051] | 0.0001 | - | 0.005 (200) | +0.0112 | True |
+
+## Family B (co-primary): GBM on HAND+HANDz+UBM-PC32 vs GBM on HAND+HANDz
+
+| dataset | nights | baseline | with UBM | gain | 95% CI | sign-flip p | Holm p | null p (reps) | null 95th pct | passes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Surrey ds005207 | 19 | 0.962 | 0.967 | +0.0055 | [+0.003, +0.008] | 0.0002 | 0.0004 | 0.239 (200) | +0.0125 | False |
+| ds007181 | 59 | 0.920 | 0.919 | -0.0007 | [-0.003, +0.002] | 0.7076 | 0.7076 | 0.488 (200) | +0.0074 | False |
+| HMC (replication) | 52 | 0.928 | 0.937 | +0.0093 | [+0.005, +0.013] | 0.0002 | - | 0.055 (200) | +0.0093 | False |
+
+## Descriptive: logistic base+HANDz vs GBM-HAND (best vs best)
+
+| dataset | nights | baseline | with UBM | gain | 95% CI | sign-flip p | Holm p | null p (reps) | null 95th pct | passes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Surrey ds005207 | 19 | 0.962 | 0.965 | +0.0035 | [-0.000, +0.007] | 0.0507 | - | - (0) | - | n/a |
+| ds007181 | 59 | 0.920 | 0.917 | -0.0022 | [-0.008, +0.003] | 0.7929 | - | - (0) | - | n/a |
+| HMC (replication) | 52 | 0.928 | 0.941 | +0.0136 | [+0.005, +0.022] | 0.0010 | - | - (0) | - | n/a |
+
+## Every arm: mean within-night AUC (wake vs N1)
+
+| arm | Surrey ds005207 | ds007181 | HMC (replication) |
+|---|---|---|---|
+| gbm_hh+pc32 | 0.967 | 0.919 | 0.937 |
+| base+handz+periph | 0.966 | 0.917 | 0.941 |
+| base+handz+time | 0.966 | 0.918 | 0.942 |
+| noeye+handz | 0.965 | 0.918 | 0.938 |

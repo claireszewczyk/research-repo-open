@@ -1,0 +1,190 @@
+{
+ "loco": {
+  "ubm": {
+   "pooled_auc": 0.65,
+   "per_country": {
+    "australia": 0.33333333333333337,
+    "indonesia": 0.7777777777777779,
+    "kenya": 0.5,
+    "maldives": 0.75,
+    "mexico": 1.0
+   },
+   "mean_country_auc": 0.6722222222222223
+  },
+  "hand": {
+   "pooled_auc": 0.6375,
+   "per_country": {
+    "australia": 0.6666666666666667,
+    "indonesia": 0.888888888888889,
+    "kenya": 0.25,
+    "maldives": 0.75,
+    "mexico": 1.0
+   },
+   "mean_country_auc": 0.7111111111111111
+  },
+  "perm": {
+   "pooled_auc": 0.6875,
+   "per_country": {
+    "australia": 0.4444444444444445,
+    "indonesia": 0.888888888888889,
+    "kenya": 0.75,
+    "maldives": 0.75,
+    "mexico": 1.0
+   },
+   "mean_country_auc": 0.7666666666666667
+  },
+  "routeA": {
+   "pooled_auc": 0.5083333333333333,
+   "per_country": {
+    "australia": 0.4444444444444445,
+    "indonesia": 0.5555555555555556,
+    "kenya": 0.5,
+    "maldives": 0.75,
+    "mexico": 0.3333333333333333
+   },
+   "mean_country_auc": 0.5166666666666667
+  }
+ },
+ "P1": {
+  "delta_ubm_hand": 0.012500000000000067,
+  "delta_ci": [
+   -0.19166666666666665,
+   0.22083333333333333
+  ],
+  "delta_ubm_perm": -0.03749999999999998,
+  "delta_perm_ci": [
+   -0.1874999999999999,
+   0.10010416666666619
+  ],
+  "p_perm_ubm": 0.0945273631840796,
+  "p_perm_hand": 0.04975124378109453,
+  "null_ubm_95": 0.6795833333333331,
+  "null_ubm_99": 0.8209583333333332,
+  "pass_a": false,
+  "pass_b": false,
+  "pass": false
+ },
+ "P2": {
+  "ubm": 0.48863636363636365,
+  "hand": 0.5,
+  "perm": 0.5,
+  "routeA": 0.6477272727272727,
+  "pass": false
+ },
+ "P3_ubm_between": 0,
+ "P3_pass": false,
+ "kills": {
+  "K1": false,
+  "K2": true,
+  "K3": false,
+  "K4": false,
+  "K5": false
+ },
+ "site_id_mean": {
+  "hand": 0.5613748498356038,
+  "perm": 0.2889542175259058,
+  "ubm": 0.761678697295245
+ },
+ "sensitivity": [
+  {
+   "arm": "ubm",
+   "analysis": "boat_excluded",
+   "pooled_auc": 0.6541666666666667
+  },
+  {
+   "arm": "hand",
+   "analysis": "boat_excluded",
+   "pooled_auc": 0.6416666666666667
+  },
+  {
+   "arm": "perm",
+   "analysis": "boat_excluded",
+   "pooled_auc": 0.6916666666666667
+  },
+  {
+   "arm": "routeA",
+   "analysis": "boat_excluded",
+   "pooled_auc": 0.5166666666666666
+  },
+  {
+   "arm": "ubm",
+   "analysis": "date_residualised",
+   "pooled_auc": 0.5208333333333333
+  },
+  {
+   "arm": "hand",
+   "analysis": "date_residualised",
+   "pooled_auc": 0.5583333333333333
+  },
+  {
+   "arm": "perm",
+   "analysis": "date_residualised",
+   "pooled_auc": 0.5541666666666667
+  },
+  {
+   "arm": "routeA",
+   "analysis": "date_residualised",
+   "pooled_auc": 0.5208333333333333
+  }
+ ],
+ "n_clips": {
+  "australia_D1": 400,
+  "australia_D2": 400,
+  "australia_D3": 400,
+  "australia_H1": 400,
+  "australia_H2": 400,
+  "australia_H3": 400,
+  "australia_R1": 200,
+  "indonesia_D1": 400,
+  "indonesia_D2": 400,
+  "indonesia_D3": 400,
+  "indonesia_D4": 400,
+  "indonesia_D5": 400,
+  "indonesia_D6": 400,
+  "indonesia_H1": 400,
+  "indonesia_H2": 400,
+  "indonesia_H3": 400,
+  "indonesia_H4": 400,
+  "indonesia_H5": 400,
+  "indonesia_H6": 400,
+  "indonesia_R1": 200,
+  "indonesia_R2": 200,
+  "indonesia_R3": 200,
+  "indonesia_R4": 200,
+  "indonesia_R5": 200,
+  "indonesia_R6": 200,
+  "kenya_D1": 400,
+  "kenya_D2": 400,
+  "kenya_H1": 400,
+  "kenya_H2": 400,
+  "maldives_D1": 400,
+  "maldives_D2": 400,
+  "maldives_H1": 400,
+  "maldives_H2": 400,
+  "mexico_D1": 400,
+  "mexico_D2": 400,
+  "mexico_H1": 400,
+  "mexico_H2": 400,
+  "mexico_H3": 400,
+  "mexico_R1": 200,
+  "moreton_goat_01": 2,
+  "moreton_goat_02": 5,
+  "moreton_goat_03": 2,
+  "moreton_goat_04": 4,
+  "moreton_goat_05": 3,
+  "moreton_goat_06": 5,
+  "moreton_goat_07": 2,
+  "moreton_goat_08": 3,
+  "moreton_myora_01": 5,
+  "moreton_myora_02": 5,
+  "moreton_myora_03": 1,
+  "moreton_myora_04": 3,
+  "moreton_myora_05": 4,
+  "moreton_myora_06": 1,
+  "moreton_myora_07": 4,
+  "moreton_myora_08": 5,
+  "moreton_myora_09": 3,
+  "moreton_myora_10": 6,
+  "moreton_myora_11": 5
+ }
+}

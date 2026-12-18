@@ -1,0 +1,77 @@
+saved ds005555 sub-21 172 {'hand': (172, 206), 'small': (172, 384), 'base': (172, 768)} 148s
+saved ds005555 sub-27 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 139s
+saved ds005555 sub-32 155 {'hand': (155, 206), 'small': (155, 384), 'base': (155, 768)} 136s
+saved ds005555 sub-33 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 131s
+saved ds005555 sub-34 146 {'hand': (146, 206), 'small': (146, 384), 'base': (146, 768)} 125s
+saved ds005555 sub-35 147 {'hand': (147, 206), 'small': (147, 384), 'base': (147, 768)} 123s
+saved ds005555 sub-36 147 {'hand': (147, 206), 'small': (147, 384), 'base': (147, 768)} 126s
+saved ds005555 sub-37 151 {'hand': (151, 206), 'small': (151, 384), 'base': (151, 768)} 130s
+saved ds005555 sub-38 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 126s
+saved ds005555 sub-40 138 {'hand': (138, 206), 'small': (138, 384), 'base': (138, 768)} 119s
+saved ds005555 sub-41 146 {'hand': (146, 206), 'small': (146, 384), 'base': (146, 768)} 129s
+saved ds005555 sub-42 139 {'hand': (139, 206), 'small': (139, 384), 'base': (139, 768)} 125s
+saved ds005555 sub-43 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 122s
+saved ds005555 sub-47 133 {'hand': (133, 206), 'small': (133, 384), 'base': (133, 768)} 119s
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+    raise ValueError(
+ValueError: Channel(s) [np.str_('PSG_EOG')] could not be picked, because they are not present in the info instance.
+saved ds005555 sub-1 164 {'hand': (164, 206), 'small': (164, 384), 'base': (164, 768)} 140s
+saved ds005555 sub-4 180 {'hand': (180, 206), 'small': (180, 384), 'base': (180, 768)} 158s
+saved ds005555 sub-9 168 {'hand': (168, 206), 'small': (168, 384), 'base': (168, 768)} 147s
+saved ds005555 sub-15 155 {'hand': (155, 206), 'small': (155, 384), 'base': (155, 768)} 152s
+saved ds005555 sub-23 157 {'hand': (157, 206), 'small': (157, 384), 'base': (157, 768)} 152s
+saved ds005555 sub-25 180 {'hand': (180, 206), 'small': (180, 384), 'base': (180, 768)} 151s
+saved ds005555 sub-26 174 {'hand': (174, 206), 'small': (174, 384), 'base': (174, 768)} 140s
+saved ds005555 sub-28 141 {'hand': (141, 206), 'small': (141, 384), 'base': (141, 768)} 123s
+saved ds005555 sub-30 134 {'hand': (134, 206), 'small': (134, 384), 'base': (134, 768)} 113s
+saved ds005555 sub-46 157 {'hand': (157, 206), 'small': (157, 384), 'base': (157, 768)} 133s
+saved ds005555 sub-49 172 {'hand': (172, 206), 'small': (172, 384), 'base': (172, 768)} 138s
+saved ds005555 sub-51 151 {'hand': (151, 206), 'small': (151, 384), 'base': (151, 768)} 218s
+saved ds005555 sub-55 169 {'hand': (169, 206), 'small': (169, 384), 'base': (169, 768)} 299s
+saved ds005555 sub-60 148 {'hand': (148, 206), 'small': (148, 384), 'base': (148, 768)} 249s
+saved ds005555 sub-64 179 {'hand': (179, 206), 'small': (179, 384), 'base': (179, 768)} 152s
+saved ds005555 sub-68 171 {'hand': (171, 206), 'small': (171, 384), 'base': (171, 768)} 143s
+saved ds005555 sub-78 177 {'hand': (177, 206), 'small': (177, 384), 'base': (177, 768)} 149s
+saved ds005555 sub-80 160 {'hand': (160, 206), 'small': (160, 384), 'base': (160, 768)} 191s
+saved ds005555 sub-82 117 {'hand': (117, 206), 'small': (117, 384), 'base': (117, 768)} 347s
+saved ds005555 sub-83 149 {'hand': (149, 206), 'small': (149, 384), 'base': (149, 768)} 395s
+saved ds005555 sub-85 172 {'hand': (172, 206), 'small': (172, 384), 'base': (172, 768)} 410s
+saved ds005555 sub-86 157 {'hand': (157, 206), 'small': (157, 384), 'base': (157, 768)} 358s
+saved ds005555 sub-87 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 280s
+saved ds005555 sub-93 165 {'hand': (165, 206), 'small': (165, 384), 'base': (165, 768)} 312s
+saved ds005555 sub-98 127 {'hand': (127, 206), 'small': (127, 384), 'base': (127, 768)} 124s
+saved ds005555 sub-101 158 {'hand': (158, 206), 'small': (158, 384), 'base': (158, 768)} 321s
+saved ds005555 sub-103 161 {'hand': (161, 206), 'small': (161, 384), 'base': (161, 768)} 542s
+saved ds005555 sub-107 178 {'hand': (178, 206), 'small': (178, 384), 'base': (178, 768)} 548s
+saved ds005555 sub-122 156 {'hand': (156, 206), 'small': (156, 384), 'base': (156, 768)} 471s
+saved ds005555 sub-125 150 {'hand': (150, 206), 'small': (150, 384), 'base': (150, 768)} 449s
+saved ds005555 sub-126 173 {'hand': (173, 206), 'small': (173, 384), 'base': (173, 768)} 470s
+saved ds005555 sub-127 155 {'hand': (155, 206), 'small': (155, 384), 'base': (155, 768)} 479s
+saved ds007181 sub-32 180 {'hand': (180, 206), 'small': (180, 384), 'base': (180, 768)} 555s
+saved ds007181 sub-35 160 {'hand': (160, 206), 'small': (160, 384), 'base': (160, 768)} 524s
+saved ds007181 sub-40 169 {'hand': (169, 206), 'small': (169, 384), 'base': (169, 768)} 470s
+saved ds007181 sub-47 153 {'hand': (153, 206), 'small': (153, 384), 'base': (153, 768)} 360s
+saved ds007181 sub-49 137 {'hand': (137, 206), 'small': (137, 384), 'base': (137, 768)} 302s
+saved ds007181 sub-54 170 {'hand': (170, 206), 'small': (170, 384), 'base': (170, 768)} 475s
+saved ds007181 sub-58 180 {'hand': (180, 206), 'small': (180, 384), 'base': (180, 768)} 417s
+saved ds007181 sub-60 149 {'hand': (149, 206), 'small': (149, 384), 'base': (149, 768)} 205s
+saved ds007181 sub-64 152 {'hand': (152, 206), 'small': (152, 384), 'base': (152, 768)} 167s
+saved ds007181 sub-66 173 {'hand': (173, 206), 'small': (173, 384), 'base': (173, 768)} 183s
+BUILD_ALLDONE

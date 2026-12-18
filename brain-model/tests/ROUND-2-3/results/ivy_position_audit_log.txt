@@ -1,0 +1,28 @@
+[     5s] ivy windows (13683, 2, 1600)
+[    17s] embedded C3C4
+[    19s] embedded Fp1Fp2
+[    19s] embedded F3F4
+[    20s] embedded P3P4
+[    22s] embedded O1O2
+[    22s] embedded T7T8
+[    23s] embedded FzCz
+[    25s] embedded PzOz
+[   106s] T2_rain C3C4 0.9479 HAND 0.9188 dH [0.029, np.float64(0.017), np.float64(0.041)] PERM0 0.7871
+[   178s] T2_rain Fp1Fp2 0.9435 HAND 0.9188 dH [0.025, np.float64(0.012), np.float64(0.037)] PERM0 0.786
+[   252s] T2_rain F3F4 0.9479 HAND 0.9188 dH [0.029, np.float64(0.017), np.float64(0.041)] PERM0 0.7868
+[   323s] T2_rain P3P4 0.9478 HAND 0.9188 dH [0.029, np.float64(0.017), np.float64(0.041)] PERM0 0.7892
+[   399s] T2_rain O1O2 0.9463 HAND 0.9188 dH [0.028, np.float64(0.015), np.float64(0.04)] PERM0 0.7912
+[   471s] T2_rain T7T8 0.9476 HAND 0.9188 dH [0.029, np.float64(0.017), np.float64(0.04)] PERM0 0.7923
+[   541s] T2_rain FzCz 0.9474 HAND 0.9188 dH [0.029, np.float64(0.017), np.float64(0.04)] PERM0 0.7875
+[   614s] T2_rain PzOz 0.9457 HAND 0.9188 dH [0.027, np.float64(0.015), np.float64(0.039)] PERM0 0.7898
+[   614s] T2_rain R_UBM 0.004 beats HAND 8 SURVIVES beats PERM0 8 SURVIVES
+[   669s] T3_humidity C3C4 0.8342 HAND 0.7699 dH [0.064, np.float64(0.044), np.float64(0.083)] PERM0 0.7599
+[   726s] T3_humidity Fp1Fp2 0.8352 HAND 0.7699 dH [0.065, np.float64(0.046), np.float64(0.084)] PERM0 0.764
+[   786s] T3_humidity F3F4 0.8402 HAND 0.7699 dH [0.07, np.float64(0.05), np.float64(0.089)] PERM0 0.7617
+[   841s] T3_humidity P3P4 0.8266 HAND 0.7699 dH [0.057, np.float64(0.036), np.float64(0.076)] PERM0 0.7568
+[   897s] T3_humidity O1O2 0.8284 HAND 0.7699 dH [0.058, np.float64(0.038), np.float64(0.077)] PERM0 0.7608
+[   954s] T3_humidity T7T8 0.8384 HAND 0.7699 dH [0.069, np.float64(0.048), np.float64(0.088)] PERM0 0.7608
+[  1009s] T3_humidity FzCz 0.8283 HAND 0.7699 dH [0.058, np.float64(0.038), np.float64(0.078)] PERM0 0.7568
+[  1066s] T3_humidity PzOz 0.8307 HAND 0.7699 dH [0.061, np.float64(0.039), np.float64(0.082)] PERM0 0.7627
+[  1066s] T3_humidity R_UBM 0.014 beats HAND 8 SURVIVES beats PERM0 8 SURVIVES
+IVY_EXIT 0

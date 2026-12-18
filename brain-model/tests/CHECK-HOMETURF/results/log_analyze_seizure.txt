@@ -1,0 +1,5 @@
+D3 dropped runs ['sub-HUP132_ses-presurgery_task-ictal_acq-seeg_run-02'] rows 10073
+seizure rows 6360 groups 56 {'y': (6360,), 'ubm': (6360, 384), 'perm': (6360, 384), 'hand': (6360, 74), 'hand_scaled': (6360, 69), 'g': (6360,)}
+cv done 287 s
+null done 28 s
+{"UBM": 0.8334, "PERM": 0.7852, "HAND_lin": 0.8534, "HAND_HGB": 0.8762, "UBM+HAND": 0.8973, "HANDscaled_lin": 0.8098, "UBM_HGB": 0.8054} {"A_UBM_vs_bestHAND": {"diff": -0.04275978949246262, "ci95": [-0.1659297555425604, 0.04503975151953316], "p": 0.6596701649175413}, "B_UBM_gt_PERM": {"diff": 0.048186305116998285, "ci95": [-0.01141758614062838, 0.09586383870426349], "p": 0.059470264867566215}, "C_UBMplusHAND_gt_bestHAND": {"diff": 0.02108712673069113, "ci95": [-0.008732961109846032, 0.04999143248791762], "p": 0.07146426786606697}}

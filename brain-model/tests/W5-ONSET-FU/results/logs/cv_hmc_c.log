@@ -1,0 +1,7 @@
+hmc handz+periph 78s
+hmc base+handz+periph 681s
+hmc handz+alpha 69s
+hmc base+handz+alpha 600s
+hmc time 2s
+hmc handz+time 47s
+hmc base+handz+time 593s

@@ -1,0 +1,9 @@
+{
+ "sub": "sub-13",
+ "seconds": 21660,
+ "accel_nonconstant_fraction": 0.9992613111726685,
+ "n_sleep_likely": 73,
+ "n_quiet_wake_likely": 121,
+ "n_bouts": 718,
+ "usable": true
+}

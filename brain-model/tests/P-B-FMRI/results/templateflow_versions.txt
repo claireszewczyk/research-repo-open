@@ -1,0 +1,7 @@
+# TemplateFlow tpl-fsLR files pinned by neuraltrain (SHA-256) -> S3 object version that matched exactly
+tpl-fsLR_hemi-L_den-32k_sphere.surf.gii                    already-cached/latest matched pin
+tpl-fsLR_hemi-L_den-32k_desc-nomedialwall_dparc.label.gii  versionId=sZ3YftqvkwVjn_sMHKVyDyy0_zKs00h3 (2026-12-01T19:48:06Z)
+tpl-fsLR_hemi-R_den-32k_desc-nomedialwall_dparc.label.gii  versionId=FDRQ316fB3MRrQEq86K318TJ_axiGe9n (2026-12-01T19:48:08Z)
+tpl-fsLR_den-32k_hemi-L_midthickness.surf.gii              versionId=RZZZ5xpP4cOAU1do5w8ysCp9mtM32Cl4 (2026-12-01T19:48:05Z)
+tpl-fsLR_den-32k_hemi-R_midthickness.surf.gii              versionId=4H7mRNIp5ZfxhVJWNFXfrepwL6vfp67s (2026-12-01T19:48:06Z)
+# The 'latest' versions (2026-12-11) fail the pinned hash.

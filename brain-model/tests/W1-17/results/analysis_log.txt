@@ -1,0 +1,19 @@
+[    2.5s] D1 198 subjects 6212 segments; D2 227 7561
+[   11.3s] D1 CV UBM {'mae': 2.5073144123411626, 'within_r': -0.0411532689976469, 'n_within': 198, 'pooled_r': -0.05522863896450784, 'n_seg': 6212, 'n_sub': 198}
+[   20.0s] D1 CV PERM0 {'mae': 2.4950882286637355, 'within_r': -0.019406501079839166, 'n_within': 198, 'pooled_r': -0.03469645666982222, 'n_seg': 6212, 'n_sub': 198}
+[   28.8s] D1 CV PERM1 {'mae': 2.4942654525293038, 'within_r': -0.015486658401871177, 'n_within': 198, 'pooled_r': -0.03980277167715366, 'n_seg': 6212, 'n_sub': 198}
+[   37.5s] D1 CV PERM2 {'mae': 2.5009047922134116, 'within_r': -0.00983523744565239, 'n_within': 198, 'pooled_r': -0.09453306656510976, 'n_seg': 6212, 'n_sub': 198}
+[   39.9s] D1 CV HAND {'mae': 1.5702505199352577, 'within_r': 0.5022474064103051, 'n_within': 198, 'pooled_r': 0.7181039652438689, 'n_seg': 6212, 'n_sub': 198}
+[   39.9s] D1 CV HRTWIN {'mae': 2.4372181156301216, 'within_r': 0.23889721082443666, 'n_within': 198, 'pooled_r': 0.22668613512698188, 'n_seg': 6212, 'n_sub': 198}
+[   39.9s] PERM best seed 1 {0: 2.4950882286637355, 1: 2.4942654525293038, 2: 2.5009047922134116}
+[   51.3s] D2 UBM transfer {'mae': 3.0213566515878263, 'within_r': -0.03070082843342071, 'n_within': 224, 'pooled_r': 0.22556807974051346, 'n_seg': 7561, 'n_sub': 227} within {'mae': 2.877077521628132, 'within_r': 0.010939428828710272, 'n_within': 224, 'pooled_r': 0.23399220808271998, 'n_seg': 7561, 'n_sub': 227}
+[   62.4s] D2 PERMBEST transfer {'mae': 3.0981597660613014, 'within_r': -0.017900115031570574, 'n_within': 224, 'pooled_r': -0.06133143719004319, 'n_seg': 7561, 'n_sub': 227} within {'mae': 2.847088920109075, 'within_r': 0.0647803652158933, 'n_within': 224, 'pooled_r': 0.276908428290179, 'n_seg': 7561, 'n_sub': 227}
+[   65.0s] D2 HAND transfer {'mae': 2.296393806167397, 'within_r': 0.28487744648170593, 'n_within': 224, 'pooled_r': 0.5533672831354967, 'n_seg': 7561, 'n_sub': 227} within {'mae': 2.083794194889609, 'within_r': 0.29055185165139696, 'n_within': 224, 'pooled_r': 0.6335311881878307, 'n_seg': 7561, 'n_sub': 227}
+[   65.1s] D2 HRTWIN transfer {'mae': 3.0015140782080207, 'within_r': 0.18108999337771975, 'n_within': 224, 'pooled_r': 0.1104087539737002, 'n_seg': 7561, 'n_sub': 227} within {'mae': 2.96973510747452, 'within_r': 0.16316336778448326, 'n_within': 224, 'pooled_r': 0.03144400247005379, 'n_seg': 7561, 'n_sub': 227}
+[   65.1s] null: caching folds
+[  144.1s] null done p= 1.0 null mean 2.4933720688418948
+[  144.6s] primary tests {'P1_D1_UBM_vs_PERMBEST_MAE': (1.0, False), 'P2_D1_UBM_vs_HAND_MAE': (1.0, False), 'P3_D2transfer_UBM_vs_HAND_MAE': (1.0, False), 'P4_D1_UBM_vs_HAND_withinR': (1.0, False), 'P5_D1_UBM_vs_shuffled_null': (1.0, False), 'P6_D2transfer_UBM_vs_PERMBEST_MAE': (0.0, True)}
+[  164.8s] K3 {'UBM': {'mae': 2.5118170988666977, 'within_r': 0.052903163483251844, 'n_within': 198, 'pooled_r': -0.04344540384309348, 'n_seg': 6212, 'n_sub': 198}, 'PERMBEST': {'mae': 2.499339362207373, 'within_r': -0.013403872540782168, 'n_within': 198, 'pooled_r': -0.11393599689435839, 'n_seg': 6212, 'n_sub': 198}, 'HAND': {'mae': 1.6361304224601103, 'within_r': 0.47800756679716294, 'n_within': 198, 'pooled_r': 0.6827613389392588, 'n_seg': 6212, 'n_sub': 198}}
+[  328.5s] K4 {'mae': 2.5111227683741553, 'within_r': 0.0246166906073555, 'n_within': 198, 'pooled_r': -0.035376541439181605, 'n_seg': 6212, 'n_sub': 198}
+[  329.0s] VERDICT NULL
+ANADONE

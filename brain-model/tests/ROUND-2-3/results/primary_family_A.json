@@ -1,0 +1,67 @@
+{
+ "P1": {
+  "test": "mouse NREM vs W, UBM > shuffled-label null",
+  "auc": 0.42143615457583133,
+  "p": 0.5920398009950248,
+  "null_mean": 0.4816426460242022,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "P2": {
+  "test": "P1 task, UBM > best PERM",
+  "best_perm": "PERM0",
+  "perm_auc": 0.45423668608614637,
+  "diff": -0.03280053151031506,
+  "ci": [
+   -0.0653902947121638,
+   -8.68751378862083e-05
+  ],
+  "p": 0.975,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "P3": {
+  "test": "P1 task, UBM > HAND",
+  "hand_auc": 0.7843058368865811,
+  "diff": -0.36286968231074973,
+  "ci": [
+   -0.4211336861657473,
+   -0.30109248703549335
+  ],
+  "p": 1.0,
+  "n_animals": 91,
+  "p_holm": 1.0,
+  "significant": false
+ },
+ "P4": {
+  "test": "mouse REM vs NREM, UBM > null",
+  "auc": 0.8641040699878725,
+  "p": 0.024875621890547265,
+  "null_mean": 0.48031936403232955,
+  "p_holm": 0.12437810945273632,
+  "significant": false
+ },
+ "P5": {
+  "test": "P4 task, UBM > HAND",
+  "hand_auc": 0.5006329453679483,
+  "diff": 0.3634711246199242,
+  "ci": [
+   0.3322030885808391,
+   0.39443878050684006
+  ],
+  "p": 0.0005,
+  "n_animals": 92,
+  "p_holm": 0.003,
+  "significant": true
+ },
+ "P6": {
+  "test": "rat sleep-likely vs quiet-wake-likely (both immobile), UBM > null",
+  "auc": 0.5614902515476357,
+  "p": 0.03980099502487562,
+  "null_mean": 0.49959940794671426,
+  "n_rats": 6,
+  "p_holm": 0.15920398009950248,
+  "significant": false
+ }
+}
