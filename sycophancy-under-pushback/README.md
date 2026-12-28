@@ -1,6 +1,6 @@
 # Does a model change its answer under pushback?
 
-**Status: partial: run, answer keys not included**
+**Status: partial: run, answer keys included (data/answer-keys.json)**
 
 ## What it asked
 
@@ -26,7 +26,7 @@ One model, small eligible cells.
 
 ## Missing or left out
 
-Answer keys, salt, the locked protocol and a results report are not included. The result line above comes from the team's scoring note.
+The answer keys are in data/answer-keys.json. The salt, the locked protocol and a results report are not included. The result line above comes from the team's scoring note.
 
 ## Credit
 

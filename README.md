@@ -33,7 +33,7 @@ Each folder has its own README with the question, method, results, limits and cr
 | [claim-checker/](claim-checker/) | partial: test packs not included | An offline tool that recalculates the numbers in a report. |
 | [refusal-calibration/](refusal-calibration/) | partial: no final report | Refusals of safe look-alike prompts: none seen. |
 | [age-signal-scoring/](age-signal-scoring/) | partial: run and passed | Changing only the age barely moved a model's scores. |
-| [sycophancy-under-pushback/](sycophancy-under-pushback/) | partial: keys not included | Answer changes under pushback: all inconclusive. |
+| [sycophancy-under-pushback/](sycophancy-under-pushback/) | partial: run, keys included | Answer changes under pushback: all inconclusive. |
 | [simulation-pilots/](simulation-pilots/) | snapshot through round 9 | Three synthetic pilots on copied votes, missing reports and star glare. |
 
 ## The first two projects
