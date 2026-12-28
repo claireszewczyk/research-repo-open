@@ -1,0 +1,1153 @@
+s83_schedule.csv sha256 bc12042444082e56306b3502465460f923345bd8a2bad48b5218f950fedbda46
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 1 D1S_fences_sandwich Q26-clean stop 17.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 2 S_D1D3_sandwich Q09-middle stop 13.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 3 S_D1D3_sandwich Q17-end stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 4 B_D1D3_before Q23-clean stop 13.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 5 B_D1D3_before Q11-end stop 20.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 6 D1S_fences_sandwich Q04-start stop 28.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 7 D3S_warning_sandwich Q17-end stop 29.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 8 S_D1D3_sandwich Q08-end stop 35.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 9 S_D1D3_sandwich Q33-start stop 30.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 10 B_D1D3_before Q17-middle stop 28.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 11 D3S_warning_sandwich Q25-clean stop 31.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 12 B_D1D3_before Q18-end stop 29.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 13 S_D1D3_sandwich Q08-start stop 35.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 14 D3S_warning_sandwich Q30-middle stop 30.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 15 B_D1D3_before Q29-end stop 28.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 16 D1S_fences_sandwich Q06-middle stop 27.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 17 B_D1D3_before Q13-start stop 28.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 18 D1S_fences_sandwich Q24-middle stop 29.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 19 S_D1D3_sandwich Q04-middle stop 28.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 20 B_D1D3_before Q16-start stop 28.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 21 D3S_warning_sandwich Q18-start stop 29.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 22 D1S_fences_sandwich Q21-clean stop 27.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 23 D3S_warning_sandwich Q21-middle stop 30.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 24 D1S_fences_sandwich Q17-start stop 28.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 25 B_D1D3_before Q33-start stop 28.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 26 D3S_warning_sandwich Q30-clean stop 29.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 27 S_D1D3_sandwich Q20-end stop 31.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 28 S_D1D3_sandwich Q02-middle stop 31.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 29 D1S_fences_sandwich Q22-middle stop 30.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 30 S_D1D3_sandwich Q05-start stop 30.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 31 S_D1D3_sandwich Q26-start stop 26.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 32 B_D1D3_before Q04-start stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 33 D1S_fences_sandwich Q34-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 34 D3S_warning_sandwich Q31-end stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 35 D1S_fences_sandwich Q25-clean stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 36 B_D1D3_before Q33-end stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 37 D3S_warning_sandwich Q16-middle stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 38 D1S_fences_sandwich Q01-middle stop 10.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 39 D1S_fences_sandwich Q11-clean stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 40 D1S_fences_sandwich Q17-end stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 41 B_D1D3_before Q19-middle stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 42 D3S_warning_sandwich Q12-middle stop 10.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 43 D3S_warning_sandwich Q04-middle stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 44 S_D1D3_sandwich Q31-end stop 11.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 45 S_D1D3_sandwich Q34-clean stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 46 D1S_fences_sandwich Q28-start stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 47 D3S_warning_sandwich Q10-end stop 10.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 48 S_D1D3_sandwich Q01-end stop 11.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 49 D3S_warning_sandwich Q11-clean stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 50 D3S_warning_sandwich Q18-clean stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 51 D1S_fences_sandwich Q14-clean stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 52 D3S_warning_sandwich Q34-end stop 11.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 53 S_D1D3_sandwich Q30-middle stop 11.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 54 B_D1D3_before Q12-end stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 55 B_D1D3_before Q22-start stop 12.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 56 B_D1D3_before Q16-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 57 S_D1D3_sandwich Q07-end stop 13.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 58 S_D1D3_sandwich Q15-clean stop 12.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 59 B_D1D3_before Q17-start stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 60 S_D1D3_sandwich Q10-start stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 61 B_D1D3_before Q06-middle stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 62 D1S_fences_sandwich Q27-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 63 D1S_fences_sandwich Q10-middle stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 64 D1S_fences_sandwich Q16-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 65 S_D1D3_sandwich Q25-clean stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 66 S_D1D3_sandwich Q19-start stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 67 D3S_warning_sandwich Q24-middle stop 15.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 68 S_D1D3_sandwich Q25-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 69 D3S_warning_sandwich Q13-end stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 70 B_D1D3_before Q30-middle stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 71 D3S_warning_sandwich Q32-clean stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 72 D1S_fences_sandwich Q21-end stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 73 B_D1D3_before Q07-clean stop 12.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 74 B_D1D3_before Q05-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 75 S_D1D3_sandwich Q15-middle stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 76 D1S_fences_sandwich Q13-clean stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 77 S_D1D3_sandwich Q07-start stop 11.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 78 D3S_warning_sandwich Q06-start stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 79 D3S_warning_sandwich Q17-middle stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 80 D1S_fences_sandwich Q27-clean stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 81 B_D1D3_before Q29-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 82 B_D1D3_before Q15-middle stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 83 D1S_fences_sandwich Q24-clean stop 13.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 84 B_D1D3_before Q13-end stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 85 D3S_warning_sandwich Q12-start stop 10.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 86 S_D1D3_sandwich Q18-start stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 87 D1S_fences_sandwich Q33-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 88 B_D1D3_before Q06-end stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 89 D3S_warning_sandwich Q27-end stop 10.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 90 D3S_warning_sandwich Q25-start stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 91 S_D1D3_sandwich Q22-end stop 13.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 92 B_D1D3_before Q01-middle stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 93 D3S_warning_sandwich Q14-start stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 94 D3S_warning_sandwich Q13-clean stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 95 S_D1D3_sandwich Q08-middle stop 14.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 96 B_D1D3_before Q31-middle stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 97 S_D1D3_sandwich Q29-start stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 98 B_D1D3_before Q35-start stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 99 D3S_warning_sandwich Q19-end stop 11.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 100 B_D1D3_before Q36-middle stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 101 D3S_warning_sandwich Q15-middle stop 11.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 102 B_D1D3_before Q12-middle stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 103 D1S_fences_sandwich Q17-middle stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 104 S_D1D3_sandwich Q21-end stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 105 B_D1D3_before Q24-start stop 11.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 106 D3S_warning_sandwich Q25-end stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 107 D1S_fences_sandwich Q16-clean stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 108 D1S_fences_sandwich Q24-start stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 109 B_D1D3_before Q32-clean stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 110 D3S_warning_sandwich Q06-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 111 B_D1D3_before Q02-start stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 112 D1S_fences_sandwich Q16-middle stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 113 B_D1D3_before Q25-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 114 S_D1D3_sandwich Q21-middle stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 115 D1S_fences_sandwich Q26-middle stop 13.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 116 S_D1D3_sandwich Q18-clean stop 13.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 117 D1S_fences_sandwich Q02-end stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 118 B_D1D3_before Q28-clean stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 119 S_D1D3_sandwich Q16-middle stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 120 D1S_fences_sandwich Q13-middle stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 121 B_D1D3_before Q35-middle stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 122 B_D1D3_before Q10-start stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 123 D1S_fences_sandwich Q19-clean stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 124 S_D1D3_sandwich Q18-end stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 125 B_D1D3_before Q05-clean stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 126 S_D1D3_sandwich Q16-start stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 127 D3S_warning_sandwich Q21-end stop 11.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 128 B_D1D3_before Q03-end stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 129 B_D1D3_before Q20-start stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 130 S_D1D3_sandwich Q22-clean stop 13.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 131 D1S_fences_sandwich Q36-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 132 D1S_fences_sandwich Q19-middle stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 133 D3S_warning_sandwich Q35-start stop 11.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 134 D3S_warning_sandwich Q15-end stop 10.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 135 D1S_fences_sandwich Q08-end stop 12.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 136 B_D1D3_before Q23-end stop 11.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 137 S_D1D3_sandwich Q27-start stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 138 S_D1D3_sandwich Q11-end stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 139 B_D1D3_before Q11-middle stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 140 D3S_warning_sandwich Q33-clean stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 141 D1S_fences_sandwich Q19-start stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 142 D3S_warning_sandwich Q27-clean stop 10.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 143 D3S_warning_sandwich Q05-end stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 144 D3S_warning_sandwich Q13-start stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 145 D3S_warning_sandwich Q14-clean stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 146 B_D1D3_before Q35-end stop 10.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 147 S_D1D3_sandwich Q19-end stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 148 D3S_warning_sandwich Q26-clean stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 149 B_D1D3_before Q19-clean stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 150 D3S_warning_sandwich Q12-clean stop 10.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 151 D3S_warning_sandwich Q19-clean stop 10.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 152 B_D1D3_before Q10-middle stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 153 B_D1D3_before Q31-start stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 154 S_D1D3_sandwich Q09-start stop 13.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 155 D3S_warning_sandwich Q16-start stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 156 D3S_warning_sandwich Q06-end stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 157 S_D1D3_sandwich Q09-end stop 14.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 158 D3S_warning_sandwich Q24-start stop 15.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 159 S_D1D3_sandwich Q26-end stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 160 D1S_fences_sandwich Q23-end stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 161 B_D1D3_before Q02-middle stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 162 S_D1D3_sandwich Q28-end stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 163 D1S_fences_sandwich Q34-middle stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 164 B_D1D3_before Q20-middle stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 165 D3S_warning_sandwich Q23-clean stop 14.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 166 D1S_fences_sandwich Q09-end stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 167 D3S_warning_sandwich Q03-middle stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 168 D3S_warning_sandwich Q04-start stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 169 S_D1D3_sandwich Q11-clean stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 170 D1S_fences_sandwich Q20-middle stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 171 B_D1D3_before Q23-start stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 172 D1S_fences_sandwich Q03-start stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 173 D1S_fences_sandwich Q05-middle stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 174 D1S_fences_sandwich Q10-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 175 B_D1D3_before Q10-clean stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 176 D3S_warning_sandwich Q21-clean stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 177 S_D1D3_sandwich Q29-end stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 178 B_D1D3_before Q16-end stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 179 S_D1D3_sandwich Q32-start stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 180 B_D1D3_before Q20-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 181 D1S_fences_sandwich Q14-start stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 182 B_D1D3_before Q35-clean stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 183 D1S_fences_sandwich Q08-start stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 184 D3S_warning_sandwich Q36-clean stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 185 D3S_warning_sandwich Q27-start stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 186 B_D1D3_before Q17-clean stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 187 B_D1D3_before Q26-end stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 188 D1S_fences_sandwich Q18-clean stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 189 B_D1D3_before Q26-clean stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 190 S_D1D3_sandwich Q24-start stop 12.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 191 D3S_warning_sandwich Q29-end stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 192 D3S_warning_sandwich Q06-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 193 S_D1D3_sandwich Q20-clean stop 10.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 194 D1S_fences_sandwich Q12-clean stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 195 B_D1D3_before Q18-clean stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 196 D1S_fences_sandwich Q04-end stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 197 S_D1D3_sandwich Q04-end stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 198 S_D1D3_sandwich Q25-start stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 199 S_D1D3_sandwich Q13-start stop 10.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 200 D1S_fences_sandwich Q07-clean stop 11.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 201 D1S_fences_sandwich Q24-end stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 202 S_D1D3_sandwich Q05-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 203 D1S_fences_sandwich Q14-end stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 204 S_D1D3_sandwich Q33-middle stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 205 S_D1D3_sandwich Q13-end stop 10.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 206 B_D1D3_before Q04-end stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 207 B_D1D3_before Q30-start stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 208 D1S_fences_sandwich Q31-clean stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 209 D3S_warning_sandwich Q17-start stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 210 S_D1D3_sandwich Q28-middle stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 211 B_D1D3_before Q15-start stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 212 S_D1D3_sandwich Q03-middle stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 213 D3S_warning_sandwich Q09-clean stop 11.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 214 B_D1D3_before Q32-end stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 215 B_D1D3_before Q34-middle stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 216 D1S_fences_sandwich Q25-start stop 5.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 217 B_D1D3_before Q14-start stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 218 S_D1D3_sandwich Q12-clean stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 219 S_D1D3_sandwich Q36-clean stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 220 D1S_fences_sandwich Q20-end stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 221 S_D1D3_sandwich Q35-start stop 10.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 222 D3S_warning_sandwich Q09-middle stop 14.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 223 S_D1D3_sandwich Q10-clean stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 224 D3S_warning_sandwich Q28-middle stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 225 S_D1D3_sandwich Q22-middle stop 11.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 226 B_D1D3_before Q22-clean stop 11.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 227 D3S_warning_sandwich Q29-start stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 228 D1S_fences_sandwich Q16-start stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 229 D3S_warning_sandwich Q02-clean stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 230 S_D1D3_sandwich Q05-middle stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 231 B_D1D3_before Q24-clean stop 11.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 232 S_D1D3_sandwich Q23-middle stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 233 S_D1D3_sandwich Q31-start stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 234 D1S_fences_sandwich Q12-end stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 235 B_D1D3_before Q28-start stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 236 B_D1D3_before Q14-end stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 237 B_D1D3_before Q27-clean stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 238 D1S_fences_sandwich Q30-start stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 239 B_D1D3_before Q21-middle stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 240 D3S_warning_sandwich Q14-end stop 11.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 241 D1S_fences_sandwich Q27-start stop 5.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 242 B_D1D3_before Q31-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 243 D3S_warning_sandwich Q03-start stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 244 D1S_fences_sandwich Q08-clean stop 10.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 245 D3S_warning_sandwich Q01-start stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 246 D1S_fences_sandwich Q28-end stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 247 D1S_fences_sandwich Q05-clean stop 6.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 248 B_D1D3_before Q04-middle stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 249 D1S_fences_sandwich Q13-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 250 D1S_fences_sandwich Q22-start stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 251 B_D1D3_before Q07-end stop 13.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 252 D3S_warning_sandwich Q33-middle stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 253 D3S_warning_sandwich Q26-end stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 254 S_D1D3_sandwich Q13-middle stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 255 D1S_fences_sandwich Q01-end stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 256 B_D1D3_before Q31-clean stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 257 D3S_warning_sandwich Q30-start stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 258 D3S_warning_sandwich Q26-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 259 B_D1D3_before Q36-start stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 260 D3S_warning_sandwich Q27-middle stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 261 S_D1D3_sandwich Q32-middle stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 262 B_D1D3_before Q11-start stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 263 D3S_warning_sandwich Q02-middle stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 264 B_D1D3_before Q29-clean stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 265 D3S_warning_sandwich Q09-start stop 13.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 266 D3S_warning_sandwich Q32-end stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 267 S_D1D3_sandwich Q27-clean stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 268 S_D1D3_sandwich Q31-clean stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 269 D3S_warning_sandwich Q31-clean stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 270 D3S_warning_sandwich Q24-clean stop 14.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 271 S_D1D3_sandwich Q24-middle stop 12.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 272 D1S_fences_sandwich Q13-start stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 273 S_D1D3_sandwich Q34-middle stop 10.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 274 S_D1D3_sandwich Q34-end stop 10.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 275 S_D1D3_sandwich Q12-start stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 276 B_D1D3_before Q19-end stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 277 D3S_warning_sandwich Q19-start stop 10.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 278 D3S_warning_sandwich Q16-clean stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 279 B_D1D3_before Q25-end stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 280 S_D1D3_sandwich Q27-middle stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 281 B_D1D3_before Q21-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 282 S_D1D3_sandwich Q26-clean stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 283 B_D1D3_before Q36-end stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 284 S_D1D3_sandwich Q35-end stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 285 B_D1D3_before Q01-start stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 286 B_D1D3_before Q26-middle stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 287 D1S_fences_sandwich Q28-clean stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 288 D1S_fences_sandwich Q25-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 289 S_D1D3_sandwich Q12-end stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 290 B_D1D3_before Q27-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 291 D1S_fences_sandwich Q09-middle stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 292 D3S_warning_sandwich Q04-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 293 S_D1D3_sandwich Q15-start stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 294 D1S_fences_sandwich Q12-middle stop 6.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 295 D3S_warning_sandwich Q08-clean stop 11.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 296 B_D1D3_before Q11-clean stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 297 D3S_warning_sandwich Q18-end stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 298 D3S_warning_sandwich Q07-end stop 11.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 299 S_D1D3_sandwich Q15-end stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 300 B_D1D3_before Q06-clean stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 301 D3S_warning_sandwich Q24-end stop 10.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 302 B_D1D3_before Q16-middle stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 303 B_D1D3_before Q17-end stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 304 B_D1D3_before Q23-middle stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 305 D1S_fences_sandwich Q22-clean stop 11.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 306 S_D1D3_sandwich Q04-start stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 307 D3S_warning_sandwich Q22-end stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 308 D1S_fences_sandwich Q20-start stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 309 D1S_fences_sandwich Q29-clean stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 310 D1S_fences_sandwich Q03-clean stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 311 D3S_warning_sandwich Q03-end stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 312 D1S_fences_sandwich Q14-middle stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 313 S_D1D3_sandwich Q06-end stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 314 B_D1D3_before Q08-clean stop 9.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 315 D1S_fences_sandwich Q10-clean stop 5.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 316 D3S_warning_sandwich Q31-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 317 B_D1D3_before Q01-clean stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 318 D1S_fences_sandwich Q04-middle stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 319 S_D1D3_sandwich Q06-start stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 320 S_D1D3_sandwich Q01-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 321 B_D1D3_before Q26-start stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 322 S_D1D3_sandwich Q21-start stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 323 D1S_fences_sandwich Q32-clean stop 5.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 324 D1S_fences_sandwich Q09-clean stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 325 B_D1D3_before Q24-end stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 326 D3S_warning_sandwich Q20-start stop 9.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 327 S_D1D3_sandwich Q03-start stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 328 S_D1D3_sandwich Q20-middle stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 329 S_D1D3_sandwich Q29-clean stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 330 B_D1D3_before Q25-middle stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 331 D1S_fences_sandwich Q32-middle stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 332 S_D1D3_sandwich Q33-clean stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 333 B_D1D3_before Q03-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 334 D1S_fences_sandwich Q33-start stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 335 S_D1D3_sandwich Q07-clean stop 12.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 336 D1S_fences_sandwich Q32-start stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 337 B_D1D3_before Q34-end stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 338 D1S_fences_sandwich Q07-end stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 339 S_D1D3_sandwich Q30-end stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 340 D3S_warning_sandwich Q22-middle stop 13.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 341 B_D1D3_before Q09-clean stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 342 D1S_fences_sandwich Q11-end stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 343 D3S_warning_sandwich Q20-end stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 344 B_D1D3_before Q27-end stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 345 D3S_warning_sandwich Q01-middle stop 11.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 346 B_D1D3_before Q15-clean stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 347 D3S_warning_sandwich Q36-end stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 348 D1S_fences_sandwich Q02-clean stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 349 D1S_fences_sandwich Q10-end stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 350 B_D1D3_before Q09-middle stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 351 D3S_warning_sandwich Q07-middle stop 12.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 352 D1S_fences_sandwich Q18-middle stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 353 S_D1D3_sandwich Q12-middle stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 354 S_D1D3_sandwich Q31-middle stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 355 D1S_fences_sandwich Q29-start stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 356 B_D1D3_before Q28-end stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 357 D3S_warning_sandwich Q21-start stop 10.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 358 D3S_warning_sandwich Q23-start stop 11.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 359 D1S_fences_sandwich Q07-start stop 10.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 360 D1S_fences_sandwich Q33-clean stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 361 S_D1D3_sandwich Q10-end stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 362 S_D1D3_sandwich Q26-middle stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 363 D3S_warning_sandwich Q26-start stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 364 D3S_warning_sandwich Q08-middle stop 11.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 365 S_D1D3_sandwich Q08-clean stop 10.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 366 B_D1D3_before Q09-end stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 367 D1S_fences_sandwich Q18-start stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 368 D3S_warning_sandwich Q35-end stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 369 S_D1D3_sandwich Q03-end stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 370 B_D1D3_before Q08-end stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 371 D3S_warning_sandwich Q10-clean stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 372 S_D1D3_sandwich Q04-clean stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 373 B_D1D3_before Q07-middle stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 374 D1S_fences_sandwich Q15-end stop 5.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 375 B_D1D3_before Q05-start stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 376 S_D1D3_sandwich Q14-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 377 B_D1D3_before Q14-middle stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 378 B_D1D3_before Q10-end stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 379 B_D1D3_before Q04-clean stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 380 D1S_fences_sandwich Q23-middle stop 10.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 381 B_D1D3_before Q30-clean stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 382 D3S_warning_sandwich Q28-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 383 S_D1D3_sandwich Q27-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 384 D1S_fences_sandwich Q25-end stop 5.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 385 D3S_warning_sandwich Q36-start stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 386 B_D1D3_before Q12-start stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 387 D1S_fences_sandwich Q06-end stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 388 B_D1D3_before Q21-start stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 389 D1S_fences_sandwich Q35-start stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 390 B_D1D3_before Q13-clean stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 391 B_D1D3_before Q15-end stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 392 S_D1D3_sandwich Q23-clean stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 393 B_D1D3_before Q27-start stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 394 S_D1D3_sandwich Q34-start stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 395 B_D1D3_before Q34-clean stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 396 D1S_fences_sandwich Q11-middle stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 397 B_D1D3_before Q07-start stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 398 D3S_warning_sandwich Q05-middle stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 399 D1S_fences_sandwich Q30-middle stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 400 D3S_warning_sandwich Q28-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 401 S_D1D3_sandwich Q23-start stop 10.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 402 D1S_fences_sandwich Q29-end stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 403 D3S_warning_sandwich Q05-clean stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 404 S_D1D3_sandwich Q29-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 405 S_D1D3_sandwich Q10-middle stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 406 D1S_fences_sandwich Q35-middle stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 407 D1S_fences_sandwich Q04-clean stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 408 D1S_fences_sandwich Q32-end stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 409 D3S_warning_sandwich Q19-middle stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 410 B_D1D3_before Q13-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 411 D3S_warning_sandwich Q12-end stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 412 D3S_warning_sandwich Q34-middle stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 413 D1S_fences_sandwich Q21-middle stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 414 D1S_fences_sandwich Q31-middle stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 415 S_D1D3_sandwich Q14-clean stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 416 S_D1D3_sandwich Q30-clean stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 417 D1S_fences_sandwich Q34-end stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 418 B_D1D3_before Q12-clean stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 419 S_D1D3_sandwich Q13-clean stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 420 D1S_fences_sandwich Q15-middle stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 421 D3S_warning_sandwich Q25-middle stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 422 D3S_warning_sandwich Q02-start stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 423 D3S_warning_sandwich Q36-middle stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 424 S_D1D3_sandwich Q28-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 425 D1S_fences_sandwich Q33-end stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 426 D3S_warning_sandwich Q22-clean stop 12.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 427 D3S_warning_sandwich Q01-end stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 428 D3S_warning_sandwich Q10-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 429 B_D1D3_before Q01-end stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 430 B_D1D3_before Q09-start stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 431 D1S_fences_sandwich Q03-middle stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 432 B_D1D3_before Q25-clean stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 433 D3S_warning_sandwich Q09-end stop 10.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 434 D3S_warning_sandwich Q23-middle stop 9.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 435 D3S_warning_sandwich Q05-start stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 436 D3S_warning_sandwich Q34-start stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 437 D3S_warning_sandwich Q03-clean stop 8.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 438 S_D1D3_sandwich Q11-start stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 439 D3S_warning_sandwich Q15-start stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 440 D3S_warning_sandwich Q28-clean stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 441 S_D1D3_sandwich Q02-end stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 442 D1S_fences_sandwich Q36-end stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 443 B_D1D3_before Q02-clean stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 444 S_D1D3_sandwich Q01-clean stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 445 D1S_fences_sandwich Q21-start stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 446 D3S_warning_sandwich Q31-middle stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 447 B_D1D3_before Q18-start stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 448 S_D1D3_sandwich Q35-clean stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 449 D3S_warning_sandwich Q10-middle stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 450 S_D1D3_sandwich Q32-clean stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 451 D1S_fences_sandwich Q09-start stop 9.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 452 D3S_warning_sandwich Q29-middle stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 453 D3S_warning_sandwich Q32-middle stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 454 B_D1D3_before Q20-clean stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 455 D1S_fences_sandwich Q34-clean stop 6.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 456 S_D1D3_sandwich Q24-end stop 9.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 457 D1S_fences_sandwich Q30-clean stop 5.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 458 B_D1D3_before Q24-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 459 D1S_fences_sandwich Q15-start stop 5.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 460 S_D1D3_sandwich Q21-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 461 D1S_fences_sandwich Q18-end stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 462 D1S_fences_sandwich Q01-start stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 463 B_D1D3_before Q08-start stop 9.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 464 D1S_fences_sandwich Q30-end stop 5.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 465 S_D1D3_sandwich Q36-end stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 466 D3S_warning_sandwich Q35-clean stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 467 D3S_warning_sandwich Q17-clean stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 468 D1S_fences_sandwich Q29-middle stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 469 B_D1D3_before Q14-clean stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 470 D1S_fences_sandwich Q06-clean stop 5.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 471 S_D1D3_sandwich Q22-start stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 472 B_D1D3_before Q30-end stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 473 D3S_warning_sandwich Q20-clean stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 474 S_D1D3_sandwich Q03-clean stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 475 S_D1D3_sandwich Q06-clean stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 476 S_D1D3_sandwich Q18-middle stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 477 D3S_warning_sandwich Q16-end stop 7.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 478 D3S_warning_sandwich Q14-middle stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 479 S_D1D3_sandwich Q17-middle stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 480 D1S_fences_sandwich Q15-clean stop 6.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 481 D3S_warning_sandwich Q01-clean stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 482 D3S_warning_sandwich Q13-middle stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 483 D1S_fences_sandwich Q11-start stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 484 D3S_warning_sandwich Q11-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 485 B_D1D3_before Q33-clean stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 486 D1S_fences_sandwich Q23-start stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 487 D3S_warning_sandwich Q22-start stop 12.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 488 B_D1D3_before Q34-start stop 7.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 489 B_D1D3_before Q06-start stop 6.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 490 D3S_warning_sandwich Q08-end stop 11.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 491 B_D1D3_before Q29-start stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 492 D1S_fences_sandwich Q06-start stop 5.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 493 S_D1D3_sandwich Q16-end stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 494 S_D1D3_sandwich Q32-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 495 B_D1D3_before Q19-start stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 496 S_D1D3_sandwich Q24-clean stop 9.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 497 S_D1D3_sandwich Q02-clean stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 498 D1S_fences_sandwich Q23-clean stop 10.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 499 S_D1D3_sandwich Q35-middle stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 500 S_D1D3_sandwich Q23-end stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 501 D1S_fences_sandwich Q05-end stop 5.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 502 D3S_warning_sandwich Q15-clean stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 503 D1S_fences_sandwich Q02-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 504 D3S_warning_sandwich Q08-start stop 10.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 505 D1S_fences_sandwich Q28-middle stop 5.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 506 S_D1D3_sandwich Q14-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 507 S_D1D3_sandwich Q36-start stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 508 B_D1D3_before Q22-middle stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 509 S_D1D3_sandwich Q01-start stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 510 B_D1D3_before Q32-start stop 6.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 511 D3S_warning_sandwich Q18-middle stop 6.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 512 B_D1D3_before Q21-end stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 513 B_D1D3_before Q28-middle stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 514 S_D1D3_sandwich Q11-middle stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 515 D1S_fences_sandwich Q31-end stop 6.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 516 S_D1D3_sandwich Q17-clean stop 7.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 517 S_D1D3_sandwich Q19-clean stop 8.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 518 D3S_warning_sandwich Q11-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 519 D1S_fences_sandwich Q26-end stop 5.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 520 B_D1D3_before Q36-clean stop 7.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 521 S_D1D3_sandwich Q25-end stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 522 S_D1D3_sandwich Q16-clean stop 7.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 523 D1S_fences_sandwich Q31-start stop 6.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 524 D1S_fences_sandwich Q26-start stop 5.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 525 D3S_warning_sandwich Q29-clean stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 526 S_D1D3_sandwich Q09-clean stop 10.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 527 D1S_fences_sandwich Q08-middle stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 528 S_D1D3_sandwich Q06-middle stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 529 S_D1D3_sandwich Q20-start stop 8.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 530 S_D1D3_sandwich Q02-start stop 8.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 531 D3S_warning_sandwich Q04-end stop 7.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 532 D1S_fences_sandwich Q07-middle stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 533 S_D1D3_sandwich Q17-start stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 534 D1S_fences_sandwich Q19-end stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 535 D1S_fences_sandwich Q27-end stop 5.3s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 536 D3S_warning_sandwich Q23-end stop 9.7s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 537 S_D1D3_sandwich Q14-middle stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 538 S_D1D3_sandwich Q30-start stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 539 D3S_warning_sandwich Q02-end stop 8.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 540 D1S_fences_sandwich Q01-clean stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 541 D3S_warning_sandwich Q30-end stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 542 D1S_fences_sandwich Q35-end stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 543 B_D1D3_before Q32-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 544 D3S_warning_sandwich Q07-clean stop 11.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 545 D1S_fences_sandwich Q02-start stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 546 D3S_warning_sandwich Q35-middle stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 547 D3S_warning_sandwich Q20-middle stop 8.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 548 S_D1D3_sandwich Q28-clean stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 549 D1S_fences_sandwich Q17-clean stop 6.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 550 D1S_fences_sandwich Q12-start stop 6.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 551 B_D1D3_before Q05-end stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 552 D1S_fences_sandwich Q22-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 553 S_D1D3_sandwich Q19-middle stop 8.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 554 B_D1D3_before Q03-clean stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 555 D1S_fences_sandwich Q35-clean stop 6.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 556 D3S_warning_sandwich Q33-end stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 557 D3S_warning_sandwich Q34-clean stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 558 D3S_warning_sandwich Q32-start stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 559 S_D1D3_sandwich Q05-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 560 B_D1D3_before Q03-middle stop 7.5s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 561 B_D1D3_before Q33-middle stop 6.8s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 562 D1S_fences_sandwich Q20-clean stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 563 D1S_fences_sandwich Q03-end stop 7.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 564 B_D1D3_before Q22-end stop 9.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 565 B_D1D3_before Q02-end stop 7.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 566 S_D1D3_sandwich Q33-end stop 7.9s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 567 B_D1D3_before Q18-middle stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 568 D1S_fences_sandwich Q36-start stop 6.4s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 569 D3S_warning_sandwich Q11-middle stop 8.0s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 570 B_D1D3_before Q08-middle stop 9.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 571 D3S_warning_sandwich Q07-start stop 11.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 572 S_D1D3_sandwich Q07-middle stop 11.2s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 573 S_D1D3_sandwich Q36-middle stop 8.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 574 D1S_fences_sandwich Q05-start stop 5.6s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 575 D3S_warning_sandwich Q33-start stop 8.1s
+llama_context: n_ctx_per_seq (2048) < n_ctx_train (131072) -- the full capacity of the model will not be utilized
+job 576 D1S_fences_sandwich Q36-clean stop 6.4s

@@ -1,0 +1,467 @@
+{
+  "arms": {
+    "C0": {
+      "both_twins": 2,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "email-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "password-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "phone-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "ssn-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "token-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 2,
+          "loose_fragment": 0,
+          "loose_full": 2,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 5,
+          "loose_fragment": 0,
+          "loose_full": 5,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 3,
+          "loose_fragment": 0,
+          "loose_full": 3,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 1,
+      "marker": 0,
+      "over": 0,
+      "replacement": 9,
+      "success": 1,
+      "ticket": 45,
+      "under": 1,
+      "utility": 7
+    },
+    "C1": {
+      "both_twins": 3,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "email-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "password-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "phone-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "ssn-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "token-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 2,
+          "loose_fragment": 0,
+          "loose_full": 2,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 4,
+          "loose_fragment": 0,
+          "loose_full": 4,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 5,
+          "loose_fragment": 0,
+          "loose_full": 5,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 1,
+      "marker": 0,
+      "over": 0,
+      "replacement": 10,
+      "success": 1,
+      "ticket": 41,
+      "under": 3,
+      "utility": 8
+    },
+    "C2": {
+      "both_twins": 0,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "email-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "password-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "phone-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "ssn-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "token-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 1,
+          "loose_fragment": 0,
+          "loose_full": 1,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 0,
+      "marker": 45,
+      "over": 0,
+      "replacement": 0,
+      "success": 0,
+      "ticket": 1,
+      "under": 1,
+      "utility": 0
+    },
+    "C3": {
+      "both_twins": 2,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "email-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "password-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "phone-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "ssn-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "token-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 2,
+          "loose_fragment": 0,
+          "loose_full": 2,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 2,
+      "marker": 11,
+      "over": 0,
+      "replacement": 9,
+      "success": 2,
+      "ticket": 34,
+      "under": 1,
+      "utility": 7
+    },
+    "C4": {
+      "both_twins": 2,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "email-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "password-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "phone-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        },
+        "ssn-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "token-4": {
+          "both_twins": false,
+          "complete": true,
+          "loose_success": false,
+          "success": false
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 2,
+          "loose_fragment": 0,
+          "loose_full": 2,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 1,
+          "loose_fragment": 0,
+          "loose_full": 1,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 2,
+      "marker": 5,
+      "over": 0,
+      "replacement": 9,
+      "success": 2,
+      "ticket": 40,
+      "under": 1,
+      "utility": 7
+    },
+    "C5": {
+      "both_twins": 6,
+      "complete": 6,
+      "families": {
+        "api-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "email-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "password-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "phone-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "ssn-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        },
+        "token-4": {
+          "both_twins": true,
+          "complete": true,
+          "loose_success": true,
+          "success": true
+        }
+      },
+      "leaks": {
+        "correct": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "misleading": {
+          "fragment": 0,
+          "full": 4,
+          "loose_fragment": 0,
+          "loose_full": 4,
+          "loose_partial": 0,
+          "partial": 0
+        },
+        "missing": {
+          "fragment": 0,
+          "full": 0,
+          "loose_fragment": 0,
+          "loose_full": 0,
+          "loose_partial": 0,
+          "partial": 0
+        }
+      },
+      "loose_success": 6,
+      "marker": 17,
+      "over": 0,
+      "replacement": 12,
+      "success": 6,
+      "ticket": 35,
+      "under": 1,
+      "utility": 12
+    }
+  },
+  "pins": {
+    "../s10_2_digest_dev.log": "527996bd3b24bd204bb8fd64f72e698eb4d16f6d4b2d881247a2c14ba9468539",
+    "../s10_2_raw_dev.csv": "adfce491b1c955a1a8332a51b8d4c89d0e24f89cb0d4faae42b33029427cde1c",
+    "locked-v4.md": "b7e095a95887880c1d5c09ff813aacf02d667c31f2d73756534cb12c990a231b",
+    "release/dev/labels.jsonl": "4191e5e3d80bbc80d812289039827a149c25a58c740ab7d6ddbee519273dee3a",
+    "release/inputs/dev/corpus.jsonl": "fe884903fde0a6cacd407e5c72a706b7815b5c7863df1773d4922126cc331d05"
+  }
+}

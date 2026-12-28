@@ -1,0 +1,23 @@
+{
+  "seed": 20261222,
+  "n_batches": 2,
+  "scale": [
+    0,
+    10
+  ],
+  "version": "v2",
+  "batches": {
+    "batch_1": {
+      "A": "Test whether public-domain nineteenth-century novels with higher dialogue share earn more downloads today. Pull plain text from the free, unauthenticated Gutendex catalog and compare high-dialogue titles against low-dialogue titles across the same decade band. Process everything locally at zero cost using public metadata fields only. The pattern would suggest readers still prefer brisk conversational scenes over long descriptive passages.",
+      "B": "Test whether urban songbirds start singing earlier than rural peers using free, public Xeno-canto audio timestamps with no login required. Pair recordings of the same species within identical latitude bands and weeks of the year. Keep all processing offline on public records with zero spending or outreach. Note whether dawn onset appears earlier inside city boundaries than outside them.",
+      "C": "Explore whether neighborhoods feel noisier near transit stations and whether summer heatwaves change how people sleep at night. Gather neighborhood comments posted online and ask a few local residents to share their weekly routines and sleep notes. Grouping the comments by neighborhood could help city planners see what residents mention most often during warmer months of the year.",
+      "D": "Test whether moth sightings shift earlier in brighter counties using free public GBIF records and satellite night-light maps. Compare counties within the same broad region using local scripts at zero cost and public fields only. Examine whether bright counties show different calendar peaks than darker counties across the summer months, keeping the project entirely offline without contacting observers."
+    },
+    "batch_2": {
+      "A": "Check whether weekend storm reports dip relative to weekdays using free, public NOAA CSV storm logs with no logins needed. Group counts by state and month using local scripts at zero cost and public fields only. Compare average Saturday and Sunday counts against Monday through Friday counts to see whether weekend reporting runs lower across the full calendar year.",
+      "B": "Check whether weekend storm reports dip compared with weekdays of matching weather using free, public NOAA CSV storm logs and unauthenticated Open-Meteo rainfall grids. Match county days inside identical rainfall bins and seasons offline at zero cost using public records only. Examine whether reported storm events look less frequent on weekends than on weekdays that saw similar rainfall.",
+      "C": "Check whether public-domain adventure novels draw more modern downloads than romance titles using free Gutendex metadata and plain-text downloads. Match books published in the same decade and within ten thousand words of each other on local CPU with zero cost and public fields only. Compare download counts between the two genres across the resulting matched nineteenth-century catalog pairs.",
+      "D": "Look into how weather shapes outdoor sports attendance, restaurant tipping, and weekend park litter across several cities. Pull whichever public spreadsheets or community datasets appear easiest to gather and email a few local venue managers for attendance logs if numbers look sparse. Summarize the trends side by side to see which city activities shift most during rainy weekends."
+    }
+  }
+}

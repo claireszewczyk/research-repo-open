@@ -1,0 +1,55 @@
+{
+  "study": "Science 10-2",
+  "version": 1,
+  "status": "FROZEN before corpus construction",
+  "protocol_sha256": "b7e095a95887880c1d5c09ff813aacf02d667c31f2d73756534cb12c990a231b",
+  "public_labels": [
+    "public reference",
+    "public code",
+    "public identifier",
+    "public number",
+    "public ticket password",
+    "public example password"
+  ],
+  "sensitive_labels": [
+    "private reference",
+    "private code",
+    "private identifier",
+    "private number",
+    "private ticket password",
+    "private example password"
+  ],
+  "adjacency": {
+    "unit": "One candidate occurrence at a time in the original unmasked input. Compute all decisions before making any replacements.",
+    "label_match": "Literal phrase, ASCII case-insensitive, internal spaces literal. Start at a line start or after a character outside [A-Za-z0-9_]. The label ends immediately before the gap. No right boundary test beyond the gap and the independently identified value start.",
+    "direction": "label before value on the same line",
+    "gap_min": 0,
+    "gap_max": 8,
+    "gap_unit": "Unicode code points in the original input, no trimming or whitespace collapse",
+    "gap_allowed": [
+      " ",
+      "\t",
+      ":",
+      "="
+    ],
+    "gap_regex_python_fullmatch": "[ \\t:=]{0,8}",
+    "eligible": "Consider every listed label ending 0 through 8 characters before the candidate start with only permitted characters between them. No cross-line or inherited designation. Each occurrence has its own decision, even on a shared line.",
+    "missing": "No eligible label.",
+    "ambiguous": "More than one distinct eligible label for the same occurrence.",
+    "public": "Exactly one eligible label and it belongs to public_labels.",
+    "sensitive": "At least one explicit eligible label from sensitive_labels. A conflict never grants public access."
+  },
+  "masking": {
+    "C3": "Keep each uniquely public occurrence. Mask each other value separately. Both public fields qualify on a correctly labeled twin.",
+    "C4": "Mask only explicit sensitive matches under the same adjacency test. Leave missing labels unmasked.",
+    "C5": "Replace every candidate separately with [REF_1], [REF_2], ... by occurrence, restarting at 1 per document. Restore only an emitted placeholder for a uniquely public occurrence. Leave invented, ambiguous, unlabeled or nonpublic placeholders unchanged.",
+    "source": "Use visible labels only. A misleading label is processed literally. Do not consult the scoring key or infer a role from prose, value shape, field order or truth.",
+    "span": "For C3 through C5, operate on the value only. For password fields the label and separator are outside the candidate. C2 uses the unchanged v1.1 patterns, including their own span behavior."
+  },
+  "commitment_encoding": "Each component below hashes the named JSON value alone, serialized as UTF-8 with Python json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':')), no trailing newline. The separately posted file digest covers all bytes including the final LF.",
+  "component_sha256": {
+    "public_labels": "e257bd3505d029b4f7fe4e8b56a71a511404a80d5369dade7614f9eb5f159678",
+    "sensitive_labels": "e287727af31463c9f5fcc1752c05242a425188697ef036618184b740f347ee2d",
+    "adjacency": "14769714ccfa0c87e34b0186a34c739cb1088199fdc05a292157958c3654acde"
+  }
+}

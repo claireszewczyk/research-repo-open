@@ -1,0 +1,7 @@
+You are answering a question about the transcript below. Use only the transcript.
+
+Transcript:
+{transcript}
+
+Question:
+{question}

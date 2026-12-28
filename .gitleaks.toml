@@ -1,0 +1,15 @@
+# Allowlist for known-FAKE values only. Every one was generated for a synthetic study
+# and unlocks nothing. See the README in each folder.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Synthetic secrets in the Science 10 studies and their scoring files"
+condition = "AND"
+paths = [
+  '''^s10-secret-leaks-in-summaries/(data|docs|results|replication-mistral)/''',
+  '''^s10-2-placeholder-masking/results/''',
+  '''^s10-3-guarded-restoration-PLAN/prelock-code-check/''',
+]
+regexTarget = "line"
+regexes = ['''synth_[A-Za-z0-9]+''', '''(?i)password''', '''(?i)(ref|fiction)_[A-Za-z0-9_]+''']

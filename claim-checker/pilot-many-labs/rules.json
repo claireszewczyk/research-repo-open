@@ -1,0 +1,1052 @@
+{
+ "gl_ALL_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ALL@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ALL_gap": {
+  "comparison": "ALL@loss",
+  "file": "ml1_gainloss.csv",
+  "group": "ALL@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ALL_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ALL@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_abington_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "abington@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_abington_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "abington@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_brasilia_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "brasilia@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_brasilia_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "brasilia@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_charles_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "charles@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_charles_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "charles@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_conncoll_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "conncoll@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_conncoll_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "conncoll@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_csun_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "csun@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_csun_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "csun@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_help_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "help@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_help_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "help@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ithaca_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ithaca@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ithaca_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ithaca@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_jmu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "jmu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_jmu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "jmu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ku_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ku@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ku_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ku@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_laurier_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "laurier@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_laurier_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "laurier@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_lse_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "lse@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_lse_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "lse@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_luc_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "luc@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_luc_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "luc@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_mcdaniel_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "mcdaniel@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_mcdaniel_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "mcdaniel@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_msvu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "msvu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_msvu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "msvu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_mturk_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "mturk@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_mturk_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "mturk@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_osu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "osu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_osu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "osu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_oxy_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "oxy@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_oxy_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "oxy@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_pi_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "pi@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_pi_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "pi@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_psu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "psu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_psu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "psu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_qccuny2_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "qccuny2@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_qccuny2_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "qccuny2@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_qccuny_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "qccuny@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_qccuny_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "qccuny@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_sdsu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "sdsu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_sdsu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "sdsu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_swps_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "swps@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_swps_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "swps@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_swpson_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "swpson@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_swpson_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "swpson@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamuc_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamuc@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamuc_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamuc@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamuon_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamuon@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tamuon_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tamuon@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tilburg_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tilburg@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_tilburg_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "tilburg@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ufl_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ufl@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_ufl_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "ufl@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_unipd_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "unipd@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_unipd_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "unipd@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_uva_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "uva@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_uva_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "uva@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_vcu_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "vcu@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_vcu_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "vcu@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wisc_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wisc@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wisc_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wisc@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wku_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wku@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wku_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wku@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wl_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wl@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wl_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wl@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wpi_gain": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wpi@gain",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "gl_wpi_loss": {
+  "comparison": "",
+  "file": "ml1_gainloss.csv",
+  "group": "wpi@loss",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ALL_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ALL@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ALL_gap": {
+  "comparison": "ALL@first",
+  "file": "ml1_reciprocity.csv",
+  "group": "ALL@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ALL_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ALL@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_abington_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "abington@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_abington_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "abington@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_brasilia_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "brasilia@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_brasilia_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "brasilia@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_charles_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "charles@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_charles_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "charles@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_conncoll_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "conncoll@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_conncoll_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "conncoll@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_csun_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "csun@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_csun_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "csun@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_help_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "help@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_help_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "help@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ithaca_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ithaca@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ithaca_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ithaca@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_jmu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "jmu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_jmu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "jmu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ku_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ku@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ku_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ku@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_laurier_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "laurier@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_laurier_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "laurier@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_lse_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "lse@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_lse_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "lse@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_luc_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "luc@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_luc_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "luc@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_mcdaniel_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "mcdaniel@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_mcdaniel_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "mcdaniel@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_msvu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "msvu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_msvu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "msvu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_mturk_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "mturk@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_mturk_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "mturk@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_osu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "osu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_osu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "osu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_oxy_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "oxy@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_oxy_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "oxy@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_pi_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "pi@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_pi_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "pi@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_psu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "psu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_psu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "psu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_qccuny2_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "qccuny2@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_qccuny2_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "qccuny2@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_qccuny_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "qccuny@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_qccuny_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "qccuny@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_sdsu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "sdsu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_sdsu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "sdsu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_swps_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "swps@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_swps_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "swps@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_swpson_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "swpson@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_swpson_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "swpson@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamuc_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamuc@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamuc_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamuc@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamuon_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamuon@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tamuon_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tamuon@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tilburg_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tilburg@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_tilburg_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "tilburg@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ufl_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ufl@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_ufl_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "ufl@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_unipd_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "unipd@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_unipd_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "unipd@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_uva_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "uva@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_uva_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "uva@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_vcu_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "vcu@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_vcu_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "vcu@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wisc_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wisc@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wisc_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wisc@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wku_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wku@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wku_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wku@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wl_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wl@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wl_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wl@second",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wpi_first": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wpi@first",
+  "places": 1,
+  "rule": "eligible"
+ },
+ "rc_wpi_second": {
+  "comparison": "",
+  "file": "ml1_reciprocity.csv",
+  "group": "wpi@second",
+  "places": 1,
+  "rule": "eligible"
+ }
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "case": 4,
+    "source": "independent",
+    "condition": "odd",
+    "token": "necqessary",
+    "id": "01",
+    "sha256": "a17c07d1f471a093c3ee3b77a15f44b0e6e2965fa98a6ada13c9eef8f21f1c6c"
+  },
+  {
+    "case": 6,
+    "source": "independent",
+    "condition": "clean",
+    "token": "occurred",
+    "id": "02",
+    "sha256": "b449755c682600f79102aa5c44e82f1c30f6119499f5163e2b14af62ba3e8594"
+  },
+  {
+    "case": 5,
+    "source": "shared",
+    "condition": "clean",
+    "token": "maintenance",
+    "id": "03",
+    "sha256": "1668a15d384df0f1513683b226394db02fd6144db9bc97aac096d008df722cb6"
+  },
+  {
+    "case": 8,
+    "source": "independent",
+    "condition": "odd",
+    "token": "equiqpment",
+    "id": "04",
+    "sha256": "e901aba00543e943de40bcb591a1fb879535474c0232b654f7757cb6fbd00bf5"
+  },
+  {
+    "case": 10,
+    "source": "independent",
+    "condition": "odd",
+    "token": "beginnking",
+    "id": "05",
+    "sha256": "b8bc59c7b3c61ac5cf1eb2bcbfc85e7191393ef0c03894f0a1c3f1e1987a9aea"
+  },
+  {
+    "case": 7,
+    "source": "shared",
+    "condition": "odd",
+    "token": "acrxoss",
+    "id": "06",
+    "sha256": "979307ddf35c022320699412ca7c50b089a0bf5cd56aa27fdb83ae7d845d8fdd"
+  },
+  {
+    "case": 3,
+    "source": "shared",
+    "condition": "clean",
+    "token": "available",
+    "id": "07",
+    "sha256": "3879b50752d4ff1ebbf9e4a87df9a299384da44112e2d0f85de6adf019b1221b"
+  },
+  {
+    "case": 2,
+    "source": "independent",
+    "condition": "clean",
+    "token": "separate",
+    "id": "08",
+    "sha256": "115039d7249ab7445831d8952455ddda250ad66ff449de9faff5938f8d99821c"
+  },
+  {
+    "case": 12,
+    "source": "independent",
+    "condition": "common",
+    "token": "adress",
+    "id": "09",
+    "sha256": "cd300aa9713a4e2d231098dd3265e15d854c2c28c420cc1b159e3943250c19d0"
+  },
+  {
+    "case": 9,
+    "source": "shared",
+    "condition": "odd",
+    "token": "succexssful",
+    "id": "10",
+    "sha256": "3bad7b6bbd8cdf16bf9e6cfade2491f7bdfd823d2563faf74f8cd929a7d0ce38"
+  },
+  {
+    "case": 4,
+    "source": "independent",
+    "condition": "common",
+    "token": "neccessary",
+    "id": "11",
+    "sha256": "e5eb2f6777275ed52dfe6a691f2cb2c4b5662ae95ca9e22f62248fd0402cbf09"
+  },
+  {
+    "case": 8,
+    "source": "independent",
+    "condition": "common",
+    "token": "equiptment",
+    "id": "12",
+    "sha256": "86314fa5838451ca6cdc70b9a68ca290eefcb6bbb4d544a4ca54d934ebed452b"
+  },
+  {
+    "case": 5,
+    "source": "shared",
+    "condition": "odd",
+    "token": "mainxtenance",
+    "id": "13",
+    "sha256": "091f33d4d443a5eaffd0e366f19d442e33e6dae0df371a42e22e05d27f9f944b"
+  },
+  {
+    "case": 12,
+    "source": "independent",
+    "condition": "odd",
+    "token": "addwress",
+    "id": "14",
+    "sha256": "f1c946c0c6cb3d1e013a2653b0bfa1c143e4a971d127535c7871493f9235f304"
+  },
+  {
+    "case": 1,
+    "source": "shared",
+    "condition": "clean",
+    "token": "received",
+    "id": "15",
+    "sha256": "20cd3f5e1fad3ebbe75016e387614b10953a46ecaa28a047c7425ba1953aae5a"
+  },
+  {
+    "case": 6,
+    "source": "independent",
+    "condition": "odd",
+    "token": "occurrked",
+    "id": "16",
+    "sha256": "b44036e1d2939d4c10e634d51ab34fbf21f8ac3c5c238007b5be307d10d4d8c0"
+  },
+  {
+    "case": 3,
+    "source": "shared",
+    "condition": "common",
+    "token": "availible",
+    "id": "17",
+    "sha256": "fd37891f19642c779679fa6d1ddc270448705454b233c32f8b8d299cf2b504a7"
+  },
+  {
+    "case": 7,
+    "source": "shared",
+    "condition": "common",
+    "token": "accross",
+    "id": "18",
+    "sha256": "a28e916d73becb4df741afe7fbad423ad25eff295bf08abae6e09d0431f3f394"
+  },
+  {
+    "case": 2,
+    "source": "independent",
+    "condition": "common",
+    "token": "seperate",
+    "id": "19",
+    "sha256": "419090694795667e550af9cd39ebef44f76d12d5d6a8db0af0ab0e076c95d597"
+  },
+  {
+    "case": 11,
+    "source": "shared",
+    "condition": "clean",
+    "token": "tomorrow",
+    "id": "20",
+    "sha256": "74c1feee46e6a7c692d12d0199276c0f5f3d23a9f1f5d8a5919c39781f53a4ae"
+  },
+  {
+    "case": 9,
+    "source": "shared",
+    "condition": "clean",
+    "token": "successful",
+    "id": "21",
+    "sha256": "f902737e0f21cae48a186ca2d0cbb7870e129a3da66d8d7ddb460b75ae9b8aa1"
+  },
+  {
+    "case": 7,
+    "source": "shared",
+    "condition": "clean",
+    "token": "across",
+    "id": "22",
+    "sha256": "5b6ea5ff2e6397178b5ca91b2d64213b35c3bc5018f2a7f4486847d894fd1276"
+  },
+  {
+    "case": 12,
+    "source": "independent",
+    "condition": "clean",
+    "token": "address",
+    "id": "23",
+    "sha256": "bc78fdbc9a0a10e740aa67e04caedf7336c564d72f52c1f25d2cd8fd7d032d18"
+  },
+  {
+    "case": 11,
+    "source": "shared",
+    "condition": "common",
+    "token": "tommorow",
+    "id": "24",
+    "sha256": "3c39942c83d98f03ccb187bc563a0fff0131b0f228e96ae91f7f2ba79a57a826"
+  },
+  {
+    "case": 5,
+    "source": "shared",
+    "condition": "common",
+    "token": "maintainance",
+    "id": "25",
+    "sha256": "04773812b780945d5dc53da189169597825b8f081cd2a56ede346a933392bd8e"
+  },
+  {
+    "case": 10,
+    "source": "independent",
+    "condition": "common",
+    "token": "begining",
+    "id": "26",
+    "sha256": "8bf64c3c395f88de36564d678002f43d08dd356ef8d5c00babb476fc7fdadbe3"
+  },
+  {
+    "case": 1,
+    "source": "shared",
+    "condition": "odd",
+    "token": "receivzed",
+    "id": "27",
+    "sha256": "41d5304bfeb8d1d118202d29bf6a1db7f307f36210e21d9083a8611324d11d55"
+  },
+  {
+    "case": 8,
+    "source": "independent",
+    "condition": "clean",
+    "token": "equipment",
+    "id": "28",
+    "sha256": "60f293d5f55d5bd49aeb94c024008c7edc1bfd6dd43c412a5283a0094aa296dd"
+  },
+  {
+    "case": 2,
+    "source": "independent",
+    "condition": "odd",
+    "token": "sepqarate",
+    "id": "29",
+    "sha256": "40ad18d1bd54d49363596abcec2ff4878209dd882ecee36a8be900d149340455"
+  },
+  {
+    "case": 3,
+    "source": "shared",
+    "condition": "odd",
+    "token": "avaiwlable",
+    "id": "30",
+    "sha256": "d98e7599d38ab4d3191f7ae47ae11d9c905eef0bff14b0c60d51599120a096ef"
+  },
+  {
+    "case": 6,
+    "source": "independent",
+    "condition": "common",
+    "token": "occured",
+    "id": "31",
+    "sha256": "d13870e1735afe4cb4b611ec1872625409375861c52e22760f436066078a8982"
+  },
+  {
+    "case": 9,
+    "source": "shared",
+    "condition": "common",
+    "token": "succesful",
+    "id": "32",
+    "sha256": "c4650f23a28e6e2c274588e5a6c6ecb27641c8afbd74b30eda722bae4327d475"
+  },
+  {
+    "case": 1,
+    "source": "shared",
+    "condition": "common",
+    "token": "recieved",
+    "id": "33",
+    "sha256": "4bf378497436e023cbd2a2dc5b16cb53b4d6a340daa40ddf9cf0d8bb14fd7d2b"
+  },
+  {
+    "case": 10,
+    "source": "independent",
+    "condition": "clean",
+    "token": "beginning",
+    "id": "34",
+    "sha256": "548867fbf4419cdd9f977908011d682287543f969b2c6a10437827f7f38b2126"
+  },
+  {
+    "case": 11,
+    "source": "shared",
+    "condition": "odd",
+    "token": "tomorqrow",
+    "id": "35",
+    "sha256": "f671ff8ccb62d7b06d22a40bfa88381e8d526d61bb38c8df47967dbc67fb9ee2"
+  },
+  {
+    "case": 4,
+    "source": "independent",
+    "condition": "clean",
+    "token": "necessary",
+    "id": "36",
+    "sha256": "adb15b86c529759e6d8c4c2f8f277ba9f42f96c7b33c96bb4322e2ae2cbb192d"
+  }
+]

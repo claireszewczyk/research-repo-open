@@ -1,0 +1,3 @@
+Synthetic batch acceptance study, protocol 07.
+Registered rules SHA-256
+8c55f3353a7f6f1d787c5fb1c680d9e3514cd25b20caca4784feb47625ffa203

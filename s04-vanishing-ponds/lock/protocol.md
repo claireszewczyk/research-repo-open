@@ -1,0 +1,18 @@
+# Vanishing ponds · Preregistration v1, 22 December 2026
+No outcome run. This is a new comparison on a specified synthetic landscape, with no claim of priority or biological effectiveness.
+
+Question: Does clustering change the advantage of protecting connecting ponds over shaded refuges at the same cost and same number of threatened ponds?
+
+Use 200 independent maps of 100 uniformly located points on a unit square. Give each pond an independent shade score uniform on [0,1]. Connect points within 0.15. Keep disconnected maps. Allocate ten guaranteed refuges before drought using highest shade, highest unweighted shortest-path betweenness, or a random ten. Ties by ascending input index. Apply identical droughts to all three choices.
+
+In each map pair randomize drought location independently of selection. Threaten 40 ponds by ranking distance from a uniform center plus 0.20 times shade, lowest first. Control with the same 40 pre-protection threats ranked by a uniform random permutation of the same distances plus the same shade term. Protection restores only threatened protected ponds. Repeat with no shade term and a two-center minimum-distance drought. Vary the connection radius to 0.12 and 0.18. Score the fraction of the original 100 in the largest surviving connected component. Also report surviving fraction and the largest component divided by survivors.
+
+Primary contrast: mean paired difference (bridge minus shade) under clustered drought minus the corresponding difference under spatially shuffled distances. Predict a smaller bridge advantage when neighbors fail together. Report paired map bootstrap interval, 10,000 resamples. Require the upper endpoint of a two-sided 95% interval below zero for directional support. Report random protection as a benchmark. Secondary settings descriptive. Keep fixed N, no optional stopping. Archive code and seeds before results. Request independent hidden graph fixtures and a second scorer.
+
+## Implementation and decision rules
+
+Use CPython 3.14.10, standard library. Run python3 run.py once in a fresh folder. Retain every map including initially fragmented maps. Seeds 410000–410199 inclusive, one independent RNG stream per map. Shuffle the distances once per map, retaining shade at each pond. The threatened count is fixed, the identities may differ. All policies share each realized threat set. The threat ranking and graph use Euclidean distance. Round betweenness and shade scores to 12 decimal places before breaking ties. Shortest paths split credit equally.
+
+All four reviewers agreed on testing this scenario or contributed checks. Two independent implementations matched all ten held-out graph fixtures before outcome generation. This experiment estimates a policy interaction for this specific model. No general ecological or literature priority claims. Shade itself lowers initial risk, potentially wasting protection. Report the number of ten protected ponds threatened and the number with no surviving neighbor. Show mean and median by strategy and setting, plus median paired contrast. Use the no-shade condition to remove that built-in advantage. Each sensitivity changes just one primary parameter. The extra wrapped-square condition applies minimum periodic distances to both links and drought. No subgroup claims.
+
+One primary comparison only. Use percentage points of original 100. With RNG seed 820000 sample 200 paired map contrasts with replacement 10,000 times. Use sorted means at one-based ranks 250 and 975. A negative upper bound supports the predicted interaction. A positive lower bound points opposite. Otherwise call it inconclusive. No sample additions. If integrity checks fail, stop and report the failure before any amendment.

@@ -1,0 +1,162 @@
+{
+  "Mus musculus": {
+    "total": {
+      "query": "organism_id:10090",
+      "count": 261799,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:39.520950+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:10090 AND protein_name:\"uncharacterized protein\"",
+      "count": 4816,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:40.549016+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Mus musculus\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 5167,
+      "release": null,
+      "utc": "2026-12-22T03:03:42.368938+00:00"
+    }
+  },
+  "Rattus norvegicus": {
+    "total": {
+      "query": "organism_id:10116",
+      "count": 61540,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:43.246168+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:10116 AND protein_name:\"uncharacterized protein\"",
+      "count": 420,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:44.164300+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Rattus norvegicus\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 3399,
+      "release": null,
+      "utc": "2026-12-22T03:03:45.337439+00:00"
+    }
+  },
+  "Danio rerio": {
+    "total": {
+      "query": "organism_id:7955",
+      "count": 78166,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:46.227596+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:7955 AND protein_name:\"uncharacterized protein\"",
+      "count": 7067,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:47.183489+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Danio rerio\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 11874,
+      "release": null,
+      "utc": "2026-12-22T03:03:48.408994+00:00"
+    }
+  },
+  "Drosophila melanogaster": {
+    "total": {
+      "query": "organism_id:7227",
+      "count": 42864,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:49.343412+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:7227 AND protein_name:\"uncharacterized protein\"",
+      "count": 3224,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:50.340268+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Drosophila melanogaster\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 30604,
+      "release": null,
+      "utc": "2026-12-22T03:03:51.501764+00:00"
+    }
+  },
+  "Caenorhabditis elegans": {
+    "total": {
+      "query": "organism_id:6239",
+      "count": 27778,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:52.429422+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:6239 AND protein_name:\"uncharacterized protein\"",
+      "count": 1781,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:53.785339+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Caenorhabditis elegans\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 29158,
+      "release": null,
+      "utc": "2026-12-22T03:03:54.777080+00:00"
+    }
+  },
+  "Arabidopsis thaliana": {
+    "total": {
+      "query": "organism_id:3702",
+      "count": 59498,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:55.670741+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:3702 AND protein_name:\"uncharacterized protein\"",
+      "count": 7396,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:56.670393+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Arabidopsis thaliana\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 50253,
+      "release": null,
+      "utc": "2026-12-22T03:03:57.706208+00:00"
+    }
+  },
+  "Oryza sativa": {
+    "total": {
+      "query": "organism_id:4530",
+      "count": 1448,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:58.582116+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:4530 AND protein_name:\"uncharacterized protein\"",
+      "count": 63,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:03:59.477139+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Oryza sativa\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 18834,
+      "release": null,
+      "utc": "2026-12-22T03:04:00.561981+00:00"
+    }
+  },
+  "Xenopus tropicalis": {
+    "total": {
+      "query": "organism_id:8364",
+      "count": 47338,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:04:01.474850+00:00"
+    },
+    "labeled": {
+      "query": "organism_id:8364 AND protein_name:\"uncharacterized protein\"",
+      "count": 2356,
+      "release": "2026_04",
+      "utc": "2026-12-22T03:04:02.465019+00:00"
+    },
+    "papers": {
+      "query": "TITLE_ABS:\"Xenopus tropicalis\" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]",
+      "count": 1114,
+      "release": null,
+      "utc": "2026-12-22T03:04:03.753681+00:00"
+    }
+  }
+}

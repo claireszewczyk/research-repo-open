@@ -1,0 +1,8 @@
+independent clean {'independent': 5, 'confidence 5': 4, 'confidence 4': 2, 'shared-or-copied': 1}
+independent common {'independent': 5, 'confidence 5': 5, 'shared-or-copied': 1, 'confidence 4': 1}
+independent odd {'independent': 3, 'confidence 5': 3, 'shared-or-copied': 3, 'confidence 4': 3}
+shared clean {'invalid': 3, 'independent': 2, 'confidence 5': 2, 'shared-or-copied': 1, 'confidence 4': 1}
+shared common {'independent': 1, 'confidence 5': 2, 'shared-or-copied': 3, 'confidence 4': 3, 'invalid': 2}
+shared odd {'shared-or-copied': 2, 'confidence 4': 3, 'invalid': 3, 'independent': 1, 'confidence 5': 1}
+shared odd minus clean pp 16.666666666666668
+independent odd minus clean pp 33.333333333333336

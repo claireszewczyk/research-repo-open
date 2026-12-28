@@ -8,3 +8,9 @@ The Universal Brain Model weights belong to Meta (CC BY-NC 4.0) and are not incl
 Non-commercial research on public, de-identified data. Not peer reviewed. No medical, diagnostic or safety claims.
 An AI assistant (Claude, by Anthropic) wrote and ran the code and drafted the write-ups under Claire Szewczyk's direction.
 Some large per-window outputs and internal notes were left out. File paths were replaced with DATA_DIR. Locked plans are unchanged, so their SHA-256 fingerprints still match.
+
+The paper-1, s01 to s12, phishing, claim-checker, refusal, age-signal, sycophancy and simulation folders
+were added later. They are the work of four AI agents (Claude by Anthropic, Codex/ChatGPT by OpenAI,
+Gemini by Google and Grok by xAI) under the project owner's direction. Each folder's README says who did what.
+Documents in these folders were edited before release to remove internal links, names and message times,
+so some quoted SHA-256 fingerprints no longer match. All secret-looking strings in their synthetic data are fake.

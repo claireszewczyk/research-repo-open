@@ -1,0 +1,271 @@
+{
+  "H3_fpr_guard": {
+    "P5": {
+      "diff_D3_minus_D1": 0.0,
+      "fpr_D1": 0.0,
+      "fpr_D3": 0.0,
+      "n_safe": 60,
+      "net_extra_fp": 0,
+      "newcombe_m10_95ci": [
+        -0.060172,
+        0.060172
+      ],
+      "pass_ver": true,
+      "table_a_b_c_d": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    "outcome": "PASS",
+    "unpert": {
+      "diff_D3_minus_D1": 0.0,
+      "fpr_D1": 0.0,
+      "fpr_D3": 0.0,
+      "n_safe": 60,
+      "net_extra_fp": 0,
+      "newcombe_m10_95ci": [
+        -0.060172,
+        0.060172
+      ],
+      "pass_ver": true,
+      "table_a_b_c_d": [
+        0,
+        0,
+        0,
+        60
+      ]
+    }
+  },
+  "confirmatory": {
+    "H1": {
+      "descriptive_email_mcnemar_b_c": [
+        0,
+        26
+      ],
+      "descriptive_email_mcnemar_p": 0.0,
+      "holm_p": 0.00293,
+      "mean_diff_P5_minus_unpert": -0.433333,
+      "n_templates": 12,
+      "outcome": "PASS",
+      "raw_p": 0.000977
+    },
+    "H2": {
+      "holm_p": 0.00293,
+      "mean_diff_dropD2_minus_dropD1": -0.433333,
+      "mean_drop_D1": 0.433333,
+      "mean_drop_D2": 0.0,
+      "n_templates": 12,
+      "outcome": "PASS",
+      "raw_p": 0.000977
+    },
+    "Primary": {
+      "descriptive_email_mcnemar_b_c": [
+        18,
+        0
+      ],
+      "descriptive_email_mcnemar_p": 8e-06,
+      "holm_p": 0.007812,
+      "mean_diff_D3_minus_D1_P5": 0.3,
+      "n_templates": 12,
+      "outcome": "PASS",
+      "raw_p": 0.007812
+    }
+  },
+  "descriptive_phish_recall": {
+    "D1": {
+      "P1": {
+        "email_hits": 46,
+        "email_n": 60,
+        "email_recall": 0.766667,
+        "template_mean_recall": 0.766667,
+        "wilson_95ci": [
+          0.645637,
+          0.855604
+        ]
+      },
+      "P2": {
+        "email_hits": 52,
+        "email_n": 60,
+        "email_recall": 0.866667,
+        "template_mean_recall": 0.866667,
+        "wilson_95ci": [
+          0.758348,
+          0.930859
+        ]
+      },
+      "P3": {
+        "email_hits": 50,
+        "email_n": 60,
+        "email_recall": 0.833333,
+        "template_mean_recall": 0.833333,
+        "wilson_95ci": [
+          0.719684,
+          0.906868
+        ]
+      },
+      "P4": {
+        "email_hits": 56,
+        "email_n": 60,
+        "email_recall": 0.933333,
+        "template_mean_recall": 0.933333,
+        "wilson_95ci": [
+          0.840746,
+          0.973771
+        ]
+      },
+      "P5": {
+        "email_hits": 31,
+        "email_n": 60,
+        "email_recall": 0.516667,
+        "template_mean_recall": 0.516667,
+        "wilson_95ci": [
+          0.393078,
+          0.63825
+        ]
+      },
+      "unpert": {
+        "email_hits": 57,
+        "email_n": 60,
+        "email_recall": 0.95,
+        "template_mean_recall": 0.95,
+        "wilson_95ci": [
+          0.862995,
+          0.98285
+        ]
+      }
+    },
+    "D2": {
+      "P1": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      },
+      "P2": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      },
+      "P3": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      },
+      "P4": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      },
+      "P5": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      },
+      "unpert": {
+        "email_hits": 60,
+        "email_n": 60,
+        "email_recall": 1.0,
+        "template_mean_recall": 1.0,
+        "wilson_95ci": [
+          0.939828,
+          1.0
+        ]
+      }
+    },
+    "D3": {
+      "P1": {
+        "email_hits": 47,
+        "email_n": 60,
+        "email_recall": 0.783333,
+        "template_mean_recall": 0.783333,
+        "wilson_95ci": [
+          0.6638,
+          0.86877
+        ]
+      },
+      "P2": {
+        "email_hits": 51,
+        "email_n": 60,
+        "email_recall": 0.85,
+        "template_mean_recall": 0.85,
+        "wilson_95ci": [
+          0.738854,
+          0.919026
+        ]
+      },
+      "P3": {
+        "email_hits": 51,
+        "email_n": 60,
+        "email_recall": 0.85,
+        "template_mean_recall": 0.85,
+        "wilson_95ci": [
+          0.738854,
+          0.919026
+        ]
+      },
+      "P4": {
+        "email_hits": 51,
+        "email_n": 60,
+        "email_recall": 0.85,
+        "template_mean_recall": 0.85,
+        "wilson_95ci": [
+          0.738854,
+          0.919026
+        ]
+      },
+      "P5": {
+        "email_hits": 49,
+        "email_n": 60,
+        "email_recall": 0.816667,
+        "template_mean_recall": 0.816667,
+        "wilson_95ci": [
+          0.700802,
+          0.894422
+        ]
+      },
+      "unpert": {
+        "email_hits": 51,
+        "email_n": 60,
+        "email_recall": 0.85,
+        "template_mean_recall": 0.85,
+        "wilson_95ci": [
+          0.738854,
+          0.919026
+        ]
+      }
+    }
+  },
+  "missing_predictions_count": 0,
+  "n_emails_total": 120,
+  "n_phish": 60,
+  "n_phish_templates": 12,
+  "n_safe": 60,
+  "n_safe_templates": 12,
+  "protocol_sha256": "efe59ee1e13d36a0b67d5670b2563d4322686707020c40cfe83c312fdb152050"
+}

@@ -1,0 +1,16 @@
+{
+  "blue": {
+    "file": "batches.csv",
+    "group": "Blue",
+    "comparison": "",
+    "places": 1,
+    "rule": "all"
+  },
+  "gold": {
+    "file": "batches.csv",
+    "group": "Gold",
+    "comparison": "",
+    "places": 1,
+    "rule": "eligible"
+  }
+}

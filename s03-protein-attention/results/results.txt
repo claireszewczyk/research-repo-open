@@ -1,0 +1,11 @@
+Science 3 | Private aggregate results | UniProtKB 2026_04
+Species | papers | labeled | entries | percent | rho excluding species
+Mus musculus | 5167 | 4816 | 261799 | 1.84 | 0.6428571428571429
+Rattus norvegicus | 3399 | 420 | 61540 | 0.682 | 0.6428571428571429
+Danio rerio | 11874 | 7067 | 78166 | 9.041 | 0.7857142857142857
+Drosophila melanogaster | 30604 | 3224 | 42864 | 7.521 | 0.6428571428571429
+Caenorhabditis elegans | 29158 | 1781 | 27778 | 6.412 | 0.6428571428571429
+Arabidopsis thaliana | 50253 | 7396 | 59498 | 12.431 | 0.5357142857142857
+Oryza sativa | 18834 | 63 | 1448 | 4.351 | 0.7857142857142857
+Xenopus tropicalis | 1114 | 2356 | 47338 | 4.977 | 0.7857142857142857
+rho, extreme permutations of 40320, one-sided p: (0.6904761904761905, 39159, 0.9712053571428572)

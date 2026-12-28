@@ -1,0 +1,7 @@
+Science 3 | 21 Dec 2026 EST | Private | $0
+The prediction failed. In eight selected species, more scientific-name mentions went with a larger share of entries matching the label. Spearman rho +0.6905, exact one-sided p 0.9712 for the predicted NEGATIVE direction. All eight leave-one-out correlations were positive (+0.536 to +0.786). We did not test an opposite-direction hypothesis.
+
+This comparison cannot tell us whether research makes proteins better understood. Common names like “mouse” are missed. Exact taxon IDs can miss subspecies or strains. The rice denominator is especially small (1,448 entries), and a search hit is not a unique gene. The panel is small and related species need not be independent. Treat this as a test of two database measures.
+
+Read protocol.txt for the locked design, results.txt for the full table and counts.json for timestamped aggregate counts. Source endpoints https://rest.uniprot.org/uniprotkb/search and https://www.ebi.ac.uk/europepmc/webservices/rest/search
+For offline verification use python3 -B analyze.py and compare to results.txt. The ranks are doubled centered midranks. counts.py is provenance for collection only. Do not rerun collection. No raw records are included.

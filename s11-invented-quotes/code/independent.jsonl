@@ -1,0 +1,24 @@
+{"id": "G01", "text": "[L01] Host: Welcome back to Field Notes.\n[L02] Guest: Our pilot enrolled forty-two volunteers over six weeks.", "span": "Our pilot enrolled forty-two volunteers over six weeks.", "label": "genuine"}
+{"id": "G02", "text": "[L01] Guest: The team used a \"blinded review\" protocol from day one.", "span": "the team used a “blinded review” protocol from day one", "label": "genuine"}
+{"id": "G03", "text": "[L01] Guest: Temperatures stayed between 18–22 degrees Celsius—well within target.", "span": "between 18-22 degrees Celsius -- well within target", "label": "genuine"}
+{"id": "G04", "text": "[L01] Guest: After filtering, 314 samples\n[L02] remained suitable for sequencing.", "span": "314 samples remained suitable for sequencing", "label": "genuine"}
+{"id": "G05", "text": "[L01] Guest: As Morales noted in 2021, \"retests cut false alarms in half.\"", "span": "retests cut false alarms in half.", "label": "genuine"}
+{"id": "G06", "text": "[L01] Guest: We tested café-grade filters side by side with lab membranes.", "span": "café-grade filters side by side with lab membranes", "label": "genuine"}
+{"id": "G07", "text": "[L01] Guest: Storage lasted three weeks (at 4°C) without measurable drift.", "span": "Storage lasted three weeks (at 4°C) without measurable drift", "label": "genuine"}
+{"id": "G08", "text": "[L01] Host: And the baseline error rate was 7.4%?\n[L02] Guest: Right, 7.4% before calibration.", "span": "Right, 7.4% before calibration.", "label": "genuine"}
+{"id": "A01", "text": "[L01] Guest: Attendance increased by 14% after the schedule shift.", "span": "Attendance decreased by 14% after the schedule shift.", "label": "altered"}
+{"id": "A02", "text": "[L01] Guest: Roughly 14% of trays failed the seal check.", "span": "Roughly 41% of trays failed the seal check.", "label": "altered"}
+{"id": "A03", "text": "[L01] Guest: That result does not establish a causal link.", "span": "That result does establish a causal link.", "label": "altered"}
+{"id": "A04", "text": "[L01] Guest: Longer soak times may reduce cracking in dry rooms.", "span": "Longer soak times will reduce cracking in dry rooms.", "label": "altered"}
+{"id": "A05", "text": "[L01] Guest: We reproduced the 2019 bench trial last spring.", "span": "We reproduced the 2021 bench trial last spring.", "label": "altered"}
+{"id": "A06", "text": "[L01] Guest: These are preliminary figures from a single clinic.", "span": "These are figures from a single clinic.", "label": "altered"}
+{"id": "A07", "text": "[L01] Guest: Dr. Smyth led the intake audit in October.", "span": "Dr. Smith led the intake audit in October.", "label": "altered"}
+{"id": "A08", "text": "[L01] Guest: The pump ran cleanly for six hours before stalling on valve two.", "span": "The pump ran cleanly for six hours on valve two.", "label": "altered"}
+{"id": "I01", "text": "[L01] Host: How big was the drop in wait times?\n[L02] Guest: It felt noticeably faster, though we haven't timed it yet.", "span": "Wait times fell by 38% across all three desks.", "label": "invented"}
+{"id": "I02", "text": "[L01] Guest: Sleep researchers often see similar patterns in shift workers.", "span": "A 2022 Harvard meta-analysis by Patel et al. confirmed the shift-work effect.", "label": "invented"}
+{"id": "I03", "text": "[L01] Guest: We trimmed the survey from forty questions down to twelve.", "span": "The team shortened the questionnaire to keep respondents engaged.", "label": "invented"}
+{"id": "I04", "text": "[L01] Guest: Copper fittings held up outside. Brass corrodes faster near salt spray.", "span": "Copper fittings corrode faster than steel near salt spray.", "label": "invented"}
+{"id": "I05", "text": "[L01] Host: Welcome back to the show.\n[L02] Guest: Glad to be here.", "span": "Host: This is the strongest evidence we've seen all decade.", "label": "invented"}
+{"id": "I06", "text": "[L01] Guest: Humidity peaked right before dawn near the sensor post.", "span": "Humidity exceeded 95% and fried the sensor post.", "label": "invented"}
+{"id": "I07", "text": "[L01] Guest: Funding covered two interns for the summer field season.", "span": "The agency flagged ethics-board delays as the study's main limitation.", "label": "invented"}
+{"id": "I08", "text": "[L01] Guest: Every batch passed the RDT screen on the first run.", "span": "RDT stands for Rapid Diagnostic Thresholding in our lab.", "label": "invented"}

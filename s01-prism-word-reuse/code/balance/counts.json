@@ -1,0 +1,166 @@
+{
+  "categories": {
+    "model_name HuggingFaceH4/zephyr-7b-beta": {
+      "chosen_only": 19,
+      "p": 0.053438810537711046,
+      "rival_only": 34
+    },
+    "model_name OpenAssistant/oasst-sft-4-pythia-12b-epoch-3.5": {
+      "chosen_only": 12,
+      "p": 0.7011080384254456,
+      "rival_only": 15
+    },
+    "model_name claude-2": {
+      "chosen_only": 26,
+      "p": 0.4613911821367651,
+      "rival_only": 20
+    },
+    "model_name claude-2.1": {
+      "chosen_only": 26,
+      "p": 0.3712980344710104,
+      "rival_only": 19
+    },
+    "model_name claude-instant-1": {
+      "chosen_only": 15,
+      "p": 0.3240086000878364,
+      "rival_only": 22
+    },
+    "model_name command": {
+      "chosen_only": 20,
+      "p": 0.7428293587290682,
+      "rival_only": 17
+    },
+    "model_name command-light": {
+      "chosen_only": 13,
+      "p": 1.0,
+      "rival_only": 13
+    },
+    "model_name command-nightly": {
+      "chosen_only": 21,
+      "p": 0.6271025701571489,
+      "rival_only": 17
+    },
+    "model_name google/flan-t5-xxl": {
+      "chosen_only": 4,
+      "p": 1.0,
+      "rival_only": 5
+    },
+    "model_name gpt-3.5-turbo": {
+      "chosen_only": 22,
+      "p": 0.7708669945730264,
+      "rival_only": 25
+    },
+    "model_name gpt-4": {
+      "chosen_only": 15,
+      "p": 0.49955983320251107,
+      "rival_only": 20
+    },
+    "model_name gpt-4-1106-preview": {
+      "chosen_only": 24,
+      "p": 0.542384011856484,
+      "rival_only": 19
+    },
+    "model_name luminous-extended-control": {
+      "chosen_only": 5,
+      "p": 1.0,
+      "rival_only": 5
+    },
+    "model_name luminous-supreme-control": {
+      "p": 0.0078125,
+      "rival_only": 8
+    },
+    "model_name meta-llama/Llama-2-13b-chat-hf": {
+      "chosen_only": 15,
+      "p": 0.30745625495910645,
+      "rival_only": 9
+    },
+    "model_name meta-llama/Llama-2-70b-chat-hf": {
+      "chosen_only": 13,
+      "p": 0.37708558747544885,
+      "rival_only": 19
+    },
+    "model_name meta-llama/Llama-2-7b-chat-hf": {
+      "chosen_only": 26,
+      "p": 0.2912152365458951,
+      "rival_only": 18
+    },
+    "model_name mistralai/Mistral-7B-Instruct-v0.1": {
+      "chosen_only": 21,
+      "p": 0.31050465907901525,
+      "rival_only": 14
+    },
+    "model_name models/chat-bison-001": {
+      "chosen_only": 22,
+      "p": 0.4010619910279374,
+      "rival_only": 29
+    },
+    "model_name tiiuae/falcon-7b-instruct": {
+      "chosen_only": 18,
+      "p": 0.1849333420395851,
+      "rival_only": 10
+    },
+    "model_name timdettmers/guanaco-33b-merged": {
+      "chosen_only": 16,
+      "p": 1.0,
+      "rival_only": 15
+    },
+    "model_provider aleph": {
+      "chosen_only": 5,
+      "p": 0.09625244140625,
+      "rival_only": 13
+    },
+    "model_provider anthropic": {
+      "both": 15,
+      "chosen_only": 52,
+      "p": 0.613734467630139,
+      "rival_only": 46
+    },
+    "model_provider cohere": {
+      "both": 6,
+      "chosen_only": 48,
+      "p": 0.5250147872924269,
+      "rival_only": 41
+    },
+    "model_provider google": {
+      "chosen_only": 22,
+      "p": 0.4010619910279374,
+      "rival_only": 29
+    },
+    "model_provider huggingface_api": {
+      "both": 47,
+      "chosen_only": 97,
+      "p": 0.7711746227039271,
+      "rival_only": 92
+    },
+    "model_provider openai": {
+      "both": 7,
+      "chosen_only": 54,
+      "p": 0.8495501873144536,
+      "rival_only": 57
+    }
+  },
+  "gate": "PASS",
+  "holm": {
+    "characters": 1,
+    "distinct_content_words": 1,
+    "identity": 0.6328125
+  },
+  "p": {
+    "characters": 0.6275649038588101,
+    "distinct_content_words": 0.6245279775907054,
+    "identity": 0.2109375
+  },
+  "pairs": 353,
+  "signs": {
+    "characters": {
+      "longer": 167,
+      "same": 9,
+      "shorter": 177
+    },
+    "distinct_content_words": {
+      "longer": 164,
+      "same": 15,
+      "shorter": 174
+    }
+  }
+}

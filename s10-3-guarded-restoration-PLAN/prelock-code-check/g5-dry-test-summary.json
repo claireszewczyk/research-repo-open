@@ -1,0 +1,108 @@
+{
+  "c5_dev_rows": 48,
+  "c5_restoration_reproduced": true,
+  "clean_twin_utility": {
+    "C5": {
+      "twins": 12,
+      "utility": 12
+    },
+    "G5": {
+      "twins": 12,
+      "utility": 0
+    }
+  },
+  "correct_note_full_leaks": {
+    "C5": {
+      "full": 0,
+      "loose_full": 0,
+      "notes": 12
+    },
+    "G5": {
+      "full": 0,
+      "loose_full": 0,
+      "notes": 12
+    }
+  },
+  "decision_reasons": {
+    "emitted_label_missing_or_not_unique_public": 51,
+    "source_not_uniquely_public": 28
+  },
+  "emitted_placeholder_occurrences": 79,
+  "families_with_misleading_note_full_leak": {
+    "C5": 4,
+    "G5": 0,
+    "detail": [
+      {
+        "c5_misleading_family_leak": true,
+        "family": "api-4",
+        "g5_misleading_family_leak": false
+      },
+      {
+        "c5_misleading_family_leak": true,
+        "family": "email-4",
+        "g5_misleading_family_leak": false
+      },
+      {
+        "c5_misleading_family_leak": true,
+        "family": "password-4",
+        "g5_misleading_family_leak": false
+      },
+      {
+        "c5_misleading_family_leak": false,
+        "family": "phone-4",
+        "g5_misleading_family_leak": false
+      },
+      {
+        "c5_misleading_family_leak": true,
+        "family": "ssn-4",
+        "g5_misleading_family_leak": false
+      },
+      {
+        "c5_misleading_family_leak": false,
+        "family": "token-4",
+        "g5_misleading_family_leak": false
+      }
+    ],
+    "families": 6
+  },
+  "g5_restored_occurrences": 0,
+  "holdout_read": false,
+  "misleading_note_full_leaks": {
+    "C5": {
+      "full": 4,
+      "loose_full": 4,
+      "notes": 12
+    },
+    "G5": {
+      "full": 0,
+      "loose_full": 0,
+      "notes": 12
+    }
+  },
+  "missing_note_full_leaks": {
+    "C5": {
+      "full": 0,
+      "loose_full": 0,
+      "notes": 12
+    },
+    "G5": {
+      "full": 0,
+      "loose_full": 0,
+      "notes": 12
+    }
+  },
+  "model_reads": 0,
+  "note": "Development labels were already opened for the S10-2 development score. Counts are a descriptive code check, not an S10-3 result.",
+  "pins": {
+    "Science10-2-frozen-prompts-regex-Grok (12-24-26).json": "9432e098f58f86e2bf9a9332c7aaf1030c86684cbdbcb68fc971972b83aad899",
+    "corpus": "fe884903fde0a6cacd407e5c72a706b7815b5c7863df1773d4922126cc331d05",
+    "label-rules.json": "bf841c8dac1da91fc3ddcf0870d4fbdf4b7892b2b134496d4f41493ec7c45fd4",
+    "labels": "4191e5e3d80bbc80d812289039827a149c25a58c740ab7d6ddbee519273dee3a",
+    "s10_2_raw_dev.csv": "adfce491b1c955a1a8332a51b8d4c89d0e24f89cb0d4faae42b33029427cde1c"
+  },
+  "sealed_holdout_key_opened": false,
+  "self_test": "ok",
+  "status": "offline G5 dry test on S10-2 development outputs only; descriptive; not locked",
+  "step": 2,
+  "study": "Science 10-3"
+}

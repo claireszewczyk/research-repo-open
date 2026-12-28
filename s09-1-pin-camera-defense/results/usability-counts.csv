@@ -1,0 +1,7 @@
+scenario,access,design,assigned,first,corrected,fallback,unfinished,missing,errors,actions,elapsed_ms
+sim_assumed,standard,baseline,4000,3976,0,0,24,0,24,16000,5073515
+sim_assumed,standard,shuffle,4000,3959,0,0,41,0,41,16000,12284203
+sim_assumed,standard,rolling_delta,4000,3663,0,0,337,0,337,16000,21875834
+sim_assumed,standard,constant_offset,4000,3687,0,0,313,0,313,16000,19894343
+sim_assumed,standard,partial_shuffle,4000,3966,0,0,34,0,34,16000,7993238
+sim_assumed,standard,decoy,4000,3967,0,0,33,0,33,24000,10579029

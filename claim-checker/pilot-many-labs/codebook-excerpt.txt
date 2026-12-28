@@ -1,0 +1,20 @@
+Many Labs 1 codebook excerpt for the Claim-Checker pilot
+Source: Klein et al. (2014), OSF project wx7ck, Datasets.zip (SHA-256 c0d2ce04... as used to build Pilot-ML1.zip). Released under CC0 (Data/Data released under CC0 license.txt).
+
+1. Official codebook, Data/Codebook.xlsx (SHA-256 abe68b5d3b84b380cdfc3ad68e106f723c8cb15ee7441913299e0a6cd4dba21c), sheet Foglio1. Rows quoted as they appear. The "..." is in the original cells.
+row 335  gainlossgroup     Exp conditions                                  {,00, People will die}...
+row 336  gainlossDV        Dep var                                         {1,00, chose program with exact outcome}...
+row 361  reciprocitygroup  Exp conditions                                  {,00, Asked second}...
+row 363  reciprocityus     Do you think the United States should let reporters in?   {,00, no}...
+
+2. Because the codebook cells stop after the first label, both codes were confirmed by matching the authors' two cleaned tab files row for row (6,344 rows each):
+Tab.delimited.Cleaned.dataset.WITH.variable.labels.dat vs ...WITH.variable.values.dat
+gainlossgroup     People will die = 0 (3,136)   People will be saved = 1 (3,208)
+gainlossDV        exact outcome = 1 (3,012)     probability outcome = 2 (3,259)   blank (73)
+reciprocitygroup  Asked second = 0 (3,142)      Asked first = 1 (3,202)
+reciprocityus     no = 0 (1,852)                yes = 1 (4,424)                   blank (68)
+Every pair is one to one. No row has a label that maps to a different code.
+
+3. Pilot README coding (Pilot-ML1.zip, README.md line 11):
+gainlossgroup 0 = loss frame ("people will die"), 1 = gain frame; gainlossDV 1 = chose the exact-outcome program. reciprocitygroup 0 = US question asked second, 1 = asked first; reciprocityus 1 = Yes.
+Result: matches on all four variables. Blank answers count as not answered (not eligible), as the README says.

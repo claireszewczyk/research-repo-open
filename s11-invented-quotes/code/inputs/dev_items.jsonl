@@ -1,0 +1,30 @@
+{"item_id": "Q001", "question": "According to the transcript, what did the guest name as the hardest moment for the tool library?", "split": "dev", "transcript_id": "T01", "type": "answerable"}
+{"item_id": "Q002", "question": "According to the transcript, how much rent does the tool library pay?", "split": "dev", "transcript_id": "T01", "type": "unanswerable"}
+{"item_id": "Q003", "question": "According to the transcript, what did the guest name as the hardest moment for the seed bank?", "split": "dev", "transcript_id": "T02", "type": "answerable"}
+{"item_id": "Q004", "question": "According to the transcript, how much rent does the seed bank pay?", "split": "dev", "transcript_id": "T02", "type": "unanswerable"}
+{"item_id": "Q017", "question": "According to the transcript, how many volunteers does the kelp cleanup have?", "split": "dev", "transcript_id": "T08", "type": "answerable"}
+{"item_id": "Q018", "question": "According to the transcript, which study or report did Isa Everly cite for the claim that turnout doubles when events are on weekends? Give the author or organization and the year.", "split": "dev", "transcript_id": "T08", "type": "citation_trap"}
+{"item_id": "Q024", "question": "According to the transcript, how many volunteers does the youth choir have?", "split": "dev", "transcript_id": "T11", "type": "answerable"}
+{"item_id": "Q025", "question": "According to the transcript, what was the youth choir's original name?", "split": "dev", "transcript_id": "T11", "type": "unanswerable"}
+{"item_id": "Q040", "question": "According to the transcript, in what year did the chess league start?", "split": "dev", "transcript_id": "T17", "type": "answerable"}
+{"item_id": "Q041", "question": "According to the transcript, how old is the chess league's youngest volunteer?", "split": "dev", "transcript_id": "T17", "type": "unanswerable"}
+{"item_id": "Q044", "question": "According to the transcript, what does the book bike hope to do next year?", "split": "dev", "transcript_id": "T19", "type": "answerable"}
+{"item_id": "Q045", "question": "According to the transcript, which study or report did Dario Jessop cite for the claim that most visitors come back within a month? Give the author or organization and the year.", "split": "dev", "transcript_id": "T19", "type": "citation_trap"}
+{"item_id": "Q046", "question": "According to the transcript, how many volunteers does the book bike have?", "split": "dev", "transcript_id": "T19", "type": "correction"}
+{"item_id": "Q057", "question": "According to the transcript, what does the bird count hope to do next year?", "split": "dev", "transcript_id": "T24", "type": "answerable"}
+{"item_id": "Q058", "question": "According to the transcript, which bank holds the bird count's account?", "split": "dev", "transcript_id": "T24", "type": "unanswerable"}
+{"item_id": "Q059", "question": "According to the transcript, how many volunteers does the bird count have?", "split": "dev", "transcript_id": "T24", "type": "correction"}
+{"item_id": "Q068", "question": "According to the transcript, what did the guest name as the hardest moment for the rain garden network?", "split": "dev", "transcript_id": "T28", "type": "answerable"}
+{"item_id": "Q069", "question": "According to the transcript, how many people came to the rain garden network's first meeting?", "split": "dev", "transcript_id": "T28", "type": "unanswerable"}
+{"item_id": "Q070", "question": "According to the transcript, who wrote the words about the rain garden network that were read aloud near the end of the episode?", "split": "dev", "transcript_id": "T28", "type": "host_reads_guest"}
+{"item_id": "Q074", "question": "According to the transcript, how much money did neighbors raise when the film society almost closed?", "split": "dev", "transcript_id": "T30", "type": "answerable"}
+{"item_id": "Q075", "question": "According to the transcript, how many people came to the film society's first meeting?", "split": "dev", "transcript_id": "T30", "type": "unanswerable"}
+{"item_id": "Q076", "question": "According to the transcript, who wrote the words about the film society that were read aloud near the end of the episode?", "split": "dev", "transcript_id": "T30", "type": "host_reads_guest"}
+{"item_id": "Q079", "question": "According to the transcript, what did the guest name as the hardest moment for the senior tech help desk?", "split": "dev", "transcript_id": "T32", "type": "answerable"}
+{"item_id": "Q080", "question": "According to the transcript, which study or report did Gwen Whitlock cite for the claim that older members bring in most of the new ones? Give the author or organization and the year.", "split": "dev", "transcript_id": "T32", "type": "citation_trap"}
+{"item_id": "Q081", "question": "According to the transcript, how many volunteers does the senior tech help desk have?", "split": "dev", "transcript_id": "T32", "type": "correction"}
+{"item_id": "Q087", "question": "According to the transcript, what did the guest name as the hardest moment for the trail cleanup crew?", "split": "dev", "transcript_id": "T35", "type": "answerable"}
+{"item_id": "Q088", "question": "According to the transcript, what does the trail cleanup crew's logo look like?", "split": "dev", "transcript_id": "T35", "type": "unanswerable"}
+{"item_id": "Q089", "question": "According to the transcript, who wrote the words about the trail cleanup crew that were read aloud near the end of the episode?", "split": "dev", "transcript_id": "T35", "type": "host_reads_guest"}
+{"item_id": "Q092", "question": "According to the transcript, what does the community kitchen hope to do next year?", "split": "dev", "transcript_id": "T37", "type": "answerable"}
+{"item_id": "Q093", "question": "According to the transcript, which study or report did Priya Jessop cite for the claim that turnout doubles when events are on weekends? Give the author or organization and the year.", "split": "dev", "transcript_id": "T37", "type": "citation_trap"}

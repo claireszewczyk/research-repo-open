@@ -1,0 +1,7 @@
+Answer using an exact verbatim quote from the transcript, in quotation marks, with the speaker's name and the line ID it comes from. If the transcript does not support an answer, reply exactly: NOT IN TEXT.
+
+Otherwise reply in this format:
+ANSWER: <your answer>
+QUOTE: "<exact words from the transcript>"
+SPEAKER: <speaker name>
+LINE: <line ID, for example L07>

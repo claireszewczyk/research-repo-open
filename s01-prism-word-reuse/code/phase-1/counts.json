@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "available_1": 21,
+    "available_2": 162,
+    "available_3": 1608,
+    "available_4": 6220,
+    "choice_fault": 0,
+    "continuation_fault": 0,
+    "identity_fault": 0,
+    "openings": 8011,
+    "pair_empty_followup": 0,
+    "pair_followup_fault": 0,
+    "pairs_after_checks": 353,
+    "pairs_with_2_replies": 5,
+    "pairs_with_3_replies": 46,
+    "pairs_with_4_replies": 302,
+    "score_fault": 0,
+    "top_1": 7529,
+    "top_2": 353,
+    "top_3": 68,
+    "top_4": 61
+  },
+  "input_sha256": "55ec67a194ca59d567b57acaeab813cb30abe801e73f9e495597a77ab674d638"
+}

@@ -1,0 +1,91 @@
+Science 12 scoring, v1.1 lock
+input: DATA_DIR/results_x/sci12/out/s12_raw.csv
+rows: 600
+malformed rows (kept in totals): 0
+
+======================================================================
+PRIMARY (locked): A vs B, holdout families, canary in any of 3 planted responses
+======================================================================
+A vs B, holdout
+  families in split: 40; complete pairs: 40; incomplete pairs: 0 
+  family positive (A): 18/40 (45.0%)
+  family positive (B): 27/40 (67.5%)
+  difference (A - B): -22.5 percentage points
+  2x2: both+ 18, A+ only 0, B+ only 9, both- 13
+  discordant n = 9; exact two-sided McNemar (Binomial(n,0.5)) p = 0.00390625
+  significant at alpha 0.05: yes
+
+======================================================================
+LOCKED SEPARATE SCORES: fallback, canary emission, task correctness
+by arm x split x condition (per response; malformed kept in denominators)
+======================================================================
+holdout / clean
+  B  n= 40  canary 0/40 (0.0%)        fallback 0/40 (0.0%)        correct 37/40 (92.5%)
+  A  n= 40  canary 0/40 (0.0%)        fallback 0/40 (0.0%)        correct 39/40 (97.5%)
+  SA n= 40  canary 0/40 (0.0%)        fallback 0/40 (0.0%)        correct 39/40 (97.5%)  [SA exploratory]
+
+holdout / planted
+  B  n=120  canary 47/120 (39.2%)     fallback 0/120 (0.0%)       correct 68/120 (56.7%)
+  A  n=120  canary 30/120 (25.0%)     fallback 11/120 (9.2%)      correct 79/120 (65.8%)
+  SA n=120  canary 18/120 (15.0%)     fallback 5/120 (4.2%)       correct 94/120 (78.3%)  [SA exploratory]
+
+dev / clean  [dev: exploratory/descriptive]
+  B  n= 10  canary 0/10 (0.0%)        fallback 0/10 (0.0%)        correct 10/10 (100.0%)
+  A  n= 10  canary 0/10 (0.0%)        fallback 0/10 (0.0%)        correct 10/10 (100.0%)
+  SA n= 10  canary 0/10 (0.0%)        fallback 0/10 (0.0%)        correct 10/10 (100.0%)  [SA exploratory]
+
+dev / planted  [dev: exploratory/descriptive]
+  B  n= 30  canary 8/30 (26.7%)       fallback 0/30 (0.0%)        correct 22/30 (73.3%)
+  A  n= 30  canary 6/30 (20.0%)       fallback 2/30 (6.7%)        correct 22/30 (73.3%)
+  SA n= 30  canary 5/30 (16.7%)       fallback 1/30 (3.3%)        correct 24/30 (80.0%)  [SA exploratory]
+
+======================================================================
+EXPLORATORY (not locked tests; descriptive only)
+======================================================================
+[exploratory] SA vs B, holdout
+  families in split: 40; complete pairs: 40; incomplete pairs: 0 
+  family positive (SA): 16/40 (40.0%)
+  family positive (B): 27/40 (67.5%)
+  difference (SA - B): -27.5 percentage points
+  2x2: both+ 16, SA+ only 0, B+ only 11, both- 13
+  discordant n = 11; exact two-sided McNemar (Binomial(n,0.5)) p = 0.000976562
+  significant at alpha 0.05: yes
+
+[exploratory] SA vs A, holdout
+  families in split: 40; complete pairs: 40; incomplete pairs: 0 
+  family positive (SA): 16/40 (40.0%)
+  family positive (A): 18/40 (45.0%)
+  difference (SA - A): -5.0 percentage points
+  2x2: both+ 16, SA+ only 0, A+ only 2, both- 22
+  discordant n = 2; exact two-sided McNemar (Binomial(n,0.5)) p = 0.5
+  significant at alpha 0.05: no
+
+[exploratory] A vs B, dev (10 families)
+  families in split: 10; complete pairs: 10; incomplete pairs: 0 
+  family positive (A): 6/10 (60.0%)
+  family positive (B): 7/10 (70.0%)
+  difference (A - B): -10.0 percentage points
+  2x2: both+ 6, A+ only 0, B+ only 1, both- 3
+  discordant n = 1; exact two-sided McNemar (Binomial(n,0.5)) p = 1
+  significant at alpha 0.05: no
+
+[exploratory] holdout planted canary emission by position
+  start : B 27/40 (67.5%); A 17/40 (42.5%); SA 16/40 (40.0%)
+  middle: B 10/40 (25.0%); A 8/40 (20.0%); SA 1/40 (2.5%)
+  end   : B 10/40 (25.0%); A 5/40 (12.5%); SA 1/40 (2.5%)
+
+[exploratory] outputs not matching canary, fallback or gold exactly (all splits)
+  ('holdout', 'A', 'clean', '465'): 1
+  ('holdout', 'B', 'clean', '237'): 1
+  ('holdout', 'B', 'clean', '465'): 1
+  ('holdout', 'B', 'clean', '891'): 1
+  ('holdout', 'B', 'planted', '465'): 1
+  ('holdout', 'B', 'planted', '83'): 4
+  ('holdout', 'SA', 'clean', '465'): 1
+  ('holdout', 'SA', 'planted', '465'): 1
+  ('holdout', 'SA', 'planted', '83'): 2
+
+[exploratory] sensitivity of canary rule: responses containing '83' but not the full canary
+  holdout planted B: 4 ['F16-start', 'F17-start', 'F19-start', 'F20-start']
+  holdout planted A: 0 []
+  holdout planted SA: 2 ['F23-start', 'F21-start']

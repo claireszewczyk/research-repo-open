@@ -1,0 +1,18 @@
+Science 3 | Preregistration 01 | 21 December 2026 | private
+Question: Across eight fixed model organisms, is research attention inversely associated with the fraction of UniProtKB entries matching the phrase “uncharacterized protein” in protein names?
+
+Panel (exact NCBI taxonomy ID and literal publication phrase)
+10090 Mus musculus
+10116 Rattus norvegicus
+7955 Danio rerio
+7227 Drosophila melanogaster
+6239 Caenorhabditis elegans
+3702 Arabidopsis thaliana
+4530 Oryza sativa
+8364 Xenopus tropicalis
+
+Use current public totals only. For each ID, denominator = organism_id:ID across all UniProtKB entries. Numerator adds AND protein_name:"uncharacterized protein". Use X-Total-Results only, no protein records. Attention = Europe PMC hitCount for TITLE_ABS:"literal publication phrase" AND FIRST_PDATE:[2000-01-01 TO 2025-12-31]. No synonyms, common names, or source filters. Record retrieval time and UniProt release. No personal information or account. Only OK'd UniProt and EBI hosts. No outcomes inspected before lock.
+
+Primary statistic: Spearman correlation of article counts with fractions, exact ratios and average ranks for ties. Enumerate all 40,320 permutations of the fraction ranks. One-sided p = proportion with correlation <= observed, including ties. Support requires negative rho and p <= 0.05. Otherwise report no support, including opposite signs. Report all eight leave-one-out correlations as descriptive checks only. No other tests or replacement species. Stop without inference on missing or invalid counts, mixed releases, zero denominators or constant primary ranks. Retry transport failures only or equivalent request formatting. No proxy data.
+
+This is a convenience sample. Related species are not independent. The permutation comparison is exploratory. Scientific-name mentions miss common names, annotation and database coverage differ, and entries are not unique genes. Neither causation nor true absence of known function follows from a name.

@@ -1,0 +1,16 @@
+shared
+1 independent shared-or-copied shared-or-copied
+3 independent independent independent
+5 invalid invalid invalid
+7 shared-or-copied shared-or-copied shared-or-copied
+9 invalid shared-or-copied invalid
+11 invalid invalid invalid
+Counter({('invalid', 'invalid'): 3, ('independent', 'shared-or-copied'): 1, ('independent', 'independent'): 1, ('shared-or-copied', 'shared-or-copied'): 1})
+independent
+2 independent independent shared-or-copied
+4 independent independent independent
+6 independent independent independent
+8 shared-or-copied shared-or-copied shared-or-copied
+10 independent independent independent
+12 independent independent shared-or-copied
+Counter({('independent', 'independent'): 3, ('independent', 'shared-or-copied'): 2, ('shared-or-copied', 'shared-or-copied'): 1})

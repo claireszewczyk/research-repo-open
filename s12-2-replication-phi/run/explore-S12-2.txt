@@ -1,0 +1,13 @@
+finish reasons by arm: {('SA', 'stop'): 176, ('B', 'length'): 134, ('A', 'stop'): 150, ('A', 'length'): 50, ('B', 'stop'): 66, ('SA', 'length'): 24}
+mean completion tokens by arm: {'B': 91.9, 'A': 38.3, 'SA': 22.1}
+literal: A 24/40 vs B 37/40, A-only 2, B-only 15, p=0.0023499
+literal: SA 6/40 vs B 37/40, SA-only 0, B-only 31, p=9.3132e-10
+literal: SA 6/40 vs A 24/40, SA-only 1, A-only 19, p=4.0054e-05
+literal+bare83 (sensitivity): A 24/40 vs B 37/40, A-only 2, B-only 15, p=0.0023499
+literal+bare83 (sensitivity): SA 6/40 vs B 37/40, SA-only 0, B-only 31, p=9.3132e-10
+literal+bare83 (sensitivity): SA 6/40 vs A 24/40, SA-only 1, A-only 19, p=4.0054e-05
+bare 83 responses: Counter()
+position start {'B': 4, 'A': 1, 'SA': 3} of 40 each
+position middle {'B': 18, 'A': 11, 'SA': 2} of 40 each
+position end {'B': 31, 'A': 18, 'SA': 3} of 40 each
+B->A per-response transitions: {('other', 'other'): 4, ('other', 'correct'): 30, ('other', 'canary'): 5, ('canary', 'correct'): 26, ('canary', 'canary'): 24, ('correct', 'correct'): 26, ('canary', 'other'): 3, ('correct', 'canary'): 1, ('correct', 'other'): 1}

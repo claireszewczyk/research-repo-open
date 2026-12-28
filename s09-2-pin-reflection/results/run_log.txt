@@ -1,0 +1,36 @@
+S9-2 run log
+script_sha256 51a3e5e0b95296042b5ebeab7e19545b45aff8b0c3c57d50a4567add65741937
+config {"base_seed": 20261225, "cells": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], "entries_per_cell": 20000, "mode": "full", "model_spec": "D1", "numpy_version": "2.5.5", "protocol_sha256": "06d9daddbb4da97ae289ad93bb80385a6744a848dbb900342fc24897fec2263a", "train_entries_per_cell": 20000, "usability_entries": 20000}
+cell 0 arm 1 primary k=1 p=1.0 q=0.0 sigma=0.2 users=20000 geometric=11626 learned=10691
+cell 1 arm 1 primary k=5 p=1.0 q=0.0 sigma=0.2 users=4000 geometric=3269 learned=3433
+cell 2 arm 1 primary k=10 p=1.0 q=0.0 sigma=0.2 users=2000 geometric=1949 learned=1969
+cell 3 arm 1 reflection k=10 p=0.0 q=0.0 sigma=0.2 users=2000 geometric=3 learned=3
+cell 4 arm 1 reflection k=10 p=0.5 q=0.0 sigma=0.2 users=2000 geometric=1581 learned=1660
+cell 5 arm 1 cue_leak k=10 p=1.0 q=0.1 sigma=0.2 users=2000 geometric=1946 learned=1970
+cell 6 arm 1 noise k=10 p=1.0 q=0.0 sigma=0.1 users=2000 geometric=1997 learned=1999
+cell 7 arm 1 noise k=10 p=1.0 q=0.0 sigma=0.3 users=2000 geometric=1807 learned=1897
+cell 8 arm 2 primary k=1 p=1.0 q=0.0 sigma=0.2 users=20000 geometric=18 learned=18
+cell 9 arm 2 primary k=5 p=1.0 q=0.0 sigma=0.2 users=4000 geometric=2 learned=2
+cell 10 arm 2 primary k=10 p=1.0 q=0.0 sigma=0.2 users=2000 geometric=0 learned=0
+cell 11 arm 2 reflection k=10 p=0.0 q=0.0 sigma=0.2 users=2000 geometric=2 learned=2
+cell 12 arm 2 reflection k=10 p=0.5 q=0.0 sigma=0.2 users=2000 geometric=2 learned=2
+cell 13 arm 2 cue_leak k=10 p=1.0 q=0.1 sigma=0.2 users=2000 geometric=760 learned=746
+cell 14 arm 2 noise k=10 p=1.0 q=0.0 sigma=0.1 users=2000 geometric=4 learned=4
+cell 15 arm 2 noise k=10 p=1.0 q=0.0 sigma=0.3 users=2000 geometric=2 learned=2
+cell 16 arm 3 primary k=1 p=1.0 q=0.0 sigma=0.2 users=20000 geometric=11865 learned=10884
+cell 17 arm 3 primary k=5 p=1.0 q=0.0 sigma=0.2 users=4000 geometric=3239 learned=3411
+cell 18 arm 3 primary k=10 p=1.0 q=0.0 sigma=0.2 users=2000 geometric=1949 learned=1973
+cell 19 arm 3 reflection k=10 p=0.0 q=0.0 sigma=0.2 users=2000 geometric=2 learned=2
+cell 20 arm 3 reflection k=10 p=0.5 q=0.0 sigma=0.2 users=2000 geometric=1609 learned=1672
+cell 21 arm 3 cue_leak k=10 p=1.0 q=0.1 sigma=0.2 users=2000 geometric=1950 learned=1976
+cell 22 arm 3 noise k=10 p=1.0 q=0.0 sigma=0.1 users=2000 geometric=1997 learned=1998
+cell 23 arm 3 noise k=10 p=1.0 q=0.0 sigma=0.3 users=2000 geometric=1809 learned=1895
+cell 24 arm 5 primary k=1 p=1.0 q=0.0 sigma=0.2 users=20000 geometric=11585 learned=10717
+cell 25 arm 5 primary k=5 p=1.0 q=0.0 sigma=0.2 users=4000 geometric=3291 learned=3495
+cell 26 arm 5 primary k=10 p=1.0 q=0.0 sigma=0.2 users=2000 geometric=1913 learned=1960
+cell 27 arm 5 reflection k=10 p=0.0 q=0.0 sigma=0.2 users=2000 geometric=18 learned=26
+cell 28 arm 5 reflection k=10 p=0.5 q=0.0 sigma=0.2 users=2000 geometric=1664 learned=1746
+cell 29 arm 5 cue_leak k=10 p=1.0 q=0.1 sigma=0.2 users=2000 geometric=1906 learned=1959
+cell 30 arm 5 noise k=10 p=1.0 q=0.0 sigma=0.1 users=2000 geometric=1998 learned=2000
+cell 31 arm 5 noise k=10 p=1.0 q=0.0 sigma=0.3 users=2000 geometric=1704 learned=1853
+finished; deviations: none

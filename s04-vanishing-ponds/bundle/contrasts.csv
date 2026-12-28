@@ -1,0 +1,7 @@
+setting,cluster_gap,shuffle_gap,mean_difference,median_difference
+long,7.15,5.33,1.82,3.0
+no_shade,7.45,13.535,-6.085,-5.5
+primary,9.165,14.88,-5.715,-5.5
+short,6.505,14.36,-7.855,-9.0
+torus,3.525,6.27,-2.745,-1.0
+two_centers,11,14.41,-3.41,-3.0
